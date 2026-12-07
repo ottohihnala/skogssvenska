@@ -42,11 +42,14 @@ Oppimiskortista voi lisätä sanan omalle harjoituslistalle tai poistaa sen list
 
 Etusivun sanastesti arpoo enintään kymmenen kysymystä valituista aiheista ja kielitasoista. Aiheeksi voi valita myös omat harjoiteltavat sanat. Valitse suomenkielistä sanaa tai lausetta vastaava ruotsinkielinen vaihtoehto; saat palautteen heti ja tuloksen kierroksen lopuksi. Ääntämisohjeet näytetään vastauksen jälkeen. Testitulosta ei tallenneta.
 
-## GitHubiin julkaiseminen
+## Julkaiseminen GitHub Pagesilla maksutta
 
-Luo GitHubissa tyhjä julkinen tai yksityinen repository nimellä `skogssvenska`. Aja projektikansion sisältä:
+GitHub Pages julkaisee staattisen sivun maksutta GitHub Free -tilillä, kun repository on julkinen. Sivusto on julkisesti avattavissa linkillä, vaikka käyttäisit sitä vain itse. Älä lisää sovellukseen salasanoja tai yksityisiä henkilötietoja.
+
+Jos olet jo luonut tyhjän GitHub-repositoryn nimellä `skogssvenska`, aseta etäosoite ensimmäisellä kerralla ja lähetä projektin tiedostot:
 
 ```bash
+cd "$HOME/Oton vibekoodit/skogssvenska"
 git add .
 git commit -m "Build SkogsSvenska MVP"
 git branch -M main
@@ -54,16 +57,18 @@ git remote add origin https://github.com/KAYTTAJANIMI/skogssvenska.git
 git push -u origin main
 ```
 
-Korvaa `KAYTTAJANIMI` omalla GitHub-käyttäjänimelläsi. Projektille on alustettu oma Git-repositorio. Jos olet jo määrittänyt GitHub-etäosoitteen, älä lisää sitä uudelleen.
+Korvaa `KAYTTAJANIMI` omalla GitHub-käyttäjänimelläsi. Jos etäosoite on jo määritetty, älä aja `git remote add` -komentoa uudelleen. Myöhemmissä päivityksissä riittävät komennot `git add .`, `git commit -m "Kuvaus muutoksesta"` ja `git push`.
 
-## Verceliin julkaiseminen
+Ota julkaisu käyttöön GitHubissa:
 
-1. Tuo GitHub-repository Verceliin valitsemalla **Add New → Project**.
-2. Sovelluksen repository on itsenäinen, joten käytä repositoryn juurihakemistoa.
-3. Vercel tunnistaa Next.js-sovelluksen automaattisesti. Build-komento on `npm run build` ja käynnistys hoidetaan automaattisesti.
-4. Valitse **Deploy**. Jatkossa GitHubin `main`-haaraan tehdyt pushit julkaistaan automaattisesti.
+1. Avaa repositoryn **Settings → Pages**.
+2. Valitse **Build and deployment → Source → GitHub Actions**.
+3. Odota, että repositoryn **Actions**-välilehdellä *Deploy SkogsSvenska to GitHub Pages* -työnkulku valmistuu.
+4. Avaa osoite `https://KAYTTAJANIMI.github.io/skogssvenska/`.
 
-Kaikki MVP:n sisältö on mukana repositoryssa JSON-tiedostoina, joten ympäristömuuttujia tai tietokantaa ei tarvita.
+Jokainen onnistunut push `main`-haaraan rakentaa ja julkaisee uuden version automaattisesti. Staattinen vienti sopii sovelluksen nykyisiin ominaisuuksiin; se ei käytä Next.js-palvelimen reittejä tai tietokantaa.
+
+Kaikki sisältö on mukana repositoryssa JSON-tiedostoina, joten ympäristömuuttujia tai tietokantaa ei tarvita. GitHub Pages -version omat harjoituslistat tallentuvat edelleen vain kyseisen selaimen paikalliseen tallennustilaan.
 
 ## Laajennettavuus
 
