@@ -28,7 +28,7 @@ type QuizQuestion = {
   options: string[];
 };
 
-type Screen = "home" | "pack" | "test" | "result" | "review";
+type Screen = "home" | "pack" | "test" | "result" | "review" | "sentences";
 
 function createPacks(words: StudyWord[]): Pack[] {
   const packs: Pack[] = [];
@@ -101,6 +101,7 @@ export function StudyApp() {
     toggleDifficultWord,
     recordReviewAnswer,
     recordWritingAnswer,
+    toggleSentencePracticeWord,
   } = useStudyProgress();
   const [screen, setScreen] = useState<Screen>("home");
   const [selectedPackNumber, setSelectedPackNumber] = useState(1);
@@ -138,6 +139,9 @@ export function StudyApp() {
     activeQuestion !== undefined && answer !== null && answer !== activeQuestion.word.finnish;
   const difficultWords = studyWords.filter((word) =>
     progress.difficultWordIds.includes(word.id),
+  );
+  const sentencePracticeWords = studyWords.filter((word) =>
+    progress.sentencePracticeWordIds.includes(word.id),
   );
 
   function openPack(pack: Pack) {
@@ -276,14 +280,25 @@ export function StudyApp() {
           >
             SkogsSvenska
           </button>
-          <button
-            type="button"
-            onClick={() => startDifficultWordReview()}
-            disabled={difficultWords.length === 0}
-            className="min-h-10 rounded-full border border-[#dce4da] bg-white px-4 text-sm font-semibold text-[#345442] transition hover:bg-[#eff4ed] disabled:cursor-not-allowed disabled:opacity-45"
-          >
-            Kertaa vaikeat sanat{difficultWords.length > 0 ? ` · ${difficultWords.length}` : ""}
-          </button>
+          <div className="flex flex-wrap justify-end gap-2">
+            <button
+              type="button"
+              onClick={() => startDifficultWordReview()}
+              disabled={difficultWords.length === 0}
+              className="min-h-10 rounded-full border border-[#dce4da] bg-white px-4 text-sm font-semibold text-[#345442] transition hover:bg-[#eff4ed] disabled:cursor-not-allowed disabled:opacity-45"
+            >
+              Vaikeat sanat{difficultWords.length > 0 ? ` · ${difficultWords.length}` : ""}
+            </button>
+            <button
+              type="button"
+              onClick={() => setScreen("sentences")}
+              disabled={sentencePracticeWords.length === 0}
+              className="min-h-10 rounded-full border border-[#dce4da] bg-white px-4 text-sm font-semibold text-[#345442] transition hover:bg-[#eff4ed] disabled:cursor-not-allowed disabled:opacity-45"
+            >
+              Lauseharjoittelu
+              {sentencePracticeWords.length > 0 ? ` · ${sentencePracticeWords.length}` : ""}
+            </button>
+          </div>
         </header>
 
         {storageError && <StorageError message={storageError} />}
@@ -434,8 +449,18 @@ export function StudyApp() {
           <ReviewScreen
             words={reviewWords.length > 0 ? reviewWords : difficultWords}
             reviewStreaks={progress.reviewStreaks}
+            sentencePracticeWordIds={progress.sentencePracticeWordIds}
             onRate={recordReviewAnswer}
             onWritingAnswer={recordWritingAnswer}
+            onToggleSentencePractice={toggleSentencePracticeWord}
+            onBack={goHome}
+          />
+        )}
+
+        {screen === "sentences" && (
+          <SentencePracticeScreen
+            words={sentencePracticeWords}
+            onRemoveWord={toggleSentencePracticeWord}
             onBack={goHome}
           />
         )}
@@ -817,17 +842,21 @@ function ResultScreen({
 function ReviewScreen({
   words,
   reviewStreaks,
+  sentencePracticeWordIds,
   onRate,
   onWritingAnswer,
+  onToggleSentencePractice,
   onBack,
 }: {
   words: StudyWord[];
   reviewStreaks: Record<string, number>;
+  sentencePracticeWordIds: number[];
   onRate: (
     wordId: number,
     remembered: boolean,
   ) => { saved: boolean; streak: number; writingReady: boolean };
   onWritingAnswer: (wordId: number, correct: boolean) => boolean;
+  onToggleSentencePractice: (wordId: number) => boolean;
   onBack: () => void;
 }) {
   const [queue, setQueue] = useState(words);
@@ -1007,6 +1036,20 @@ function ReviewScreen({
                   Oikein peräkkäin: {reviewStreaks[String(currentWord.id)] ?? 0}/3
                 </p>
               )}
+              <button
+                type="button"
+                onClick={() => onToggleSentencePractice(currentWord.id)}
+                aria-pressed={sentencePracticeWordIds.includes(currentWord.id)}
+                className={`mt-4 min-h-11 rounded-xl border px-4 text-sm font-semibold ${
+                  sentencePracticeWordIds.includes(currentWord.id)
+                    ? "border-emerald-300 bg-emerald-50 text-emerald-900"
+                    : "border-[#dce4da] bg-white text-[#345442]"
+                }`}
+              >
+                {sentencePracticeWordIds.includes(currentWord.id)
+                  ? "Lisätty lauseharjoitteluun · poista"
+                  : "Lisää sana myöhempää lauseharjoittelua varten"}
+              </button>
             </div>
             {feedback && (
               <p className="mt-4 text-center text-sm font-medium text-[#345442]" aria-live="polite">
@@ -1028,6 +1071,298 @@ function ReviewScreen({
         >
           Takaisin pakkoihin
         </button>
+      </div>
+    </section>
+  );
+}
+
+function SentencePracticeScreen({
+  words,
+  onRemoveWord,
+  onBack,
+}: {
+  words: StudyWord[];
+  onRemoveWord: (wordId: number) => boolean;
+  onBack: () => void;
+}) {
+  const [queue, setQueue] = useState(words);
+  const [wordIndex, setWordIndex] = useState(0);
+  const [typedWord, setTypedWord] = useState("");
+  const [selectedPrefixTokens, setSelectedPrefixTokens] = useState<number[]>([]);
+  const [selectedSuffixTokens, setSelectedSuffixTokens] = useState<number[]>([]);
+  const [feedback, setFeedback] = useState<string | null>(null);
+  const [isComplete, setIsComplete] = useState(false);
+  const word = queue[wordIndex];
+
+  if (!word) {
+    return (
+      <section className="mx-auto max-w-2xl rounded-3xl border border-[#e1e7de] bg-white p-6 sm:p-8">
+        <button
+          type="button"
+          onClick={onBack}
+          className="text-sm font-semibold text-[#486653] hover:text-[#173629]"
+        >
+          ← Takaisin pakkoihin
+        </button>
+        <h1 className="mt-5 font-display text-3xl font-semibold text-[#173629]">
+          Lauseharjoittelu
+        </h1>
+        <p className="mt-3 text-slate-600">
+          Lauseharjoitteluun ei ole vielä sanoja. Lisää sanoja omista vaikeiden sanojen kertauksista.
+        </p>
+      </section>
+    );
+  }
+
+  const targetIndex = word.sentenceSwedish.indexOf(word.swedish);
+  if (targetIndex < 0) {
+    return (
+      <section className="mx-auto max-w-2xl rounded-3xl border border-amber-200 bg-amber-50 p-6 text-amber-950">
+        <h1 className="font-display text-2xl font-semibold">Lause puuttuu</h1>
+        <p className="mt-2 text-sm leading-6">
+          Sanalle {word.swedish} ei löytynyt lauseesta kirjoitettavaa sanaa. Poista se
+          lauseharjoittelusta tai korjaa sanastotiedosto.
+        </p>
+        <button
+          type="button"
+          onClick={onBack}
+          className="mt-4 min-h-11 rounded-xl border border-amber-300 px-4 text-sm font-semibold"
+        >
+          Takaisin pakkoihin
+        </button>
+      </section>
+    );
+  }
+
+  const prefix = word.sentenceSwedish.slice(0, targetIndex).trim();
+  const suffix = word.sentenceSwedish
+    .slice(targetIndex + word.swedish.length)
+    .trim();
+  const prefixTokens = prefix.split(/\s+/).map((text, index) => ({
+    id: index,
+    text,
+  }));
+  const suffixTokens = suffix.split(/\s+/).map((text, index) => ({
+    id: index,
+    text,
+  }));
+  function stableShuffle<T extends { id: number }>(items: T[]) {
+    return [...items].sort(
+      (left, right) =>
+        ((left.id * 31 + word.id) % 97) - ((right.id * 31 + word.id) % 97),
+    );
+  }
+  const availablePrefixTokens = stableShuffle(
+    prefixTokens.filter((token) => !selectedPrefixTokens.includes(token.id)),
+  );
+  const availableSuffixTokens = stableShuffle(
+    suffixTokens.filter((token) => !selectedSuffixTokens.includes(token.id)),
+  );
+  const orderedPrefixTokens = selectedPrefixTokens
+    .map((id) => prefixTokens.find((token) => token.id === id))
+    .filter((token): token is (typeof prefixTokens)[number] => token !== undefined);
+  const orderedSuffixTokens = selectedSuffixTokens
+    .map((id) => suffixTokens.find((token) => token.id === id))
+    .filter((token): token is (typeof suffixTokens)[number] => token !== undefined);
+  const assembledSentence = [
+    ...orderedPrefixTokens.map((token) => token.text),
+    typedWord.trim(),
+    ...orderedSuffixTokens.map((token) => token.text),
+  ]
+    .filter(Boolean)
+    .join(" ")
+    .replace(/\s+([,.;:!?”])/g, "$1");
+  const normalized = (value: string) =>
+    value
+      .trim()
+      .toLocaleLowerCase("sv")
+      .replace(/\s+/g, " ")
+      .replace(/\s+([,.;:!?”])/g, "$1")
+      .replace(/([“])\s+/g, "$1")
+      .normalize("NFC");
+  const canCheck =
+    typedWord.trim().length > 0 &&
+    selectedPrefixTokens.length === prefixTokens.length &&
+    selectedSuffixTokens.length === suffixTokens.length;
+
+  function checkSentence() {
+    if (!canCheck) return;
+    if (normalized(assembledSentence) === normalized(word.sentenceSwedish)) {
+      setFeedback("Oikein! Sait vaikean sanan kirjoitettua ja lauseen järjestettyä.");
+      setIsComplete(true);
+    } else {
+      setFeedback("Lause ei ole vielä oikein. Tarkista sanajärjestys ja kirjoita vaikea sana oikein.");
+    }
+  }
+
+  function nextSentence() {
+    setWordIndex((index) => (index + 1) % queue.length);
+    setTypedWord("");
+    setSelectedPrefixTokens([]);
+    setSelectedSuffixTokens([]);
+    setFeedback(null);
+    setIsComplete(false);
+  }
+
+  function removeCurrentWord() {
+    if (!onRemoveWord(word.id)) return;
+    const remaining = queue.filter((candidate) => candidate.id !== word.id);
+    setQueue(remaining);
+    if (remaining.length === 0) {
+      setWordIndex(0);
+    } else {
+      setWordIndex((index) => Math.min(index, remaining.length - 1));
+    }
+    setTypedWord("");
+    setSelectedPrefixTokens([]);
+    setSelectedSuffixTokens([]);
+    setFeedback(null);
+    setIsComplete(false);
+  }
+
+  return (
+    <section className="mx-auto max-w-2xl">
+      <button
+        type="button"
+        onClick={onBack}
+        className="mb-6 text-sm font-semibold text-[#486653] hover:text-[#173629]"
+      >
+        ← Takaisin pakkoihin
+      </button>
+      <div className="rounded-3xl border border-[#e1e7de] bg-white p-6 sm:p-8">
+        <p className="text-sm font-semibold text-[#54715f]">Tallennetut vaikeat sanat</p>
+        <h1 className="mt-1 font-display text-3xl font-semibold text-[#173629]">
+          Järjestä lause
+        </h1>
+        <p className="mt-2 text-sm text-slate-500">
+          Sana {wordIndex + 1} / {words.length} · kirjoita korostuva vaikea sana ja
+          järjestä muut sanat napauttamalla.
+        </p>
+
+        <div className="mt-6 rounded-2xl bg-[#f6f7f4] p-5 sm:p-7">
+          <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#718078]">
+            {word.level} · {word.category}
+          </p>
+          <p className="mt-3 text-base font-semibold leading-7 text-[#294a36]">
+            {word.sentenceFinnish}
+          </p>
+          <div className="mt-6 flex min-h-14 flex-wrap items-center gap-2 rounded-xl border border-[#dce4da] bg-white p-3">
+            {orderedPrefixTokens.map((token) => (
+              <button
+                key={token.id}
+                type="button"
+                onClick={() =>
+                  setSelectedPrefixTokens((ids) => ids.filter((id) => id !== token.id))
+                }
+                className="rounded-lg bg-[#eaf0e8] px-3 py-2 text-sm font-medium text-[#234630]"
+              >
+                {token.text}
+              </button>
+            ))}
+            <input
+              value={typedWord}
+              onChange={(event) => setTypedWord(event.target.value)}
+              disabled={isComplete}
+              aria-label={`Kirjoita ruotsiksi: ${word.finnish}`}
+              placeholder={word.finnish}
+              autoComplete="off"
+              autoCapitalize="none"
+              className="min-h-10 w-full max-w-full rounded-lg border border-[#b8c9b5] px-3 text-sm text-[#173629] outline-none focus:ring-2 focus:ring-[#d6e5d4] sm:w-auto"
+            />
+            {orderedSuffixTokens.map((token) => (
+              <button
+                key={token.id}
+                type="button"
+                onClick={() =>
+                  setSelectedSuffixTokens((ids) => ids.filter((id) => id !== token.id))
+                }
+                className="rounded-lg bg-[#eaf0e8] px-3 py-2 text-sm font-medium text-[#234630]"
+              >
+                {token.text}
+              </button>
+            ))}
+          </div>
+
+          <p className="mt-5 text-xs font-bold uppercase tracking-[0.14em] text-[#718078]">
+            Valitse sanat oikeassa järjestyksessä
+          </p>
+          <div className="mt-3 flex flex-wrap gap-2">
+            <div className="w-full">
+              <p className="text-xs font-medium text-slate-500">Ennen sanaa</p>
+              <div className="mt-2 flex flex-wrap gap-2">
+                {availablePrefixTokens.map((token) => (
+                  <button
+                    key={`prefix-${token.id}`}
+                    type="button"
+                    disabled={isComplete}
+                    onClick={() =>
+                      setSelectedPrefixTokens((ids) => [...ids, token.id])
+                    }
+                    className="min-h-10 rounded-lg border border-[#dce4da] bg-white px-3 text-sm font-medium text-[#345442] hover:bg-[#eff4ed] disabled:opacity-50"
+                  >
+                    {token.text}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <div className="w-full">
+              <p className="text-xs font-medium text-slate-500">Sanan jälkeen</p>
+              <div className="mt-2 flex flex-wrap gap-2">
+                {availableSuffixTokens.map((token) => (
+                  <button
+                    key={`suffix-${token.id}`}
+                    type="button"
+                    disabled={isComplete}
+                    onClick={() =>
+                      setSelectedSuffixTokens((ids) => [...ids, token.id])
+                    }
+                    className="min-h-10 rounded-lg border border-[#dce4da] bg-white px-3 text-sm font-medium text-[#345442] hover:bg-[#eff4ed] disabled:opacity-50"
+                  >
+                    {token.text}
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          {feedback && (
+            <p
+              className={`mt-5 text-sm font-semibold ${
+                isComplete ? "text-emerald-800" : "text-rose-800"
+              }`}
+              aria-live="polite"
+            >
+              {feedback}
+            </p>
+          )}
+          <div className="mt-5 flex flex-wrap gap-3">
+            {!isComplete ? (
+              <button
+                type="button"
+                disabled={!canCheck}
+                onClick={checkSentence}
+                className="min-h-12 rounded-xl bg-[#214a34] px-6 text-sm font-semibold text-white hover:bg-[#173b2a] disabled:cursor-not-allowed disabled:opacity-50"
+              >
+                Tarkista lause
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={nextSentence}
+                className="min-h-12 rounded-xl bg-[#214a34] px-6 text-sm font-semibold text-white hover:bg-[#173b2a]"
+              >
+                Seuraava lause
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={removeCurrentWord}
+              className="min-h-12 rounded-xl border border-[#dce4da] px-4 text-sm font-semibold text-[#345442] hover:bg-[#f2f6f1]"
+            >
+              Poista harjoittelusta
+            </button>
+          </div>
+        </div>
       </div>
     </section>
   );

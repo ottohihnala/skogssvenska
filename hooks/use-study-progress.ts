@@ -10,6 +10,7 @@ const emptyProgress: StudyProgress = {
   seenWordsByPack: {},
   difficultWordIds: [],
   reviewStreaks: {},
+  sentencePracticeWordIds: [],
   testResults: [],
 };
 
@@ -27,6 +28,8 @@ function parseProgress(value: unknown): StudyProgress | null {
   if (
     !isNumberArray(record.completedPacks) ||
     !isNumberArray(record.difficultWordIds) ||
+    (record.sentencePracticeWordIds !== undefined &&
+      !isNumberArray(record.sentencePracticeWordIds)) ||
     typeof record.seenWordsByPack !== "object" ||
     record.seenWordsByPack === null ||
     !Array.isArray(record.testResults)
@@ -75,6 +78,9 @@ function parseProgress(value: unknown): StudyProgress | null {
     seenWordsByPack,
     difficultWordIds: record.difficultWordIds,
     reviewStreaks,
+    sentencePracticeWordIds: isNumberArray(record.sentencePracticeWordIds)
+      ? record.sentencePracticeWordIds
+      : [],
     testResults,
   };
 }
@@ -221,6 +227,22 @@ export function useStudyProgress() {
     });
   }
 
+  function toggleSentencePracticeWord(wordId: number): boolean {
+    if (storageError) return false;
+
+    const sentencePracticeWordIds = new Set(progress.sentencePracticeWordIds);
+    if (sentencePracticeWordIds.has(wordId)) {
+      sentencePracticeWordIds.delete(wordId);
+    } else {
+      sentencePracticeWordIds.add(wordId);
+    }
+
+    return saveProgress({
+      ...progress,
+      sentencePracticeWordIds: [...sentencePracticeWordIds],
+    });
+  }
+
   return {
     progress,
     storageError,
@@ -229,5 +251,6 @@ export function useStudyProgress() {
     toggleDifficultWord,
     recordReviewAnswer,
     recordWritingAnswer,
+    toggleSentencePracticeWord,
   };
 }

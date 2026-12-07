@@ -35,12 +35,14 @@ Sanat ovat tiedostossa `data/studyWords.json`:
     "level": "B1",
     "category": "Työ",
     "exampleSwedish": "Vi behöver hitta ett gemensamt arbetssätt.",
-    "exampleFinnish": "Meidän täytyy löytää yhteinen työskentelytapa."
+    "exampleFinnish": "Meidän täytyy löytää yhteinen työskentelytapa.",
+    "sentenceSwedish": "Vi behöver kunna uttrycket ”ett arbetssätt” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus ”työskentelytapa”."
   }
 ]
 ```
 
-Esimerkkilauseet ovat valinnaisia. Kun ne on lisätty, ne näytetään kortin kääntöpuolella ja kertauksen kirjoitustehtävän tukena. Pakat ja sananumerot muodostuvat tiedoston järjestyksen perusteella: ensimmäiset 25 sanaa ovat pakka 1, seuraavat 25 pakka 2 jne. Viimeisessä pakassa voi olla alle 25 sanaa.
+`sentenceSwedish` ja `sentenceFinnish` ovat lauseharjoittelun esimerkki ja sen suomennos. Niissä ruotsinkielinen harjoiteltava sana esiintyy täsmälleen sanaston mukaisessa muodossa. `exampleSwedish` ja `exampleFinnish` ovat kortilla näytettäviä lisäesimerkkejä. Pakat ja sananumerot muodostuvat tiedoston järjestyksen perusteella: ensimmäiset 25 sanaa ovat pakka 1, seuraavat 25 pakka 2 jne. Viimeisessä pakassa voi olla alle 25 sanaa.
 
 ## Eteneminen ja kertaus
 
@@ -50,6 +52,8 @@ Esimerkkilauseet ovat valinnaisia. Kun ne on lisätty, ne näytetään kortin k�
 - Sanan voi merkitä tai poistaa vaikeista sanoista suoraan opiskelukortilta.
 - Vaikeiden sanojen kertauksessa vastataan ensin muistista ja näytetään vastaus vasta sen jälkeen. Kolmen peräkkäisen oikean vastauksen jälkeen ruotsin sana kirjoitetaan itse. Substantiivissa myös en/ett-artikkelin ja verbissä att-muodon on oltava mukana. Kirjainkoko ja ylimääräiset välilyönnit sallitaan; å, ä ja ö pitää kirjoittaa oikein.
 - Väärä vastaus tai kirjoitus nollaa onnistumisputken ja palauttaa sanan kertausjonon loppuun.
+- Vaikean sanan voi lisätä kertausnäkymästä myöhempään lauseharjoitteluun. Harjoituksessa sana kirjoitetaan itse ja muu lause järjestetään napauttamalla sanalaattoja.
+- Tallennetut lauseharjoittelusanat, vaikeat sanat, kertausputket, testitulokset, nähdyt sanat ja läpäistyt pakat tallentuvat selaimen localStorageen.
 - Testitulokset, nähdyt sanat, läpäistyt pakat ja vaikeat sanat tallentuvat selaimen localStorageen.
 - Tallennus on selain- ja laitekohtainen. Selaimen tietojen tyhjentäminen poistaa myös edistymisen.
 

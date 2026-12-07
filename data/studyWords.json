@@ -4,63 +4,81 @@
     "swedish": "ett arbetsskift",
     "finnish": "työvuoro",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett arbetsskift” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “työvuoro”."
   },
   {
     "id": 2,
     "swedish": "en arbetsperiod",
     "finnish": "työskentelyjakso",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en arbetsperiod”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “työskentelyjakso”."
   },
   {
     "id": 3,
     "swedish": "en månadsrapport",
     "finnish": "kuukausiraportti",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Kan du förklara vad “en månadsrapport” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “kuukausiraportti” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 4,
     "swedish": "en årsredovisning",
     "finnish": "vuosikertomus",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en årsredovisning” flera gånger.",
+    "sentenceFinnish": "Ilmaus “vuosikertomus” esiintyy raportissa useita kertoja."
   },
   {
     "id": 5,
     "swedish": "ett morgonmöte",
     "finnish": "aamupalaveri",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “ett morgonmöte” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “aamupalaveri”."
   },
   {
     "id": 6,
     "swedish": "ett kvällsskift",
     "finnish": "iltavuoro",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett kvällsskift” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “iltavuoro”."
   },
   {
     "id": 7,
     "swedish": "en situation",
     "finnish": "tilanne",
     "level": "B1",
-    "category": "Arki"
+    "category": "Arki",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en situation”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “tilanne”."
   },
   {
     "id": 8,
     "swedish": "en slutrapport",
     "finnish": "loppuraportti",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Kan du förklara vad “en slutrapport” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “loppuraportti” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 9,
     "swedish": "en arbetsstation",
     "finnish": "työpiste",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en arbetsstation” flera gånger.",
+    "sentenceFinnish": "Ilmaus “työpiste” esiintyy raportissa useita kertoja."
   },
   {
     "id": 10,
@@ -69,14 +87,18 @@
     "level": "B1",
     "category": "Työ",
     "exampleSwedish": "Vi behöver hitta ett gemensamt tillvägagångssätt.",
-    "exampleFinnish": "Meidän täytyy löytää yhteinen toimintatapa."
+    "exampleFinnish": "Meidän täytyy löytää yhteinen toimintatapa.",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “ett tillvägagångssätt” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “toimintatapa”."
   },
   {
     "id": 11,
     "swedish": "ett förfarande",
     "finnish": "menettely",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett förfarande” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “menettely”."
   },
   {
     "id": 12,
@@ -85,35 +107,45 @@
     "level": "B1",
     "category": "Viestintä",
     "exampleSwedish": "En viktig omständighet saknas i rapporten.",
-    "exampleFinnish": "Raportista puuttuu tärkeä seikka."
+    "exampleFinnish": "Raportista puuttuu tärkeä seikka.",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en omständighet”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “olosuhde, seikka”."
   },
   {
     "id": 13,
     "swedish": "ett tillfälle",
     "finnish": "tilaisuus",
     "level": "B1",
-    "category": "Arki"
+    "category": "Arki",
+    "sentenceSwedish": "Kan du förklara vad “ett tillfälle” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “tilaisuus” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 14,
     "swedish": "en omfattning",
     "finnish": "laajuus",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en omfattning” flera gånger.",
+    "sentenceFinnish": "Ilmaus “laajuus” esiintyy raportissa useita kertoja."
   },
   {
     "id": 15,
     "swedish": "en aspekt",
     "finnish": "näkökulma",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en aspekt” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “näkökulma”."
   },
   {
     "id": 16,
     "swedish": "en avvikelse",
     "finnish": "poikkeama",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en avvikelse” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “poikkeama”."
   },
   {
     "id": 17,
@@ -122,7 +154,9 @@
     "level": "B1",
     "category": "Arki",
     "exampleSwedish": "Det finns flera möjligheter att lösa frågan.",
-    "exampleFinnish": "Kysymyksen ratkaisemiseen on useita mahdollisuuksia."
+    "exampleFinnish": "Kysymyksen ratkaisemiseen on useita mahdollisuuksia.",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en möjlighet”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “mahdollisuus”."
   },
   {
     "id": 18,
@@ -131,21 +165,27 @@
     "level": "B1",
     "category": "Työ",
     "exampleSwedish": "Den största utmaningen är att hinna i tid.",
-    "exampleFinnish": "Suurin haaste on ehtiä ajoissa."
+    "exampleFinnish": "Suurin haaste on ehtiä ajoissa.",
+    "sentenceSwedish": "Kan du förklara vad “en utmaning” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “haaste” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 19,
     "swedish": "ett undantag",
     "finnish": "poikkeus",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “ett undantag” flera gånger.",
+    "sentenceFinnish": "Ilmaus “poikkeus” esiintyy raportissa useita kertoja."
   },
   {
     "id": 20,
     "swedish": "ett utfall",
     "finnish": "lopputulos",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “ett utfall” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “lopputulos”."
   },
   {
     "id": 21,
@@ -154,14 +194,18 @@
     "level": "B1",
     "category": "Työ",
     "exampleSwedish": "Kunden ställer tydliga krav på leveransen.",
-    "exampleFinnish": "Asiakas asettaa toimitukselle selkeät vaatimukset."
+    "exampleFinnish": "Asiakas asettaa toimitukselle selkeät vaatimukset.",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett krav” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “vaatimus”."
   },
   {
     "id": 22,
     "swedish": "en målsättning",
     "finnish": "tavoite",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en målsättning”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “tavoite”."
   },
   {
     "id": 23,
@@ -170,7 +214,9 @@
     "level": "B1",
     "category": "Työ",
     "exampleSwedish": "Tillräckliga kunskaper är en förutsättning för arbetet.",
-    "exampleFinnish": "Riittävä osaaminen on työn edellytys."
+    "exampleFinnish": "Riittävä osaaminen on työn edellytys.",
+    "sentenceSwedish": "Kan du förklara vad “en förutsättning” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “edellytys” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 24,
@@ -179,77 +225,99 @@
     "level": "B1",
     "category": "Työ",
     "exampleSwedish": "Vi behöver utveckla ett säkrare arbetssätt.",
-    "exampleFinnish": "Meidän täytyy kehittää turvallisempaa työskentelytapaa."
+    "exampleFinnish": "Meidän täytyy kehittää turvallisempaa työskentelytapaa.",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “ett arbetssätt” flera gånger.",
+    "sentenceFinnish": "Ilmaus “työskentelytapa” esiintyy raportissa useita kertoja."
   },
   {
     "id": 25,
     "swedish": "en omstrukturering",
     "finnish": "uudelleenjärjestely",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en omstrukturering” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “uudelleenjärjestely”."
   },
   {
     "id": 26,
     "swedish": "en yrkesutövare",
     "finnish": "ammatinharjoittaja",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en yrkesutövare” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “ammatinharjoittaja”."
   },
   {
     "id": 27,
     "swedish": "en samarbetspartner",
     "finnish": "yhteistyökumppani",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en samarbetspartner”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “yhteistyökumppani”."
   },
   {
     "id": 28,
     "swedish": "en vårdnadshavare",
     "finnish": "huoltaja",
     "level": "B1",
-    "category": "Ihmiset"
+    "category": "Ihmiset",
+    "sentenceSwedish": "Kan du förklara vad “en vårdnadshavare” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “huoltaja” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 29,
     "swedish": "en anhörig",
     "finnish": "omainen",
     "level": "B1",
-    "category": "Ihmiset"
+    "category": "Ihmiset",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en anhörig” flera gånger.",
+    "sentenceFinnish": "Ilmaus “omainen” esiintyy raportissa useita kertoja."
   },
   {
     "id": 30,
     "swedish": "en minderårig",
     "finnish": "alaikäinen",
     "level": "B1",
-    "category": "Ihmiset"
+    "category": "Ihmiset",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en minderårig” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “alaikäinen”."
   },
   {
     "id": 31,
     "swedish": "en familjemedlem",
     "finnish": "perheenjäsen",
     "level": "B1",
-    "category": "Ihmiset"
+    "category": "Ihmiset",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en familjemedlem” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “perheenjäsen”."
   },
   {
     "id": 32,
     "swedish": "en närstående",
     "finnish": "läheinen",
     "level": "B1",
-    "category": "Ihmiset"
+    "category": "Ihmiset",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en närstående”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “läheinen”."
   },
   {
     "id": 33,
     "swedish": "en kontaktperson",
     "finnish": "yhteyshenkilö",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Kan du förklara vad “en kontaktperson” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “yhteyshenkilö” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 34,
     "swedish": "en leverantör",
     "finnish": "toimittaja",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en leverantör” flera gånger.",
+    "sentenceFinnish": "Ilmaus “toimittaja” esiintyy raportissa useita kertoja."
   },
   {
     "id": 35,
@@ -258,7 +326,9 @@
     "level": "B1",
     "category": "Työ",
     "exampleSwedish": "En medarbetare ansvarar för kundkontakten.",
-    "exampleFinnish": "Yksi työntekijä vastaa asiakasyhteyksistä."
+    "exampleFinnish": "Yksi työntekijä vastaa asiakasyhteyksistä.",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en medarbetare” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “työntekijä, työtoveri”."
   },
   {
     "id": 36,
@@ -267,14 +337,18 @@
     "level": "B1",
     "category": "Työ",
     "exampleSwedish": "Uppdragsgivaren vill få en tydlig kostnadsbedömning.",
-    "exampleFinnish": "Toimeksiantaja haluaa selkeän kustannusarvion."
+    "exampleFinnish": "Toimeksiantaja haluaa selkeän kustannusarvion.",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en uppdragsgivare” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “toimeksiantaja”."
   },
   {
     "id": 37,
     "swedish": "en deltagare",
     "finnish": "osallistuja",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en deltagare”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “osallistuja”."
   },
   {
     "id": 38,
@@ -283,525 +357,675 @@
     "level": "B1",
     "category": "Työ",
     "exampleSwedish": "Vi bad en sakkunnig att granska avtalet.",
-    "exampleFinnish": "Pyysimme asiantuntijaa tarkistamaan sopimuksen."
+    "exampleFinnish": "Pyysimme asiantuntijaa tarkistamaan sopimuksen.",
+    "sentenceSwedish": "Kan du förklara vad “en sakkunnig” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “asiantuntija” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 39,
     "swedish": "en beslutsfattare",
     "finnish": "päätöksentekijä",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en beslutsfattare” flera gånger.",
+    "sentenceFinnish": "Ilmaus “päätöksentekijä” esiintyy raportissa useita kertoja."
   },
   {
     "id": 40,
     "swedish": "en yrkesperson",
     "finnish": "ammattilainen",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en yrkesperson” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “ammattilainen”."
   },
   {
     "id": 41,
     "swedish": "en arbetsledare",
     "finnish": "työnjohtaja",
     "level": "B1",
-    "category": "Ihmiset"
+    "category": "Ihmiset",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en arbetsledare” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “työnjohtaja”."
   },
   {
     "id": 42,
     "swedish": "en löntagare",
     "finnish": "palkansaaja",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en löntagare”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “palkansaaja”."
   },
   {
     "id": 43,
     "swedish": "en utbildare",
     "finnish": "kouluttaja",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "Kan du förklara vad “en utbildare” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “kouluttaja” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 44,
     "swedish": "en kursdeltagare",
     "finnish": "kurssilainen",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en kursdeltagare” flera gånger.",
+    "sentenceFinnish": "Ilmaus “kurssilainen” esiintyy raportissa useita kertoja."
   },
   {
     "id": 45,
     "swedish": "en praktikant",
     "finnish": "harjoittelija",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en praktikant” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “harjoittelija”."
   },
   {
     "id": 46,
     "swedish": "en vårdgivare",
     "finnish": "terveydenhuollon tarjoaja",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en vårdgivare” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “terveydenhuollon tarjoaja”."
   },
   {
     "id": 47,
     "swedish": "vårdpersonal",
     "finnish": "hoitohenkilöstö",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “vårdpersonal”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “hoitohenkilöstö”."
   },
   {
     "id": 48,
     "swedish": "en myndighetsrepresentant",
     "finnish": "viranomaisen edustaja",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "Kan du förklara vad “en myndighetsrepresentant” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “viranomaisen edustaja” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 49,
     "swedish": "en entreprenör",
     "finnish": "yrittäjä",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en entreprenör” flera gånger.",
+    "sentenceFinnish": "Ilmaus “yrittäjä” esiintyy raportissa useita kertoja."
   },
   {
     "id": 50,
     "swedish": "en samordnare",
     "finnish": "koordinaattori",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en samordnare” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “koordinaattori”."
   },
   {
     "id": 51,
     "swedish": "en boendemiljö",
     "finnish": "asuinympäristö",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en boendemiljö” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “asuinympäristö”."
   },
   {
     "id": 52,
     "swedish": "en bostadsrätt",
     "finnish": "asunto-osake",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en bostadsrätt”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “asunto-osake”."
   },
   {
     "id": 53,
     "swedish": "ett hyresavtal",
     "finnish": "vuokrasopimus",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "Kan du förklara vad “ett hyresavtal” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “vuokrasopimus” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 54,
     "swedish": "en bostadsyta",
     "finnish": "asuinpinta-ala",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en bostadsyta” flera gånger.",
+    "sentenceFinnish": "Ilmaus “asuinpinta-ala” esiintyy raportissa useita kertoja."
   },
   {
     "id": 55,
     "swedish": "en fastighetsägare",
     "finnish": "kiinteistönomistaja",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en fastighetsägare” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “kiinteistönomistaja”."
   },
   {
     "id": 56,
     "swedish": "en underhållskostnad",
     "finnish": "ylläpitokustannus",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en underhållskostnad” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “ylläpitokustannus”."
   },
   {
     "id": 57,
     "swedish": "en renovering",
     "finnish": "peruskorjaus",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en renovering”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “peruskorjaus”."
   },
   {
     "id": 58,
     "swedish": "en bostadsmarknad",
     "finnish": "asuntomarkkinat",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "Kan du förklara vad “en bostadsmarknad” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “asuntomarkkinat” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 59,
     "swedish": "en säkerhetsföreskrift",
     "finnish": "turvallisuusmääräys",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en säkerhetsföreskrift” flera gånger.",
+    "sentenceFinnish": "Ilmaus “turvallisuusmääräys” esiintyy raportissa useita kertoja."
   },
   {
     "id": 60,
     "swedish": "en energiförbrukning",
     "finnish": "energiankulutus",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en energiförbrukning” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “energiankulutus”."
   },
   {
     "id": 61,
     "swedish": "en boendekostnad",
     "finnish": "asumiskustannus",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en boendekostnad” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “asumiskustannus”."
   },
   {
     "id": 62,
     "swedish": "en planlösning",
     "finnish": "pohjaratkaisu",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en planlösning”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “pohjaratkaisu”."
   },
   {
     "id": 63,
     "swedish": "en hyresgäst",
     "finnish": "vuokralainen",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "Kan du förklara vad “en hyresgäst” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “vuokralainen” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 64,
     "swedish": "en hyresvärd",
     "finnish": "vuokranantaja",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en hyresvärd” flera gånger.",
+    "sentenceFinnish": "Ilmaus “vuokranantaja” esiintyy raportissa useita kertoja."
   },
   {
     "id": 65,
     "swedish": "ett besiktningsprotokoll",
     "finnish": "tarkastuspöytäkirja",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “ett besiktningsprotokoll” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “tarkastuspöytäkirja”."
   },
   {
     "id": 66,
     "swedish": "en byggnadsarbetare",
     "finnish": "rakennustyöntekijä",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en byggnadsarbetare” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “rakennustyöntekijä”."
   },
   {
     "id": 67,
     "swedish": "en inflyttning",
     "finnish": "muutto asuntoon",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en inflyttning”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “muutto asuntoon”."
   },
   {
     "id": 68,
     "swedish": "en uppvärmning",
     "finnish": "lämmitys",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "Kan du förklara vad “en uppvärmning” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “lämmitys” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 69,
     "swedish": "ett ventilationssystem",
     "finnish": "ilmanvaihtojärjestelmä",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “ett ventilationssystem” flera gånger.",
+    "sentenceFinnish": "Ilmaus “ilmanvaihtojärjestelmä” esiintyy raportissa useita kertoja."
   },
   {
     "id": 70,
     "swedish": "en avloppsledning",
     "finnish": "viemäriputki",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en avloppsledning” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “viemäriputki”."
   },
   {
     "id": 71,
     "swedish": "en fastighetsskatt",
     "finnish": "kiinteistövero",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en fastighetsskatt” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “kiinteistövero”."
   },
   {
     "id": 72,
     "swedish": "en elförbrukning",
     "finnish": "sähkönkulutus",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en elförbrukning”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “sähkönkulutus”."
   },
   {
     "id": 73,
     "swedish": "en bygglovsansökan",
     "finnish": "rakennuslupahakemus",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "Kan du förklara vad “en bygglovsansökan” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “rakennuslupahakemus” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 74,
     "swedish": "en bostadsförmedling",
     "finnish": "asunnonvälitys",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en bostadsförmedling” flera gånger.",
+    "sentenceFinnish": "Ilmaus “asunnonvälitys” esiintyy raportissa useita kertoja."
   },
   {
     "id": 75,
     "swedish": "en driftskostnad",
     "finnish": "käyttökustannus",
     "level": "B1",
-    "category": "Asuminen"
+    "category": "Asuminen",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en driftskostnad” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “käyttökustannus”."
   },
   {
     "id": 76,
     "swedish": "en livsmedelsförsörjning",
     "finnish": "elintarvikehuolto",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en livsmedelsförsörjning” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “elintarvikehuolto”."
   },
   {
     "id": 77,
     "swedish": "en måltidsplanering",
     "finnish": "ateriasuunnittelu",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en måltidsplanering”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “ateriasuunnittelu”."
   },
   {
     "id": 78,
     "swedish": "en specialkost",
     "finnish": "erityisruokavalio",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "Kan du förklara vad “en specialkost” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “erityisruokavalio” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 79,
     "swedish": "en lunchservering",
     "finnish": "lounastarjoilu",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en lunchservering” flera gånger.",
+    "sentenceFinnish": "Ilmaus “lounastarjoilu” esiintyy raportissa useita kertoja."
   },
   {
     "id": 80,
     "swedish": "en middagsservering",
     "finnish": "päivällistarjoilu",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en middagsservering” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “päivällistarjoilu”."
   },
   {
     "id": 81,
     "swedish": "ett fullkornsbröd",
     "finnish": "täysjyväleipä",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett fullkornsbröd” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “täysjyväleipä”."
   },
   {
     "id": 82,
     "swedish": "en mejeriprodukt",
     "finnish": "maitotuote",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en mejeriprodukt”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “maitotuote”."
   },
   {
     "id": 83,
     "swedish": "en proteinkälla",
     "finnish": "proteiininlähde",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "Kan du förklara vad “en proteinkälla” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “proteiininlähde” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 84,
     "swedish": "ett livsmedel",
     "finnish": "elintarvike",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “ett livsmedel” flera gånger.",
+    "sentenceFinnish": "Ilmaus “elintarvike” esiintyy raportissa useita kertoja."
   },
   {
     "id": 85,
     "swedish": "en näringsdeklaration",
     "finnish": "ravintoarvomerkintä",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en näringsdeklaration” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “ravintoarvomerkintä”."
   },
   {
     "id": 86,
     "swedish": "en råvara",
     "finnish": "raaka-aine",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en råvara” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “raaka-aine”."
   },
   {
     "id": 87,
     "swedish": "en portionsstorlek",
     "finnish": "annoskoko",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en portionsstorlek”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “annoskoko”."
   },
   {
     "id": 88,
     "swedish": "en kryddblandning",
     "finnish": "mausteseos",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "Kan du förklara vad “en kryddblandning” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “mausteseos” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 89,
     "swedish": "en hållbarhetstid",
     "finnish": "säilyvyysaika",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en hållbarhetstid” flera gånger.",
+    "sentenceFinnish": "Ilmaus “säilyvyysaika” esiintyy raportissa useita kertoja."
   },
   {
     "id": 90,
     "swedish": "en ingrediensförteckning",
     "finnish": "ainesosaluettelo",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en ingrediensförteckning” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “ainesosaluettelo”."
   },
   {
     "id": 91,
     "swedish": "en allergenmärkning",
     "finnish": "allergeenimerkintä",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en allergenmärkning” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “allergeenimerkintä”."
   },
   {
     "id": 92,
     "swedish": "en kylkedja",
     "finnish": "kylmäketju",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en kylkedja”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “kylmäketju”."
   },
   {
     "id": 93,
     "swedish": "livsmedelshygien",
     "finnish": "elintarvikehygienia",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "Kan du förklara vad “livsmedelshygien” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “elintarvikehygienia” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 94,
     "swedish": "en måltidsservice",
     "finnish": "ateriapalvelu",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en måltidsservice” flera gånger.",
+    "sentenceFinnish": "Ilmaus “ateriapalvelu” esiintyy raportissa useita kertoja."
   },
   {
     "id": 95,
     "swedish": "en leveranskedja",
     "finnish": "toimitusketju",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en leveranskedja” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “toimitusketju”."
   },
   {
     "id": 96,
     "swedish": "en livsmedelskontroll",
     "finnish": "elintarvikevalvonta",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en livsmedelskontroll” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “elintarvikevalvonta”."
   },
   {
     "id": 97,
     "swedish": "en portionsförpackning",
     "finnish": "annospakkaus",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en portionsförpackning”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “annospakkaus”."
   },
   {
     "id": 98,
     "swedish": "ett bäst före-datum",
     "finnish": "parasta ennen -päiväys",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "Kan du förklara vad “ett bäst före-datum” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “parasta ennen -päiväys” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 99,
     "swedish": "en produktmärkning",
     "finnish": "tuotemerkintä",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en produktmärkning” flera gånger.",
+    "sentenceFinnish": "Ilmaus “tuotemerkintä” esiintyy raportissa useita kertoja."
   },
   {
     "id": 100,
     "swedish": "en serveringsanvisning",
     "finnish": "tarjoiluohje",
     "level": "B1",
-    "category": "Ruoka ja palvelut"
+    "category": "Ruoka ja palvelut",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en serveringsanvisning” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “tarjoiluohje”."
   },
   {
     "id": 101,
     "swedish": "en timme",
     "finnish": "tunti",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en timme” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “tunti”."
   },
   {
     "id": 102,
     "swedish": "en minut",
     "finnish": "minuutti",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en minut”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “minuutti”."
   },
   {
     "id": 103,
     "swedish": "en sekund",
     "finnish": "sekunti",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "Kan du förklara vad “en sekund” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “sekunti” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 104,
     "swedish": "en kalender",
     "finnish": "kalenteri",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en kalender” flera gånger.",
+    "sentenceFinnish": "Ilmaus “kalenteri” esiintyy raportissa useita kertoja."
   },
   {
     "id": 105,
     "swedish": "en tidtabell",
     "finnish": "aikataulu",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en tidtabell” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “aikataulu”."
   },
   {
     "id": 106,
     "swedish": "fritid",
     "finnish": "vapaa-aika",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “fritid” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “vapaa-aika”."
   },
   {
     "id": 107,
     "swedish": "en vardag",
     "finnish": "arkipäivä",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en vardag”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “arkipäivä”."
   },
   {
     "id": 108,
     "swedish": "en helg",
     "finnish": "viikonloppu",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "Kan du förklara vad “en helg” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “viikonloppu” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 109,
     "swedish": "en semester",
     "finnish": "loma",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en semester” flera gånger.",
+    "sentenceFinnish": "Ilmaus “loma” esiintyy raportissa useita kertoja."
   },
   {
     "id": 110,
     "swedish": "en ledighet",
     "finnish": "vapaa, vapaapäivä",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en ledighet” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “vapaa, vapaapäivä”."
   },
   {
     "id": 111,
     "swedish": "en rutin",
     "finnish": "rutiini",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en rutin” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “rutiini”."
   },
   {
     "id": 112,
     "swedish": "en uppgift",
     "finnish": "tehtävä",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en uppgift”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “tehtävä”."
   },
   {
     "id": 113,
@@ -810,798 +1034,1026 @@
     "level": "B1",
     "category": "Aika ja arki",
     "exampleSwedish": "Planen behöver uppdateras före nästa möte.",
-    "exampleFinnish": "Suunnitelma täytyy päivittää ennen seuraavaa kokousta."
+    "exampleFinnish": "Suunnitelma täytyy päivittää ennen seuraavaa kokousta.",
+    "sentenceSwedish": "Kan du förklara vad “en plan” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “suunnitelma” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 114,
     "swedish": "en lista",
     "finnish": "lista",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en lista” flera gånger.",
+    "sentenceFinnish": "Ilmaus “lista” esiintyy raportissa useita kertoja."
   },
   {
     "id": 115,
     "swedish": "en förmiddag",
     "finnish": "aamupäivä",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en förmiddag” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “aamupäivä”."
   },
   {
     "id": 116,
     "swedish": "en avslutning",
     "finnish": "päätös, lopetus",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en avslutning” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “päätös, lopetus”."
   },
   {
     "id": 117,
     "swedish": "en fortsättning",
     "finnish": "jatko",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en fortsättning”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “jatko”."
   },
   {
     "id": 118,
     "swedish": "en deadline",
     "finnish": "määräaika",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "Kan du förklara vad “en deadline” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “määräaika” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 119,
     "swedish": "en kalendervecka",
     "finnish": "kalenteriviikko",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en kalendervecka” flera gånger.",
+    "sentenceFinnish": "Ilmaus “kalenteriviikko” esiintyy raportissa useita kertoja."
   },
   {
     "id": 120,
     "swedish": "en födelsedag",
     "finnish": "syntymäpäivä",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en födelsedag” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “syntymäpäivä”."
   },
   {
     "id": 121,
     "swedish": "ett datum",
     "finnish": "päivämäärä",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett datum” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “päivämäärä”."
   },
   {
     "id": 122,
     "swedish": "en kalenderdag",
     "finnish": "kalenteripäivä",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en kalenderdag”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “kalenteripäivä”."
   },
   {
     "id": 123,
     "swedish": "ett dröjsmål",
     "finnish": "viivästys",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "Kan du förklara vad “ett dröjsmål” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “viivästys” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 124,
     "swedish": "en väntan",
     "finnish": "odotus",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en väntan” flera gånger.",
+    "sentenceFinnish": "Ilmaus “odotus” esiintyy raportissa useita kertoja."
   },
   {
     "id": 125,
     "swedish": "sömn",
     "finnish": "uni",
     "level": "B1",
-    "category": "Aika ja arki"
+    "category": "Aika ja arki",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “sömn” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “uni”."
   },
   {
     "id": 126,
     "swedish": "en kropp",
     "finnish": "keho",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en kropp” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “keho”."
   },
   {
     "id": 127,
     "swedish": "ett huvud",
     "finnish": "pää",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “ett huvud”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “pää”."
   },
   {
     "id": 128,
     "swedish": "ett ansikte",
     "finnish": "kasvot",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "Kan du förklara vad “ett ansikte” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “kasvot” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 129,
     "swedish": "en hand",
     "finnish": "käsi",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en hand” flera gånger.",
+    "sentenceFinnish": "Ilmaus “käsi” esiintyy raportissa useita kertoja."
   },
   {
     "id": 130,
     "swedish": "en arm",
     "finnish": "käsivarsi",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en arm” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “käsivarsi”."
   },
   {
     "id": 131,
     "swedish": "ett ben",
     "finnish": "jalka, luu",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett ben” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “jalka, luu”."
   },
   {
     "id": 132,
     "swedish": "en fot",
     "finnish": "jalkaterä",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en fot”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “jalkaterä”."
   },
   {
     "id": 133,
     "swedish": "en rygg",
     "finnish": "selkä",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "Kan du förklara vad “en rygg” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “selkä” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 134,
     "swedish": "en mage",
     "finnish": "vatsa",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en mage” flera gånger.",
+    "sentenceFinnish": "Ilmaus “vatsa” esiintyy raportissa useita kertoja."
   },
   {
     "id": 135,
     "swedish": "en tand",
     "finnish": "hammas",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en tand” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “hammas”."
   },
   {
     "id": 136,
     "swedish": "en smärta",
     "finnish": "kipu",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en smärta” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “kipu”."
   },
   {
     "id": 137,
     "swedish": "en sjukdom",
     "finnish": "sairaus",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en sjukdom”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “sairaus”."
   },
   {
     "id": 138,
     "swedish": "en förkylning",
     "finnish": "flunssa",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "Kan du förklara vad “en förkylning” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “flunssa” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 139,
     "swedish": "en feber",
     "finnish": "kuume",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en feber” flera gånger.",
+    "sentenceFinnish": "Ilmaus “kuume” esiintyy raportissa useita kertoja."
   },
   {
     "id": 140,
     "swedish": "en medicin",
     "finnish": "lääke",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en medicin” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “lääke”."
   },
   {
     "id": 141,
     "swedish": "ett recept",
     "finnish": "resepti",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett recept” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “resepti”."
   },
   {
     "id": 142,
     "swedish": "en vårdcentral",
     "finnish": "terveysasema",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en vårdcentral”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “terveysasema”."
   },
   {
     "id": 143,
     "swedish": "en undersökning",
     "finnish": "tutkimus, tarkastus",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "Kan du förklara vad “en undersökning” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “tutkimus, tarkastus” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 144,
     "swedish": "en behandling",
     "finnish": "hoito",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en behandling” flera gånger.",
+    "sentenceFinnish": "Ilmaus “hoito” esiintyy raportissa useita kertoja."
   },
   {
     "id": 145,
     "swedish": "en olycka",
     "finnish": "onnettomuus",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en olycka” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “onnettomuus”."
   },
   {
     "id": 146,
     "swedish": "en skada",
     "finnish": "vamma, vahinko",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en skada” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “vamma, vahinko”."
   },
   {
     "id": 147,
     "swedish": "en allergi",
     "finnish": "allergia",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en allergi”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “allergia”."
   },
   {
     "id": 148,
     "swedish": "en motion",
     "finnish": "liikunta",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "Kan du förklara vad “en motion” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “liikunta” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 149,
     "swedish": "en muskel",
     "finnish": "lihas",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en muskel” flera gånger.",
+    "sentenceFinnish": "Ilmaus “lihas” esiintyy raportissa useita kertoja."
   },
   {
     "id": 150,
     "swedish": "hälsa",
     "finnish": "terveys",
     "level": "B1",
-    "category": "Terveys"
+    "category": "Terveys",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “hälsa” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “terveys”."
   },
   {
     "id": 151,
     "swedish": "en resa",
     "finnish": "matka",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en resa” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “matka”."
   },
   {
     "id": 152,
     "swedish": "en biljett",
     "finnish": "lippu",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en biljett”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “lippu”."
   },
   {
     "id": 153,
     "swedish": "en station",
     "finnish": "asema",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "Kan du förklara vad “en station” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “asema” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 154,
     "swedish": "en hållplats",
     "finnish": "pysäkki",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en hållplats” flera gånger.",
+    "sentenceFinnish": "Ilmaus “pysäkki” esiintyy raportissa useita kertoja."
   },
   {
     "id": 155,
     "swedish": "en busshållplats",
     "finnish": "bussipysäkki",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en busshållplats” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “bussipysäkki”."
   },
   {
     "id": 156,
     "swedish": "ett tåg",
     "finnish": "juna",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett tåg” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “juna”."
   },
   {
     "id": 157,
     "swedish": "en buss",
     "finnish": "bussi",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en buss”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “bussi”."
   },
   {
     "id": 158,
     "swedish": "en bil",
     "finnish": "auto",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "Kan du förklara vad “en bil” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “auto” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 159,
     "swedish": "en cykel",
     "finnish": "polkupyörä",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en cykel” flera gånger.",
+    "sentenceFinnish": "Ilmaus “polkupyörä” esiintyy raportissa useita kertoja."
   },
   {
     "id": 160,
     "swedish": "en väg",
     "finnish": "tie",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en väg” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “tie”."
   },
   {
     "id": 161,
     "swedish": "en gata",
     "finnish": "katu",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en gata” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “katu”."
   },
   {
     "id": 162,
     "swedish": "en korsning",
     "finnish": "risteys",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en korsning”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “risteys”."
   },
   {
     "id": 163,
     "swedish": "en karta",
     "finnish": "kartta",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "Kan du förklara vad “en karta” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “kartta” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 164,
     "swedish": "en adress",
     "finnish": "osoite",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en adress” flera gånger.",
+    "sentenceFinnish": "Ilmaus “osoite” esiintyy raportissa useita kertoja."
   },
   {
     "id": 165,
     "swedish": "en flygplats",
     "finnish": "lentokenttä",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en flygplats” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “lentokenttä”."
   },
   {
     "id": 166,
     "swedish": "ett flygplan",
     "finnish": "lentokone",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett flygplan” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “lentokone”."
   },
   {
     "id": 167,
     "swedish": "en hamn",
     "finnish": "satama",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en hamn”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “satama”."
   },
   {
     "id": 168,
     "swedish": "en färja",
     "finnish": "lautta",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "Kan du förklara vad “en färja” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “lautta” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 169,
     "swedish": "ett bagage",
     "finnish": "matkatavarat",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “ett bagage” flera gånger.",
+    "sentenceFinnish": "Ilmaus “matkatavarat” esiintyy raportissa useita kertoja."
   },
   {
     "id": 170,
     "swedish": "en resväska",
     "finnish": "matkalaukku",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en resväska” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “matkalaukku”."
   },
   {
     "id": 171,
     "swedish": "ett pass",
     "finnish": "passi",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett pass” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “passi”."
   },
   {
     "id": 172,
     "swedish": "en trafikolycka",
     "finnish": "liikenneonnettomuus",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en trafikolycka”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “liikenneonnettomuus”."
   },
   {
     "id": 173,
     "swedish": "en avgång",
     "finnish": "lähtö",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "Kan du förklara vad “en avgång” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “lähtö” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 174,
     "swedish": "en ankomst",
     "finnish": "saapuminen",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en ankomst” flera gånger.",
+    "sentenceFinnish": "Ilmaus “saapuminen” esiintyy raportissa useita kertoja."
   },
   {
     "id": 175,
     "swedish": "en destination",
     "finnish": "määränpää",
     "level": "B1",
-    "category": "Matkustaminen"
+    "category": "Matkustaminen",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en destination” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “määränpää”."
   },
   {
     "id": 176,
     "swedish": "en butik",
     "finnish": "myymälä",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en butik” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “myymälä”."
   },
   {
     "id": 177,
     "swedish": "en affär",
     "finnish": "kauppa, liike",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en affär”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “kauppa, liike”."
   },
   {
     "id": 178,
     "swedish": "ett köpcentrum",
     "finnish": "kauppakeskus",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "Kan du förklara vad “ett köpcentrum” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “kauppakeskus” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 179,
     "swedish": "ett pris",
     "finnish": "hinta",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “ett pris” flera gånger.",
+    "sentenceFinnish": "Ilmaus “hinta” esiintyy raportissa useita kertoja."
   },
   {
     "id": 180,
     "swedish": "en rabatt",
     "finnish": "alennus",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en rabatt” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “alennus”."
   },
   {
     "id": 181,
     "swedish": "ett kvitto",
     "finnish": "kuitti",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett kvitto” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “kuitti”."
   },
   {
     "id": 182,
     "swedish": "en kassa",
     "finnish": "kassa",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en kassa”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “kassa”."
   },
   {
     "id": 183,
     "swedish": "en kundvagn",
     "finnish": "ostoskori",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "Kan du förklara vad “en kundvagn” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “ostoskori” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 184,
     "swedish": "en vara",
     "finnish": "tavara, tuote",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en vara” flera gånger.",
+    "sentenceFinnish": "Ilmaus “tavara, tuote” esiintyy raportissa useita kertoja."
   },
   {
     "id": 185,
     "swedish": "en storlek",
     "finnish": "koko",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en storlek” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “koko”."
   },
   {
     "id": 186,
     "swedish": "en färg",
     "finnish": "väri",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en färg” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “väri”."
   },
   {
     "id": 187,
     "swedish": "en beställning",
     "finnish": "tilaus",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en beställning”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “tilaus”."
   },
   {
     "id": 188,
     "swedish": "en leverans",
     "finnish": "toimitus",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "Kan du förklara vad “en leverans” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “toimitus” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 189,
     "swedish": "en retur",
     "finnish": "palautus",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en retur” flera gånger.",
+    "sentenceFinnish": "Ilmaus “palautus” esiintyy raportissa useita kertoja."
   },
   {
     "id": 190,
     "swedish": "en garanti",
     "finnish": "takuu",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en garanti” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “takuu”."
   },
   {
     "id": 191,
     "swedish": "ett apotek",
     "finnish": "apteekki",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett apotek” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “apteekki”."
   },
   {
     "id": 192,
     "swedish": "ett bibliotek",
     "finnish": "kirjasto",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “ett bibliotek”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “kirjasto”."
   },
   {
     "id": 193,
     "swedish": "ett postkontor",
     "finnish": "postitoimisto",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "Kan du förklara vad “ett postkontor” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “postitoimisto” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 194,
     "swedish": "en frisör",
     "finnish": "kampaaja",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en frisör” flera gånger.",
+    "sentenceFinnish": "Ilmaus “kampaaja” esiintyy raportissa useita kertoja."
   },
   {
     "id": 195,
     "swedish": "en restaurang",
     "finnish": "ravintola",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en restaurang” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “ravintola”."
   },
   {
     "id": 196,
     "swedish": "en meny",
     "finnish": "ruokalista",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en meny” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “ruokalista”."
   },
   {
     "id": 197,
     "swedish": "ett inköp",
     "finnish": "ostos, hankinta",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “ett inköp”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “ostos, hankinta”."
   },
   {
     "id": 198,
     "swedish": "en service",
     "finnish": "palvelu",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "Kan du förklara vad “en service” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “palvelu” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 199,
     "swedish": "en kundservice",
     "finnish": "asiakaspalvelu",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en kundservice” flera gånger.",
+    "sentenceFinnish": "Ilmaus “asiakaspalvelu” esiintyy raportissa useita kertoja."
   },
   {
     "id": 200,
     "swedish": "en reklamation",
     "finnish": "reklamaatio",
     "level": "B1",
-    "category": "Asiointi"
+    "category": "Asiointi",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en reklamation” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “reklamaatio”."
   },
   {
     "id": 201,
     "swedish": "en skola",
     "finnish": "koulu",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en skola” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “koulu”."
   },
   {
     "id": 202,
     "swedish": "en lektion",
     "finnish": "oppitunti",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en lektion”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “oppitunti”."
   },
   {
     "id": 203,
     "swedish": "en kurs",
     "finnish": "kurssi",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "Kan du förklara vad “en kurs” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “kurssi” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 204,
     "swedish": "en kursbok",
     "finnish": "kurssikirja",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en kursbok” flera gånger.",
+    "sentenceFinnish": "Ilmaus “kurssikirja” esiintyy raportissa useita kertoja."
   },
   {
     "id": 205,
     "swedish": "en läxa",
     "finnish": "läksy",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en läxa” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “läksy”."
   },
   {
     "id": 206,
     "swedish": "ett prov",
     "finnish": "koe",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett prov” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “koe”."
   },
   {
     "id": 207,
     "swedish": "ett betyg",
     "finnish": "arvosana",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “ett betyg”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “arvosana”."
   },
   {
     "id": 208,
     "swedish": "ett ämne",
     "finnish": "oppiaine, aihe",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "Kan du förklara vad “ett ämne” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “oppiaine, aihe” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 209,
     "swedish": "ett språk",
     "finnish": "kieli",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “ett språk” flera gånger.",
+    "sentenceFinnish": "Ilmaus “kieli” esiintyy raportissa useita kertoja."
   },
   {
     "id": 210,
     "swedish": "ett ord",
     "finnish": "sana",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “ett ord” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “sana”."
   },
   {
     "id": 211,
     "swedish": "en mening",
     "finnish": "lause",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en mening” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “lause”."
   },
   {
     "id": 212,
     "swedish": "en bokstav",
     "finnish": "kirjain",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en bokstav”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “kirjain”."
   },
   {
     "id": 213,
     "swedish": "en övning",
     "finnish": "harjoitus",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "Kan du förklara vad “en övning” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “harjoitus” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 214,
     "swedish": "en fråga",
     "finnish": "kysymys",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en fråga” flera gånger.",
+    "sentenceFinnish": "Ilmaus “kysymys” esiintyy raportissa useita kertoja."
   },
   {
     "id": 215,
     "swedish": "ett svar",
     "finnish": "vastaus",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “ett svar” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “vastaus”."
   },
   {
     "id": 216,
     "swedish": "en översättning",
     "finnish": "käännös",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en översättning” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “käännös”."
   },
   {
     "id": 217,
     "swedish": "en kunskap",
     "finnish": "tieto, osaaminen",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en kunskap”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “tieto, osaaminen”."
   },
   {
     "id": 218,
     "swedish": "en färdighet",
     "finnish": "taito",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "Kan du förklara vad “en färdighet” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “taito” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 219,
     "swedish": "en examen",
     "finnish": "tutkinto",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en examen” flera gånger.",
+    "sentenceFinnish": "Ilmaus “tutkinto” esiintyy raportissa useita kertoja."
   },
   {
     "id": 220,
     "swedish": "ett universitet",
     "finnish": "yliopisto",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “ett universitet” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “yliopisto”."
   },
   {
     "id": 221,
     "swedish": "en högskola",
     "finnish": "korkeakoulu",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en högskola” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “korkeakoulu”."
   },
   {
     "id": 222,
     "swedish": "en utbildning",
     "finnish": "koulutus",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en utbildning”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “koulutus”."
   },
   {
     "id": 223,
     "swedish": "en anteckning",
     "finnish": "muistiinpano",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "Kan du förklara vad “en anteckning” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “muistiinpano” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 224,
     "swedish": "ett schema",
     "finnish": "lukujärjestys, aikataulu",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “ett schema” flera gånger.",
+    "sentenceFinnish": "Ilmaus “lukujärjestys, aikataulu” esiintyy raportissa useita kertoja."
   },
   {
     "id": 225,
     "swedish": "en rast",
     "finnish": "välitunti, tauko",
     "level": "B1",
-    "category": "Opiskelu"
+    "category": "Opiskelu",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en rast” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “välitunti, tauko”."
   },
   {
     "id": 226,
     "swedish": "ett arbete",
     "finnish": "työ",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett arbete” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “työ”."
   },
   {
     "id": 227,
@@ -1610,70 +2062,90 @@
     "level": "B1",
     "category": "Työ",
     "exampleSwedish": "Arbetsplatsen ska vara trygg för alla anställda.",
-    "exampleFinnish": "Työpaikan tulee olla turvallinen kaikille työntekijöille."
+    "exampleFinnish": "Työpaikan tulee olla turvallinen kaikille työntekijöille.",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en arbetsplats”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “työpaikka”."
   },
   {
     "id": 228,
     "swedish": "ett yrke",
     "finnish": "ammatti",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Kan du förklara vad “ett yrke” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “ammatti” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 229,
     "swedish": "en arbetsdag",
     "finnish": "työpäivä",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en arbetsdag” flera gånger.",
+    "sentenceFinnish": "Ilmaus “työpäivä” esiintyy raportissa useita kertoja."
   },
   {
     "id": 230,
     "swedish": "en arbetstid",
     "finnish": "työaika",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en arbetstid” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “työaika”."
   },
   {
     "id": 231,
     "swedish": "en lön",
     "finnish": "palkka",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en lön” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “palkka”."
   },
   {
     "id": 232,
     "swedish": "en ansökan",
     "finnish": "hakemus",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en ansökan”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “hakemus”."
   },
   {
     "id": 233,
     "swedish": "en intervju",
     "finnish": "haastattelu",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Kan du förklara vad “en intervju” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “haastattelu” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 234,
     "swedish": "ett anställningsavtal",
     "finnish": "työsopimus",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “ett anställningsavtal” flera gånger.",
+    "sentenceFinnish": "Ilmaus “työsopimus” esiintyy raportissa useita kertoja."
   },
   {
     "id": 235,
     "swedish": "en arbetsuppgift",
     "finnish": "työtehtävä",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en arbetsuppgift” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “työtehtävä”."
   },
   {
     "id": 236,
     "swedish": "ett kontor",
     "finnish": "toimisto",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett kontor” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “toimisto”."
   },
   {
     "id": 237,
@@ -1682,42 +2154,54 @@
     "level": "B1",
     "category": "Työ",
     "exampleSwedish": "Vi går igenom förslaget på mötet i morgon.",
-    "exampleFinnish": "Käymme ehdotuksen läpi huomisen kokouksessa."
+    "exampleFinnish": "Käymme ehdotuksen läpi huomisen kokouksessa.",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “ett möte”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “kokous”."
   },
   {
     "id": 238,
     "swedish": "en arbetsgrupp",
     "finnish": "työryhmä",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Kan du förklara vad “en arbetsgrupp” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “työryhmä” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 239,
     "swedish": "en rapport",
     "finnish": "raportti",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en rapport” flera gånger.",
+    "sentenceFinnish": "Ilmaus “raportti” esiintyy raportissa useita kertoja."
   },
   {
     "id": 240,
     "swedish": "ett dokument",
     "finnish": "asiakirja",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “ett dokument” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “asiakirja”."
   },
   {
     "id": 241,
     "swedish": "en arbetsledning",
     "finnish": "työnjohto",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en arbetsledning” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “työnjohto”."
   },
   {
     "id": 242,
     "swedish": "en kompetens",
     "finnish": "osaaminen, pätevyys",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en kompetens”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “osaaminen, pätevyys”."
   },
   {
     "id": 243,
@@ -1726,56 +2210,72 @@
     "level": "B1",
     "category": "Työ",
     "exampleSwedish": "Det är viktigt att ansvaret är tydligt fördelat.",
-    "exampleFinnish": "On tärkeää, että vastuut on jaettu selkeästi."
+    "exampleFinnish": "On tärkeää, että vastuut on jaettu selkeästi.",
+    "sentenceSwedish": "Kan du förklara vad “ett ansvar” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “vastuu” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 244,
     "swedish": "en arbetsmiljö",
     "finnish": "työympäristö",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en arbetsmiljö” flera gånger.",
+    "sentenceFinnish": "Ilmaus “työympäristö” esiintyy raportissa useita kertoja."
   },
   {
     "id": 245,
     "swedish": "en arbetskamrat",
     "finnish": "työkaveri",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en arbetskamrat” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “työkaveri”."
   },
   {
     "id": 246,
     "swedish": "en personalchef",
     "finnish": "henkilöstöpäällikkö",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en personalchef” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “henkilöstöpäällikkö”."
   },
   {
     "id": 247,
     "swedish": "en arbetssökande",
     "finnish": "työnhakija",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en arbetssökande”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “työnhakija”."
   },
   {
     "id": 248,
     "swedish": "en uppsägning",
     "finnish": "irtisanominen",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Kan du förklara vad “en uppsägning” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “irtisanominen” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 249,
     "swedish": "en arbetsintervju",
     "finnish": "työhaastattelu",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en arbetsintervju” flera gånger.",
+    "sentenceFinnish": "Ilmaus “työhaastattelu” esiintyy raportissa useita kertoja."
   },
   {
     "id": 250,
     "swedish": "ett arbetsliv",
     "finnish": "työelämä",
     "level": "B1",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “ett arbetsliv” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “työelämä”."
   },
   {
     "id": 251,
@@ -1784,21 +2284,27 @@
     "level": "B1",
     "category": "Viestintä",
     "exampleSwedish": "Diskussionen ledde till ett konkret förslag.",
-    "exampleFinnish": "Keskustelu johti konkreettiseen ehdotukseen."
+    "exampleFinnish": "Keskustelu johti konkreettiseen ehdotukseen.",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en diskussion” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “keskustelu”."
   },
   {
     "id": 252,
     "swedish": "en åsikt",
     "finnish": "mielipide",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en åsikt”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “mielipide”."
   },
   {
     "id": 253,
     "swedish": "ett förslag",
     "finnish": "ehdotus",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "Kan du förklara vad “ett förslag” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “ehdotus” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 254,
@@ -1807,28 +2313,36 @@
     "level": "B1",
     "category": "Viestintä",
     "exampleSwedish": "Vi kom överens om en ny tidtabell.",
-    "exampleFinnish": "Sovimme uudesta aikataulusta."
+    "exampleFinnish": "Sovimme uudesta aikataulusta.",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en överenskommelse” flera gånger.",
+    "sentenceFinnish": "Ilmaus “sopimus, yhteisymmärrys” esiintyy raportissa useita kertoja."
   },
   {
     "id": 255,
     "swedish": "en förhandling",
     "finnish": "neuvottelu",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en förhandling” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “neuvottelu”."
   },
   {
     "id": 256,
     "swedish": "en synpunkt",
     "finnish": "näkökohta, mielipide",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en synpunkt” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “näkökohta, mielipide”."
   },
   {
     "id": 257,
     "swedish": "en kommentar",
     "finnish": "kommentti",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en kommentar”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “kommentti”."
   },
   {
     "id": 258,
@@ -1837,35 +2351,45 @@
     "level": "B1",
     "category": "Viestintä",
     "exampleSwedish": "Tack för återkopplingen, vi tar med den i planeringen.",
-    "exampleFinnish": "Kiitos palautteesta, otamme sen huomioon suunnittelussa."
+    "exampleFinnish": "Kiitos palautteesta, otamme sen huomioon suunnittelussa.",
+    "sentenceSwedish": "Kan du förklara vad “en återkoppling” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “palaute” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 259,
     "swedish": "en kommunikation",
     "finnish": "viestintä",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en kommunikation” flera gånger.",
+    "sentenceFinnish": "Ilmaus “viestintä” esiintyy raportissa useita kertoja."
   },
   {
     "id": 260,
     "swedish": "en kontakt",
     "finnish": "yhteys, kontakti",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en kontakt” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “yhteys, kontakti”."
   },
   {
     "id": 261,
     "swedish": "en förfrågan",
     "finnish": "tiedustelu",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en förfrågan” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “tiedustelu”."
   },
   {
     "id": 262,
     "swedish": "ett klagomål",
     "finnish": "valitus, reklamaatio",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “ett klagomål”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “valitus, reklamaatio”."
   },
   {
     "id": 263,
@@ -1874,35 +2398,45 @@
     "level": "B1",
     "category": "Viestintä",
     "exampleSwedish": "Hon framförde flera välgrundade argument.",
-    "exampleFinnish": "Hän esitti useita hyvin perusteltuja näkökulmia."
+    "exampleFinnish": "Hän esitti useita hyvin perusteltuja näkökulmia.",
+    "sentenceSwedish": "Kan du förklara vad “ett argument” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “perustelu, argumentti” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 264,
     "swedish": "en fördel",
     "finnish": "etu, hyöty",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en fördel” flera gånger.",
+    "sentenceFinnish": "Ilmaus “etu, hyöty” esiintyy raportissa useita kertoja."
   },
   {
     "id": 265,
     "swedish": "en nackdel",
     "finnish": "haitta, huono puoli",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en nackdel” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “haitta, huono puoli”."
   },
   {
     "id": 266,
     "swedish": "en tolkning",
     "finnish": "tulkinta",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en tolkning” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “tulkinta”."
   },
   {
     "id": 267,
     "swedish": "en beskrivning",
     "finnish": "kuvaus",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en beskrivning”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “kuvaus”."
   },
   {
     "id": 268,
@@ -1911,56 +2445,72 @@
     "level": "B1",
     "category": "Viestintä",
     "exampleSwedish": "Sammanfattningen beskriver de viktigaste resultaten.",
-    "exampleFinnish": "Yhteenveto kuvaa tärkeimmät tulokset."
+    "exampleFinnish": "Yhteenveto kuvaa tärkeimmät tulokset.",
+    "sentenceSwedish": "Kan du förklara vad “en sammanfattning” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “yhteenveto” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 269,
     "swedish": "en instruktion",
     "finnish": "ohje",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en instruktion” flera gånger.",
+    "sentenceFinnish": "Ilmaus “ohje” esiintyy raportissa useita kertoja."
   },
   {
     "id": 270,
     "swedish": "en anvisning",
     "finnish": "ohje, opastus",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en anvisning” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “ohje, opastus”."
   },
   {
     "id": 271,
     "swedish": "ett språkbruk",
     "finnish": "kielenkäyttö",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett språkbruk” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “kielenkäyttö”."
   },
   {
     "id": 272,
     "swedish": "ett uttal",
     "finnish": "ääntäminen",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “ett uttal”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “ääntäminen”."
   },
   {
     "id": 273,
     "swedish": "en ton",
     "finnish": "sävy, äänensävy",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "Kan du förklara vad “en ton” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “sävy, äänensävy” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 274,
     "swedish": "en formulering",
     "finnish": "sanamuoto",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en formulering” flera gånger.",
+    "sentenceFinnish": "Ilmaus “sanamuoto” esiintyy raportissa useita kertoja."
   },
   {
     "id": 275,
     "swedish": "ett missförstånd",
     "finnish": "väärinkäsitys",
     "level": "B1",
-    "category": "Viestintä"
+    "category": "Viestintä",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “ett missförstånd” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “väärinkäsitys”."
   },
   {
     "id": 276,
@@ -1969,84 +2519,108 @@
     "level": "B1",
     "category": "Talous",
     "exampleSwedish": "Företagets ekonomi har förbättrats under året.",
-    "exampleFinnish": "Yrityksen talous on parantunut vuoden aikana."
+    "exampleFinnish": "Yrityksen talous on parantunut vuoden aikana.",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en ekonomi” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “talous”."
   },
   {
     "id": 277,
     "swedish": "en inkomst",
     "finnish": "tulo",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en inkomst”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “tulo”."
   },
   {
     "id": 278,
     "swedish": "en utgift",
     "finnish": "meno, kulu",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "Kan du förklara vad “en utgift” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “meno, kulu” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 279,
     "swedish": "en budget",
     "finnish": "budjetti",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en budget” flera gånger.",
+    "sentenceFinnish": "Ilmaus “budjetti” esiintyy raportissa useita kertoja."
   },
   {
     "id": 280,
     "swedish": "en betalning",
     "finnish": "maksu",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en betalning” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “maksu”."
   },
   {
     "id": 281,
     "swedish": "en räkning",
     "finnish": "lasku",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en räkning” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “lasku”."
   },
   {
     "id": 282,
     "swedish": "en faktura",
     "finnish": "lasku",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en faktura”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “lasku”."
   },
   {
     "id": 283,
     "swedish": "en skuld",
     "finnish": "velka",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "Kan du förklara vad “en skuld” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “velka” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 284,
     "swedish": "ett lån",
     "finnish": "laina",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “ett lån” flera gånger.",
+    "sentenceFinnish": "Ilmaus “laina” esiintyy raportissa useita kertoja."
   },
   {
     "id": 285,
     "swedish": "en ränta",
     "finnish": "korko",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en ränta” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “korko”."
   },
   {
     "id": 286,
     "swedish": "en avgift",
     "finnish": "maksu, maksuosuus",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en avgift” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “maksu, maksuosuus”."
   },
   {
     "id": 287,
     "swedish": "en skatt",
     "finnish": "vero",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en skatt”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “vero”."
   },
   {
     "id": 288,
@@ -2055,105 +2629,135 @@
     "level": "B1",
     "category": "Talous",
     "exampleSwedish": "Vi behöver bedöma lönsamheten innan beslutet fattas.",
-    "exampleFinnish": "Kannattavuus täytyy arvioida ennen päätöksen tekemistä."
+    "exampleFinnish": "Kannattavuus täytyy arvioida ennen päätöksen tekemistä.",
+    "sentenceSwedish": "Kan du förklara vad “en vinst” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “voitto” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 289,
     "swedish": "en kostnad",
     "finnish": "kustannus",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en kostnad” flera gånger.",
+    "sentenceFinnish": "Ilmaus “kustannus” esiintyy raportissa useita kertoja."
   },
   {
     "id": 290,
     "swedish": "en besparing",
     "finnish": "säästö",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en besparing” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “säästö”."
   },
   {
     "id": 291,
     "swedish": "en försäljning",
     "finnish": "myynti",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en försäljning” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “myynti”."
   },
   {
     "id": 292,
     "swedish": "en förfallodag",
     "finnish": "eräpäivä",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en förfallodag”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “eräpäivä”."
   },
   {
     "id": 293,
     "swedish": "en bank",
     "finnish": "pankki",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "Kan du förklara vad “en bank” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “pankki” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 294,
     "swedish": "ett konto",
     "finnish": "tili",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “ett konto” flera gånger.",
+    "sentenceFinnish": "Ilmaus “tili” esiintyy raportissa useita kertoja."
   },
   {
     "id": 295,
     "swedish": "ett bankkort",
     "finnish": "pankkikortti",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “ett bankkort” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “pankkikortti”."
   },
   {
     "id": 296,
     "swedish": "en överföring",
     "finnish": "tilisiirto",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en överföring” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “tilisiirto”."
   },
   {
     "id": 297,
     "swedish": "ett kontoutdrag",
     "finnish": "tiliote",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “ett kontoutdrag”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “tiliote”."
   },
   {
     "id": 298,
     "swedish": "ett prisförslag",
     "finnish": "hintatarjous",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "Kan du förklara vad “ett prisförslag” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “hintatarjous” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 299,
     "swedish": "en ersättning",
     "finnish": "korvaus, korvaussumma",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en ersättning” flera gånger.",
+    "sentenceFinnish": "Ilmaus “korvaus, korvaussumma” esiintyy raportissa useita kertoja."
   },
   {
     "id": 300,
     "swedish": "ett bidrag",
     "finnish": "avustus, tuki",
     "level": "B1",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “ett bidrag” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “avustus, tuki”."
   },
   {
     "id": 301,
     "swedish": "ett samhälle",
     "finnish": "yhteiskunta",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett samhälle” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “yhteiskunta”."
   },
   {
     "id": 302,
     "swedish": "en kommun",
     "finnish": "kunta",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en kommun”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “kunta”."
   },
   {
     "id": 303,
@@ -2162,35 +2766,45 @@
     "level": "B1",
     "category": "Yhteiskunta",
     "exampleSwedish": "Myndigheten behandlar ansökan inom tre veckor.",
-    "exampleFinnish": "Viranomainen käsittelee hakemuksen kolmen viikon kuluessa."
+    "exampleFinnish": "Viranomainen käsittelee hakemuksen kolmen viikon kuluessa.",
+    "sentenceSwedish": "Kan du förklara vad “en myndighet” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “viranomainen” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 304,
     "swedish": "en ansökningsblankett",
     "finnish": "hakemuslomake",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en ansökningsblankett” flera gånger.",
+    "sentenceFinnish": "Ilmaus “hakemuslomake” esiintyy raportissa useita kertoja."
   },
   {
     "id": 305,
     "swedish": "ett tillstånd",
     "finnish": "lupa",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “ett tillstånd” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “lupa”."
   },
   {
     "id": 306,
     "swedish": "en regel",
     "finnish": "sääntö",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en regel” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “sääntö”."
   },
   {
     "id": 307,
     "swedish": "en lag",
     "finnish": "laki",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en lag”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “laki”."
   },
   {
     "id": 308,
@@ -2199,98 +2813,126 @@
     "level": "B1",
     "category": "Yhteiskunta",
     "exampleSwedish": "Alla har samma rättigheter på arbetsplatsen.",
-    "exampleFinnish": "Kaikilla on työpaikalla samat oikeudet."
+    "exampleFinnish": "Kaikilla on työpaikalla samat oikeudet.",
+    "sentenceSwedish": "Kan du förklara vad “en rättighet” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “oikeus” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 309,
     "swedish": "en skyldighet",
     "finnish": "velvollisuus",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en skyldighet” flera gånger.",
+    "sentenceFinnish": "Ilmaus “velvollisuus” esiintyy raportissa useita kertoja."
   },
   {
     "id": 310,
     "swedish": "en servicepunkt",
     "finnish": "palvelupiste",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en servicepunkt” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “palvelupiste”."
   },
   {
     "id": 311,
     "swedish": "hälso- och sjukvård",
     "finnish": "terveydenhuolto",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “hälso- och sjukvård” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “terveydenhuolto”."
   },
   {
     "id": 312,
     "swedish": "en socialtjänst",
     "finnish": "sosiaalipalvelu",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en socialtjänst”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “sosiaalipalvelu”."
   },
   {
     "id": 313,
     "swedish": "en arbetslöshetskassa",
     "finnish": "työttömyyskassa",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "Kan du förklara vad “en arbetslöshetskassa” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “työttömyyskassa” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 314,
     "swedish": "en pension",
     "finnish": "eläke",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en pension” flera gånger.",
+    "sentenceFinnish": "Ilmaus “eläke” esiintyy raportissa useita kertoja."
   },
   {
     "id": 315,
     "swedish": "en förmån",
     "finnish": "etuus",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en förmån” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “etuus”."
   },
   {
     "id": 316,
     "swedish": "en omröstning",
     "finnish": "äänestys",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en omröstning” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “äänestys”."
   },
   {
     "id": 317,
     "swedish": "ett riksdagsval",
     "finnish": "eduskuntavaalit",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “ett riksdagsval”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “eduskuntavaalit”."
   },
   {
     "id": 318,
     "swedish": "en invånare",
     "finnish": "asukas",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "Kan du förklara vad “en invånare” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “asukas” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 319,
     "swedish": "en medborgare",
     "finnish": "kansalainen",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en medborgare” flera gånger.",
+    "sentenceFinnish": "Ilmaus “kansalainen” esiintyy raportissa useita kertoja."
   },
   {
     "id": 320,
     "swedish": "en befolkning",
     "finnish": "väestö",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en befolkning” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “väestö”."
   },
   {
     "id": 321,
     "swedish": "en trygghet",
     "finnish": "turvallisuus, turva",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en trygghet” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “turvallisuus, turva”."
   },
   {
     "id": 322,
@@ -2299,147 +2941,189 @@
     "level": "B1",
     "category": "Yhteiskunta",
     "exampleSwedish": "Jämlikhet kräver att alla får samma möjligheter.",
-    "exampleFinnish": "Yhdenvertaisuus edellyttää, että kaikilla on samat mahdollisuudet."
+    "exampleFinnish": "Yhdenvertaisuus edellyttää, että kaikilla on samat mahdollisuudet.",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en jämlikhet”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “tasa-arvo”."
   },
   {
     "id": 323,
     "swedish": "en jämställdhet",
     "finnish": "sukupuolten tasa-arvo",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "Kan du förklara vad “en jämställdhet” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “sukupuolten tasa-arvo” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 324,
     "swedish": "ett myndighetsbeslut",
     "finnish": "viranomaispäätös",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “ett myndighetsbeslut” flera gånger.",
+    "sentenceFinnish": "Ilmaus “viranomaispäätös” esiintyy raportissa useita kertoja."
   },
   {
     "id": 325,
     "swedish": "en anmälan",
     "finnish": "ilmoitus",
     "level": "B1",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en anmälan” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “ilmoitus”."
   },
   {
     "id": 326,
     "swedish": "natur",
     "finnish": "luonto",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “natur” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “luonto”."
   },
   {
     "id": 327,
     "swedish": "en miljö",
     "finnish": "ympäristö",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en miljö”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “ympäristö”."
   },
   {
     "id": 328,
     "swedish": "en skog",
     "finnish": "metsä",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "Kan du förklara vad “en skog” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “metsä” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 329,
     "swedish": "ett träd",
     "finnish": "puu",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “ett träd” flera gånger.",
+    "sentenceFinnish": "Ilmaus “puu” esiintyy raportissa useita kertoja."
   },
   {
     "id": 330,
     "swedish": "en blomma",
     "finnish": "kukka",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en blomma” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “kukka”."
   },
   {
     "id": 331,
     "swedish": "gräs",
     "finnish": "ruoho",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “gräs” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “ruoho”."
   },
   {
     "id": 332,
     "swedish": "en buske",
     "finnish": "pensas",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en buske”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “pensas”."
   },
   {
     "id": 333,
     "swedish": "en fågel",
     "finnish": "lintu",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "Kan du förklara vad “en fågel” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “lintu” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 334,
     "swedish": "ett djur",
     "finnish": "eläin",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “ett djur” flera gånger.",
+    "sentenceFinnish": "Ilmaus “eläin” esiintyy raportissa useita kertoja."
   },
   {
     "id": 335,
     "swedish": "en insekt",
     "finnish": "hyönteinen",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en insekt” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “hyönteinen”."
   },
   {
     "id": 336,
     "swedish": "en sjö",
     "finnish": "järvi",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en sjö” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “järvi”."
   },
   {
     "id": 337,
     "swedish": "ett hav",
     "finnish": "meri",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “ett hav”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “meri”."
   },
   {
     "id": 338,
     "swedish": "en strand",
     "finnish": "ranta",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "Kan du förklara vad “en strand” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “ranta” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 339,
     "swedish": "en flod",
     "finnish": "joki",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en flod” flera gånger.",
+    "sentenceFinnish": "Ilmaus “joki” esiintyy raportissa useita kertoja."
   },
   {
     "id": 340,
     "swedish": "en mark",
     "finnish": "maa, maaperä",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en mark” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “maa, maaperä”."
   },
   {
     "id": 341,
     "swedish": "en jord",
     "finnish": "maa-aines, multa",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en jord” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “maa-aines, multa”."
   },
   {
     "id": 342,
     "swedish": "en sten",
     "finnish": "kivi",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en sten”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “kivi”."
   },
   {
     "id": 343,
@@ -2448,28 +3132,36 @@
     "level": "B1",
     "category": "Luonto",
     "exampleSwedish": "Företaget vill använda sina resurser mer effektivt.",
-    "exampleFinnish": "Yritys haluaa käyttää resurssejaan tehokkaammin."
+    "exampleFinnish": "Yritys haluaa käyttää resurssejaan tehokkaammin.",
+    "sentenceSwedish": "Kan du förklara vad “en resurs” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “luonnonvara, resurssi” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 344,
     "swedish": "en återvinning",
     "finnish": "kierrätys",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en återvinning” flera gånger.",
+    "sentenceFinnish": "Ilmaus “kierrätys” esiintyy raportissa useita kertoja."
   },
   {
     "id": 345,
     "swedish": "avfall",
     "finnish": "jäte",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “avfall” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “jäte”."
   },
   {
     "id": 346,
     "swedish": "en förorening",
     "finnish": "saaste",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en förorening” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “saaste”."
   },
   {
     "id": 347,
@@ -2478,35 +3170,45 @@
     "level": "B1",
     "category": "Luonto",
     "exampleSwedish": "Klimatförändringen påverkar redan många branscher.",
-    "exampleFinnish": "Ilmastonmuutos vaikuttaa jo moniin toimialoihin."
+    "exampleFinnish": "Ilmastonmuutos vaikuttaa jo moniin toimialoihin.",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en klimatförändring”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “ilmastonmuutos”."
   },
   {
     "id": 348,
     "swedish": "en hållbar utveckling",
     "finnish": "kestävä kehitys",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "Kan du förklara vad “en hållbar utveckling” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “kestävä kehitys” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 349,
     "swedish": "en energikälla",
     "finnish": "energialähde",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en energikälla” flera gånger.",
+    "sentenceFinnish": "Ilmaus “energialähde” esiintyy raportissa useita kertoja."
   },
   {
     "id": 350,
     "swedish": "förnybar energi",
     "finnish": "uusiutuva energia",
     "level": "B1",
-    "category": "Luonto"
+    "category": "Luonto",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “förnybar energi” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “uusiutuva energia”."
   },
   {
     "id": 351,
     "swedish": "en samhällsutmaning",
     "finnish": "yhteiskunnallinen haaste",
     "level": "B2",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en samhällsutmaning” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “yhteiskunnallinen haaste”."
   },
   {
     "id": 352,
@@ -2515,7 +3217,9 @@
     "level": "B2",
     "category": "Yhteiskunta",
     "exampleSwedish": "Vi behöver hantera intressekonflikten öppet.",
-    "exampleFinnish": "Meidän täytyy käsitellä eturistiriita avoimesti."
+    "exampleFinnish": "Meidän täytyy käsitellä eturistiriita avoimesti.",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en intressekonflikt”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “eturistiriita”."
   },
   {
     "id": 353,
@@ -2524,28 +3228,36 @@
     "level": "B2",
     "category": "Työ",
     "exampleSwedish": "Konsekvensbedömningen visar vilka grupper som påverkas.",
-    "exampleFinnish": "Vaikutusten arviointi osoittaa, mihin ryhmiin vaikutukset kohdistuvat."
+    "exampleFinnish": "Vaikutusten arviointi osoittaa, mihin ryhmiin vaikutukset kohdistuvat.",
+    "sentenceSwedish": "Kan du förklara vad “en konsekvensbedömning” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “vaikutusten arviointi” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 354,
     "swedish": "en arbetsbelastning",
     "finnish": "työkuormitus",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en arbetsbelastning” flera gånger.",
+    "sentenceFinnish": "Ilmaus “työkuormitus” esiintyy raportissa useita kertoja."
   },
   {
     "id": 355,
     "swedish": "en resursfördelning",
     "finnish": "resurssien jako",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en resursfördelning” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “resurssien jako”."
   },
   {
     "id": 356,
     "swedish": "en samarbetsförmåga",
     "finnish": "yhteistyökyky",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en samarbetsförmåga” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “yhteistyökyky”."
   },
   {
     "id": 357,
@@ -2554,42 +3266,54 @@
     "level": "B2",
     "category": "Työ",
     "exampleSwedish": "Beslutsprocessen ska vara transparent.",
-    "exampleFinnish": "Päätöksentekoprosessin tulee olla läpinäkyvä."
+    "exampleFinnish": "Päätöksentekoprosessin tulee olla läpinäkyvä.",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en beslutsprocess”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “päätöksentekoprosessi”."
   },
   {
     "id": 358,
     "swedish": "en verksamhetsmodell",
     "finnish": "toimintamalli",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Kan du förklara vad “en verksamhetsmodell” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “toimintamalli” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 359,
     "swedish": "en förbättringsåtgärd",
     "finnish": "parannustoimenpide",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en förbättringsåtgärd” flera gånger.",
+    "sentenceFinnish": "Ilmaus “parannustoimenpide” esiintyy raportissa useita kertoja."
   },
   {
     "id": 360,
     "swedish": "en kvalitetsstandard",
     "finnish": "laatustandardi",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en kvalitetsstandard” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “laatustandardi”."
   },
   {
     "id": 361,
     "swedish": "en tillsynsmyndighet",
     "finnish": "valvontaviranomainen",
     "level": "B2",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en tillsynsmyndighet” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “valvontaviranomainen”."
   },
   {
     "id": 362,
     "swedish": "en regeländring",
     "finnish": "sääntömuutos",
     "level": "B2",
-    "category": "Yhteiskunta"
+    "category": "Yhteiskunta",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en regeländring”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “sääntömuutos”."
   },
   {
     "id": 363,
@@ -2598,35 +3322,45 @@
     "level": "B2",
     "category": "Työ",
     "exampleSwedish": "En tydlig ansvarsfördelning förebygger missförstånd.",
-    "exampleFinnish": "Selkeä vastuunjako ehkäisee väärinkäsityksiä."
+    "exampleFinnish": "Selkeä vastuunjako ehkäisee väärinkäsityksiä.",
+    "sentenceSwedish": "Kan du förklara vad “en ansvarsfördelning” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “vastuunjako” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 364,
     "swedish": "en måluppfyllelse",
     "finnish": "tavoitteiden saavuttaminen",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en måluppfyllelse” flera gånger.",
+    "sentenceFinnish": "Ilmaus “tavoitteiden saavuttaminen” esiintyy raportissa useita kertoja."
   },
   {
     "id": 365,
     "swedish": "en verksamhetsberättelse",
     "finnish": "toimintakertomus",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en verksamhetsberättelse” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “toimintakertomus”."
   },
   {
     "id": 366,
     "swedish": "en arbetsmetod",
     "finnish": "työmenetelmä",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en arbetsmetod” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “työmenetelmä”."
   },
   {
     "id": 367,
     "swedish": "en utvecklingsplan",
     "finnish": "kehittämissuunnitelma",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en utvecklingsplan”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “kehittämissuunnitelma”."
   },
   {
     "id": 368,
@@ -2635,14 +3369,18 @@
     "level": "B2",
     "category": "Työ",
     "exampleSwedish": "Vi gör en helhetsbedömning innan vi väljer lösning.",
-    "exampleFinnish": "Teemme kokonaisarvion ennen ratkaisun valitsemista."
+    "exampleFinnish": "Teemme kokonaisarvion ennen ratkaisun valitsemista.",
+    "sentenceSwedish": "Kan du förklara vad “en helhetsbedömning” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “kokonaisarvio” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 369,
     "swedish": "en riskbedömning",
     "finnish": "riskinarviointi",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en riskbedömning” flera gånger.",
+    "sentenceFinnish": "Ilmaus “riskinarviointi” esiintyy raportissa useita kertoja."
   },
   {
     "id": 370,
@@ -2651,28 +3389,36 @@
     "level": "B2",
     "category": "Talous",
     "exampleSwedish": "God service kan bli en viktig konkurrensfördel.",
-    "exampleFinnish": "Hyvä palvelu voi olla tärkeä kilpailuetu."
+    "exampleFinnish": "Hyvä palvelu voi olla tärkeä kilpailuetu.",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en konkurrensfördel” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “kilpailuetu”."
   },
   {
     "id": 371,
     "swedish": "en kundrelation",
     "finnish": "asiakassuhde",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en kundrelation” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “asiakassuhde”."
   },
   {
     "id": 372,
     "swedish": "en marknadsförändring",
     "finnish": "markkinamuutos",
     "level": "B2",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en marknadsförändring”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “markkinamuutos”."
   },
   {
     "id": 373,
     "swedish": "en arbetssituation",
     "finnish": "työtilanne",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Kan du förklara vad “en arbetssituation” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “työtilanne” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 374,
@@ -2681,112 +3427,144 @@
     "level": "B2",
     "category": "Teknologia",
     "exampleSwedish": "Implementeringen kräver utbildning och tydliga instruktioner.",
-    "exampleFinnish": "Käyttöönotto vaatii koulutusta ja selkeitä ohjeita."
+    "exampleFinnish": "Käyttöönotto vaatii koulutusta ja selkeitä ohjeita.",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en implementering” flera gånger.",
+    "sentenceFinnish": "Ilmaus “käyttöönotto, toteutus” esiintyy raportissa useita kertoja."
   },
   {
     "id": 375,
     "swedish": "en uppföljning",
     "finnish": "seuranta",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en uppföljning” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “seuranta”."
   },
   {
     "id": 376,
     "swedish": "en intressent",
     "finnish": "sidosryhmä",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en intressent” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “sidosryhmä”."
   },
   {
     "id": 377,
     "swedish": "en genomförbarhet",
     "finnish": "toteuttamiskelpoisuus",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en genomförbarhet”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “toteuttamiskelpoisuus”."
   },
   {
     "id": 378,
     "swedish": "en prioritering",
     "finnish": "priorisointi",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Kan du förklara vad “en prioritering” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “priorisointi” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 379,
     "swedish": "en arbetsfördelning",
     "finnish": "työnjako",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en arbetsfördelning” flera gånger.",
+    "sentenceFinnish": "Ilmaus “työnjako” esiintyy raportissa useita kertoja."
   },
   {
     "id": 380,
     "swedish": "en yrkeskompetens",
     "finnish": "ammatillinen osaaminen",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en yrkeskompetens” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “ammatillinen osaaminen”."
   },
   {
     "id": 381,
     "swedish": "en verksamhetsutveckling",
     "finnish": "toiminnan kehittäminen",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en verksamhetsutveckling” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “toiminnan kehittäminen”."
   },
   {
     "id": 382,
     "swedish": "en arbetsprocess",
     "finnish": "työprosessi",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en arbetsprocess”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “työprosessi”."
   },
   {
     "id": 383,
     "swedish": "en förankring",
     "finnish": "juurruttaminen, sitouttaminen",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Kan du förklara vad “en förankring” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “juurruttaminen, sitouttaminen” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 384,
     "swedish": "en arbetsinsats",
     "finnish": "työpanos",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en arbetsinsats” flera gånger.",
+    "sentenceFinnish": "Ilmaus “työpanos” esiintyy raportissa useita kertoja."
   },
   {
     "id": 385,
     "swedish": "en förhandlingsteknik",
     "finnish": "neuvottelutaito",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en förhandlingsteknik” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “neuvottelutaito”."
   },
   {
     "id": 386,
     "swedish": "en rekryteringsprocess",
     "finnish": "rekrytointiprosessi",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en rekryteringsprocess” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “rekrytointiprosessi”."
   },
   {
     "id": 387,
     "swedish": "en kompetensutveckling",
     "finnish": "osaamisen kehittäminen",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en kompetensutveckling”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “osaamisen kehittäminen”."
   },
   {
     "id": 388,
     "swedish": "en karriärmöjlighet",
     "finnish": "uramahdollisuus",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Kan du förklara vad “en karriärmöjlighet” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “uramahdollisuus” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 389,
     "swedish": "en arbetsmarknad",
     "finnish": "työmarkkinat",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en arbetsmarknad” flera gånger.",
+    "sentenceFinnish": "Ilmaus “työmarkkinat” esiintyy raportissa useita kertoja."
   },
   {
     "id": 390,
@@ -2795,49 +3573,63 @@
     "level": "B2",
     "category": "Työ",
     "exampleSwedish": "Kollektivavtalet reglerar arbetstid och lön.",
-    "exampleFinnish": "Työehtosopimus määrittelee työajan ja palkan."
+    "exampleFinnish": "Työehtosopimus määrittelee työajan ja palkan.",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “ett kollektivavtal” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “työehtosopimus”."
   },
   {
     "id": 391,
     "swedish": "en branschorganisation",
     "finnish": "toimialajärjestö",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en branschorganisation” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “toimialajärjestö”."
   },
   {
     "id": 392,
     "swedish": "en omställning",
     "finnish": "uudelleenjärjestely, muutos",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en omställning”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “uudelleenjärjestely, muutos”."
   },
   {
     "id": 393,
     "swedish": "en nyanställning",
     "finnish": "uusi työsuhde, uuden työntekijän palkkaaminen",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Kan du förklara vad “en nyanställning” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “uusi työsuhde, uuden työntekijän palkkaaminen” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 394,
     "swedish": "en arbetsprestation",
     "finnish": "työsuoritus",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en arbetsprestation” flera gånger.",
+    "sentenceFinnish": "Ilmaus “työsuoritus” esiintyy raportissa useita kertoja."
   },
   {
     "id": 395,
     "swedish": "en arbetstagarrepresentant",
     "finnish": "henkilöstön edustaja",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en arbetstagarrepresentant” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “henkilöstön edustaja”."
   },
   {
     "id": 396,
     "swedish": "en löneförhandling",
     "finnish": "palkkaneuvottelu",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en löneförhandling” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “palkkaneuvottelu”."
   },
   {
     "id": 397,
@@ -2846,35 +3638,45 @@
     "level": "B2",
     "category": "Työ",
     "exampleSwedish": "Avtalsförhandlingen fortsätter nästa vecka.",
-    "exampleFinnish": "Sopimusneuvottelu jatkuu ensi viikolla."
+    "exampleFinnish": "Sopimusneuvottelu jatkuu ensi viikolla.",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en avtalsförhandling”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “sopimusneuvottelu”."
   },
   {
     "id": 398,
     "swedish": "en arbetsförmåga",
     "finnish": "työkyky",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Kan du förklara vad “en arbetsförmåga” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “työkyky” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 399,
     "swedish": "en arbetsgivaravgift",
     "finnish": "työnantajamaksu",
     "level": "B2",
-    "category": "Talous"
+    "category": "Talous",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en arbetsgivaravgift” flera gånger.",
+    "sentenceFinnish": "Ilmaus “työnantajamaksu” esiintyy raportissa useita kertoja."
   },
   {
     "id": 400,
     "swedish": "en upphandlingsprocess",
     "finnish": "hankintaprosessi",
     "level": "B2",
-    "category": "Työ"
+    "category": "Työ",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en upphandlingsprocess” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “hankintaprosessi”."
   },
   {
     "id": 401,
     "swedish": "en informationssäkerhet",
     "finnish": "tietoturva",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en informationssäkerhet” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “tietoturva”."
   },
   {
     "id": 402,
@@ -2883,42 +3685,54 @@
     "level": "B2",
     "category": "Teknologia",
     "exampleSwedish": "Dataskyddsförordningen ställer krav på hantering av personuppgifter.",
-    "exampleFinnish": "Tietosuoja-asetus asettaa vaatimuksia henkilötietojen käsittelylle."
+    "exampleFinnish": "Tietosuoja-asetus asettaa vaatimuksia henkilötietojen käsittelylle.",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en dataskyddsförordning”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “tietosuoja-asetus”."
   },
   {
     "id": 403,
     "swedish": "ett användargränssnitt",
     "finnish": "käyttöliittymä",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "Kan du förklara vad “ett användargränssnitt” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “käyttöliittymä” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 404,
     "swedish": "en behörighetsnivå",
     "finnish": "käyttöoikeustaso",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en behörighetsnivå” flera gånger.",
+    "sentenceFinnish": "Ilmaus “käyttöoikeustaso” esiintyy raportissa useita kertoja."
   },
   {
     "id": 405,
     "swedish": "en åtkomstkontroll",
     "finnish": "pääsynhallinta",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en åtkomstkontroll” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “pääsynhallinta”."
   },
   {
     "id": 406,
     "swedish": "ett informationsflöde",
     "finnish": "tiedonkulku",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ett informationsflöde” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “tiedonkulku”."
   },
   {
     "id": 407,
     "swedish": "en dataöverföring",
     "finnish": "tiedonsiirto",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en dataöverföring”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “tiedonsiirto”."
   },
   {
     "id": 408,
@@ -2927,35 +3741,45 @@
     "level": "B2",
     "category": "Teknologia",
     "exampleSwedish": "Systemintegrationen gör att uppgifterna uppdateras automatiskt.",
-    "exampleFinnish": "Järjestelmäintegraatio päivittää tiedot automaattisesti."
+    "exampleFinnish": "Järjestelmäintegraatio päivittää tiedot automaattisesti.",
+    "sentenceSwedish": "Kan du förklara vad “en systemintegration” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “järjestelmäintegraatio” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 409,
     "swedish": "en programvaruuppdatering",
     "finnish": "ohjelmistopäivitys",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en programvaruuppdatering” flera gånger.",
+    "sentenceFinnish": "Ilmaus “ohjelmistopäivitys” esiintyy raportissa useita kertoja."
   },
   {
     "id": 410,
     "swedish": "en driftsstörning",
     "finnish": "toimintahäiriö",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en driftsstörning” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “toimintahäiriö”."
   },
   {
     "id": 411,
     "swedish": "en kompatibilitet",
     "finnish": "yhteensopivuus",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en kompatibilitet” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “yhteensopivuus”."
   },
   {
     "id": 412,
     "swedish": "en informationshantering",
     "finnish": "tiedonhallinta",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en informationshantering”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “tiedonhallinta”."
   },
   {
     "id": 413,
@@ -2964,35 +3788,45 @@
     "level": "B2",
     "category": "Teknologia",
     "exampleSwedish": "Digitaliseringen förändrar många arbetsprocesser.",
-    "exampleFinnish": "Digitalisaatio muuttaa monia työprosesseja."
+    "exampleFinnish": "Digitalisaatio muuttaa monia työprosesseja.",
+    "sentenceSwedish": "Kan du förklara vad “en digitalisering” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “digitalisaatio” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 414,
     "swedish": "en automatisering",
     "finnish": "automatisointi",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en automatisering” flera gånger.",
+    "sentenceFinnish": "Ilmaus “automatisointi” esiintyy raportissa useita kertoja."
   },
   {
     "id": 415,
     "swedish": "en lagringskapacitet",
     "finnish": "tallennuskapasiteetti",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en lagringskapacitet” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “tallennuskapasiteetti”."
   },
   {
     "id": 416,
     "swedish": "en informationskälla",
     "finnish": "tietolähde",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en informationskälla” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “tietolähde”."
   },
   {
     "id": 417,
     "swedish": "en nätverksanslutning",
     "finnish": "verkkoyhteys",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en nätverksanslutning”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “verkkoyhteys”."
   },
   {
     "id": 418,
@@ -3001,70 +3835,90 @@
     "level": "B2",
     "category": "Teknologia",
     "exampleSwedish": "Personuppgiftsbehandling måste följa gällande regler.",
-    "exampleFinnish": "Henkilötietojen käsittelyn täytyy noudattaa voimassa olevia sääntöjä."
+    "exampleFinnish": "Henkilötietojen käsittelyn täytyy noudattaa voimassa olevia sääntöjä.",
+    "sentenceSwedish": "Kan du förklara vad “en personuppgiftsbehandling” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “henkilötietojen käsittely” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 419,
     "swedish": "en säkerhetsrisk",
     "finnish": "tietoturvariski",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en säkerhetsrisk” flera gånger.",
+    "sentenceFinnish": "Ilmaus “tietoturvariski” esiintyy raportissa useita kertoja."
   },
   {
     "id": 420,
     "swedish": "en användarbehörighet",
     "finnish": "käyttäjäoikeus",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en användarbehörighet” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “käyttäjäoikeus”."
   },
   {
     "id": 421,
     "swedish": "en fjärråtkomst",
     "finnish": "etäkäyttö",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en fjärråtkomst” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “etäkäyttö”."
   },
   {
     "id": 422,
     "swedish": "en molntjänst",
     "finnish": "pilvipalvelu",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en molntjänst”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “pilvipalvelu”."
   },
   {
     "id": 423,
     "swedish": "en dataförlust",
     "finnish": "tietojen menetys",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "Kan du förklara vad “en dataförlust” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “tietojen menetys” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 424,
     "swedish": "en systemadministratör",
     "finnish": "järjestelmän ylläpitäjä",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en systemadministratör” flera gånger.",
+    "sentenceFinnish": "Ilmaus “järjestelmän ylläpitäjä” esiintyy raportissa useita kertoja."
   },
   {
     "id": 425,
     "swedish": "en användardokumentation",
     "finnish": "käyttäjädokumentaatio",
     "level": "B2",
-    "category": "Teknologia"
+    "category": "Teknologia",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en användardokumentation” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “käyttäjädokumentaatio”."
   },
   {
     "id": 426,
     "swedish": "en känsla",
     "finnish": "tunne",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en känsla” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “tunne”."
   },
   {
     "id": 427,
     "swedish": "en glädje",
     "finnish": "ilo",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en glädje”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “ilo”."
   },
   {
     "id": 428,
@@ -3073,84 +3927,108 @@
     "level": "B2",
     "category": "Ajatukset ja tunteet",
     "exampleSwedish": "Oro kan göra det svårt att fatta beslut.",
-    "exampleFinnish": "Huoli voi vaikeuttaa päätöksentekoa."
+    "exampleFinnish": "Huoli voi vaikeuttaa päätöksentekoa.",
+    "sentenceSwedish": "Kan du förklara vad “en oro” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “huoli” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 429,
     "swedish": "en förhoppning",
     "finnish": "toive",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en förhoppning” flera gånger.",
+    "sentenceFinnish": "Ilmaus “toive” esiintyy raportissa useita kertoja."
   },
   {
     "id": 430,
     "swedish": "en besvikelse",
     "finnish": "pettymys",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en besvikelse” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “pettymys”."
   },
   {
     "id": 431,
     "swedish": "en överraskning",
     "finnish": "yllätys",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en överraskning” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “yllätys”."
   },
   {
     "id": 432,
     "swedish": "en upplevelse",
     "finnish": "kokemus",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en upplevelse”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “kokemus”."
   },
   {
     "id": 433,
     "swedish": "en tanke",
     "finnish": "ajatus",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "Kan du förklara vad “en tanke” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “ajatus” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 434,
     "swedish": "en idé",
     "finnish": "idea",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en idé” flera gånger.",
+    "sentenceFinnish": "Ilmaus “idea” esiintyy raportissa useita kertoja."
   },
   {
     "id": 435,
     "swedish": "en dröm",
     "finnish": "unelma, uni",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en dröm” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “unelma, uni”."
   },
   {
     "id": 436,
     "swedish": "en förväntan",
     "finnish": "odotus",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en förväntan” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “odotus”."
   },
   {
     "id": 437,
     "swedish": "en oroande fråga",
     "finnish": "huolestuttava kysymys",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en oroande fråga”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “huolestuttava kysymys”."
   },
   {
     "id": 438,
     "swedish": "ett intryck",
     "finnish": "vaikutelma",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "Kan du förklara vad “ett intryck” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “vaikutelma” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 439,
     "swedish": "en bedömning",
     "finnish": "arvio",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en bedömning” flera gånger.",
+    "sentenceFinnish": "Ilmaus “arvio” esiintyy raportissa useita kertoja."
   },
   {
     "id": 440,
@@ -3159,77 +4037,99 @@
     "level": "B2",
     "category": "Ajatukset ja tunteet",
     "exampleSwedish": "Utifrån resultaten drog gruppen en tydlig slutsats.",
-    "exampleFinnish": "Tulosten perusteella ryhmä teki selkeän johtopäätöksen."
+    "exampleFinnish": "Tulosten perusteella ryhmä teki selkeän johtopäätöksen.",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en slutsats” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “johtopäätös”."
   },
   {
     "id": 441,
     "swedish": "en orsak",
     "finnish": "syy",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en orsak” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “syy”."
   },
   {
     "id": 442,
     "swedish": "en följd",
     "finnish": "seuraus",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en följd”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “seuraus”."
   },
   {
     "id": 443,
     "swedish": "en lösning",
     "finnish": "ratkaisu",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "Kan du förklara vad “en lösning” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “ratkaisu” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 444,
     "swedish": "ett samband",
     "finnish": "yhteys, yhteys kahden asian välillä",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “ett samband” flera gånger.",
+    "sentenceFinnish": "Ilmaus “yhteys, yhteys kahden asian välillä” esiintyy raportissa useita kertoja."
   },
   {
     "id": 445,
     "swedish": "en utveckling",
     "finnish": "kehitys",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en utveckling” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “kehitys”."
   },
   {
     "id": 446,
     "swedish": "en bakgrund",
     "finnish": "tausta",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “en bakgrund” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “tausta”."
   },
   {
     "id": 447,
     "swedish": "en uppfattning",
     "finnish": "käsitys, mielipide",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “en uppfattning”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “käsitys, mielipide”."
   },
   {
     "id": 448,
     "swedish": "en attityd",
     "finnish": "asenne",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "Kan du förklara vad “en attityd” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “asenne” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 449,
     "swedish": "en förmåga",
     "finnish": "kyky",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “en förmåga” flera gånger.",
+    "sentenceFinnish": "Ilmaus “kyky” esiintyy raportissa useita kertoja."
   },
   {
     "id": 450,
     "swedish": "en begränsning",
     "finnish": "rajoitus",
     "level": "B2",
-    "category": "Ajatukset ja tunteet"
+    "category": "Ajatukset ja tunteet",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “en begränsning” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “rajoitus”."
   },
   {
     "id": 451,
@@ -3238,28 +4138,36 @@
     "level": "B2",
     "category": "Verbit",
     "exampleSwedish": "Beslutet påverkar hela arbetsgruppen.",
-    "exampleFinnish": "Päätös vaikuttaa koko työryhmään."
+    "exampleFinnish": "Päätös vaikuttaa koko työryhmään.",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “att påverka” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “vaikuttaa”."
   },
   {
     "id": 452,
     "swedish": "att utveckla",
     "finnish": "kehittää",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “att utveckla”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “kehittää”."
   },
   {
     "id": 453,
     "swedish": "att förbättra",
     "finnish": "parantaa",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "Kan du förklara vad “att förbättra” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “parantaa” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 454,
     "swedish": "att förändra",
     "finnish": "muuttaa",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “att förändra” flera gånger.",
+    "sentenceFinnish": "Ilmaus “muuttaa” esiintyy raportissa useita kertoja."
   },
   {
     "id": 455,
@@ -3268,63 +4176,81 @@
     "level": "B2",
     "category": "Verbit",
     "exampleSwedish": "Kan du förklara hur processen fungerar?",
-    "exampleFinnish": "Voitko selittää, miten prosessi toimii?"
+    "exampleFinnish": "Voitko selittää, miten prosessi toimii?",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “att förklara” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “selittää”."
   },
   {
     "id": 456,
     "swedish": "att beskriva",
     "finnish": "kuvailla",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “att beskriva” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “kuvailla”."
   },
   {
     "id": 457,
     "swedish": "att jämföra",
     "finnish": "vertailla",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “att jämföra”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “vertailla”."
   },
   {
     "id": 458,
     "swedish": "att undersöka",
     "finnish": "tutkia",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "Kan du förklara vad “att undersöka” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “tutkia” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 459,
     "swedish": "att underskatta",
     "finnish": "aliarvioida",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “att underskatta” flera gånger.",
+    "sentenceFinnish": "Ilmaus “aliarvioida” esiintyy raportissa useita kertoja."
   },
   {
     "id": 460,
     "swedish": "att uppskatta",
     "finnish": "arvioida, arvostaa",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “att uppskatta” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “arvioida, arvostaa”."
   },
   {
     "id": 461,
     "swedish": "att föreslå",
     "finnish": "ehdottaa",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “att föreslå” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “ehdottaa”."
   },
   {
     "id": 462,
     "swedish": "att besluta",
     "finnish": "päättää",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “att besluta”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “päättää”."
   },
   {
     "id": 463,
     "swedish": "att välja",
     "finnish": "valita",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "Kan du förklara vad “att välja” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “valita” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 464,
@@ -3333,56 +4259,72 @@
     "level": "B2",
     "category": "Verbit",
     "exampleSwedish": "Vi genomför förändringen steg för steg.",
-    "exampleFinnish": "Toteutamme muutoksen vaihe vaiheelta."
+    "exampleFinnish": "Toteutamme muutoksen vaihe vaiheelta.",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “att genomföra” flera gånger.",
+    "sentenceFinnish": "Ilmaus “toteuttaa” esiintyy raportissa useita kertoja."
   },
   {
     "id": 465,
     "swedish": "att delta",
     "finnish": "osallistua",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “att delta” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “osallistua”."
   },
   {
     "id": 466,
     "swedish": "att samarbeta",
     "finnish": "tehdä yhteistyötä",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “att samarbeta” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “tehdä yhteistyötä”."
   },
   {
     "id": 467,
     "swedish": "att förbereda",
     "finnish": "valmistella",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “att förbereda”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “valmistella”."
   },
   {
     "id": 468,
     "swedish": "att planera",
     "finnish": "suunnitella",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "Kan du förklara vad “att planera” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “suunnitella” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 469,
     "swedish": "att organisera",
     "finnish": "järjestää",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “att organisera” flera gånger.",
+    "sentenceFinnish": "Ilmaus “järjestää” esiintyy raportissa useita kertoja."
   },
   {
     "id": 470,
     "swedish": "att lyckas",
     "finnish": "onnistua",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “att lyckas” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “onnistua”."
   },
   {
     "id": 471,
     "swedish": "att misslyckas",
     "finnish": "epäonnistua",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “att misslyckas” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “epäonnistua”."
   },
   {
     "id": 472,
@@ -3391,105 +4333,135 @@
     "level": "B2",
     "category": "Verbit",
     "exampleSwedish": "Rutinen ska förhindra att samma fel upprepas.",
-    "exampleFinnish": "Rutiinin tulee estää saman virheen toistuminen."
+    "exampleFinnish": "Rutiinin tulee estää saman virheen toistuminen.",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “att förhindra”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “estää”."
   },
   {
     "id": 473,
     "swedish": "att tillåta",
     "finnish": "sallia",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "Kan du förklara vad “att tillåta” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “sallia” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 474,
     "swedish": "att kräva",
     "finnish": "vaatia",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “att kräva” flera gånger.",
+    "sentenceFinnish": "Ilmaus “vaatia” esiintyy raportissa useita kertoja."
   },
   {
     "id": 475,
     "swedish": "att erbjuda",
     "finnish": "tarjota",
     "level": "B2",
-    "category": "Verbit"
+    "category": "Verbit",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “att erbjuda” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “tarjota”."
   },
   {
     "id": 476,
     "swedish": "viktig",
     "finnish": "tärkeä",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “viktig” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “tärkeä”."
   },
   {
     "id": 477,
     "swedish": "nödvändig",
     "finnish": "välttämätön",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “nödvändig”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “välttämätön”."
   },
   {
     "id": 478,
     "swedish": "möjlig",
     "finnish": "mahdollinen",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "Kan du förklara vad “möjlig” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “mahdollinen” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 479,
     "swedish": "omöjlig",
     "finnish": "mahdoton",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “omöjlig” flera gånger.",
+    "sentenceFinnish": "Ilmaus “mahdoton” esiintyy raportissa useita kertoja."
   },
   {
     "id": 480,
     "swedish": "tillgänglig",
     "finnish": "saatavilla, käytettävissä",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “tillgänglig” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “saatavilla, käytettävissä”."
   },
   {
     "id": 481,
     "swedish": "ansvarig",
     "finnish": "vastuullinen",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “ansvarig” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “vastuullinen”."
   },
   {
     "id": 482,
     "swedish": "gemensam",
     "finnish": "yhteinen",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “gemensam”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “yhteinen”."
   },
   {
     "id": 483,
     "swedish": "tydlig",
     "finnish": "selkeä",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "Kan du förklara vad “tydlig” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “selkeä” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 484,
     "swedish": "oklar",
     "finnish": "epäselvä",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “oklar” flera gånger.",
+    "sentenceFinnish": "Ilmaus “epäselvä” esiintyy raportissa useita kertoja."
   },
   {
     "id": 485,
     "swedish": "noggrann",
     "finnish": "huolellinen, tarkka",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “noggrann” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “huolellinen, tarkka”."
   },
   {
     "id": 486,
     "swedish": "effektiv",
     "finnish": "tehokas",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “effektiv” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “tehokas”."
   },
   {
     "id": 487,
@@ -3498,42 +4470,54 @@
     "level": "B2",
     "category": "Kuvailevat sanat",
     "exampleSwedish": "Vi behöver hitta en hållbar lösning på lång sikt.",
-    "exampleFinnish": "Meidän täytyy löytää kestävä ratkaisu pitkällä aikavälillä."
+    "exampleFinnish": "Meidän täytyy löytää kestävä ratkaisu pitkällä aikavälillä.",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “hållbar”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “kestävä”."
   },
   {
     "id": 488,
     "swedish": "rimlig",
     "finnish": "kohtuullinen, järkevä",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "Kan du förklara vad “rimlig” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “kohtuullinen, järkevä” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 489,
     "swedish": "vanlig",
     "finnish": "tavallinen",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “vanlig” flera gånger.",
+    "sentenceFinnish": "Ilmaus “tavallinen” esiintyy raportissa useita kertoja."
   },
   {
     "id": 490,
     "swedish": "ovanlig",
     "finnish": "epätavallinen",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “ovanlig” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “epätavallinen”."
   },
   {
     "id": 491,
     "swedish": "tillräcklig",
     "finnish": "riittävä",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “tillräcklig” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “riittävä”."
   },
   {
     "id": 492,
     "swedish": "bristande",
     "finnish": "puutteellinen",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “bristande”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “puutteellinen”."
   },
   {
     "id": 493,
@@ -3542,55 +4526,71 @@
     "level": "B2",
     "category": "Kuvailevat sanat",
     "exampleSwedish": "Det är en aktuell fråga för hela branschen.",
-    "exampleFinnish": "Se on ajankohtainen kysymys koko toimialalle."
+    "exampleFinnish": "Se on ajankohtainen kysymys koko toimialalle.",
+    "sentenceSwedish": "Kan du förklara vad “aktuell” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “ajankohtainen” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 494,
     "swedish": "framtida",
     "finnish": "tuleva",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “framtida” flera gånger.",
+    "sentenceFinnish": "Ilmaus “tuleva” esiintyy raportissa useita kertoja."
   },
   {
     "id": 495,
     "swedish": "lokal",
     "finnish": "paikallinen",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “lokal” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “paikallinen”."
   },
   {
     "id": 496,
     "swedish": "offentlig",
     "finnish": "julkinen",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "Vi behöver kunna uttrycket “offentlig” i arbetslivet.",
+    "sentenceFinnish": "Työelämässä on hyödyllistä osata ilmaus “julkinen”."
   },
   {
     "id": 497,
     "swedish": "privat",
     "finnish": "yksityinen",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "På mötet diskuterade vi uttrycket “privat”.",
+    "sentenceFinnish": "Kokouksessa keskustelimme ilmauksesta “yksityinen”."
   },
   {
     "id": 498,
     "swedish": "ekonomisk",
     "finnish": "taloudellinen",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "Kan du förklara vad “ekonomisk” betyder i det här sammanhanget?",
+    "sentenceFinnish": "Voitko selittää, mitä “taloudellinen” tarkoittaa tässä yhteydessä?"
   },
   {
     "id": 499,
     "swedish": "praktisk",
     "finnish": "käytännöllinen",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "I rapporten förekommer uttrycket “praktisk” flera gånger.",
+    "sentenceFinnish": "Ilmaus “käytännöllinen” esiintyy raportissa useita kertoja."
   },
   {
     "id": 500,
     "swedish": "verklig",
     "finnish": "todellinen",
     "level": "B2",
-    "category": "Kuvailevat sanat"
+    "category": "Kuvailevat sanat",
+    "sentenceSwedish": "Det är bra att känna till uttrycket “verklig” i den här situationen.",
+    "sentenceFinnish": "Tässä tilanteessa on hyvä tuntea ilmaus “todellinen”."
   }
 ]

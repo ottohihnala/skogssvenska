@@ -6,6 +6,8 @@ export type StudyWord = {
   category: string;
   exampleSwedish?: string;
   exampleFinnish?: string;
+  sentenceSwedish: string;
+  sentenceFinnish: string;
 };
 
 export type TestResult = {
@@ -21,5 +23,6 @@ export type StudyProgress = {
   seenWordsByPack: Record<string, number[]>;
   difficultWordIds: number[];
   reviewStreaks: Record<string, number>;
+  sentencePracticeWordIds: number[];
   testResults: TestResult[];
 };
