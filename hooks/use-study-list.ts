@@ -44,5 +44,14 @@ export function useStudyList() {
     window.dispatchEvent(new Event(UPDATE_EVENT));
   }, []);
 
-  return { selectedIds, toggleStudyCard };
+  const addStudyCards = useCallback((ids: number[]) => {
+    const currentIds = readStudyList();
+    const nextIds = [...new Set([...currentIds, ...ids])];
+
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(nextIds));
+    setSelectedIds(nextIds);
+    window.dispatchEvent(new Event(UPDATE_EVENT));
+  }, []);
+
+  return { selectedIds, toggleStudyCard, addStudyCards };
 }

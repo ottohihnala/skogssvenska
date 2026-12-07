@@ -1,31 +1,14 @@
 "use client";
 
-import { useState } from "react";
-import cardsData from "@/data/cards.json";
+import { useCallback, useEffect, useState } from "react";
 import categoriesData from "@/data/categories.json";
-import vocabularyData from "@/data/vocabulary.json";
-import type { Category, CEFRLevel, LearningCard } from "@/types/learning-card";
+import { learningCards as cards } from "@/data/learning-cards";
+import type { Category, CEFRLevel } from "@/types/learning-card";
 import { useStudyList } from "@/hooks/use-study-list";
-
-const phrases = cardsData as LearningCard[];
-const words: LearningCard[] = vocabularyData.flatMap((group, groupIndex) =>
-  group.words.map(([finnish, swedish, pronunciation], wordIndex) => ({
-    id: phrases.length + groupIndex * 100 + wordIndex + 1,
-    category: group.category as Category,
-    level: group.level as CEFRLevel,
-    topic: "Sanasto",
-    finnish,
-    swedish,
-    pronunciation,
-  })),
-);
-const cards = [
-  ...phrases.map((card) => ({ ...card, level: card.level ?? "B1" as CEFRLevel })),
-  ...words,
-];
+import { useLearningProgress } from "@/hooks/use-learning-progress";
 const QUESTIONS_PER_ROUND = 10;
 
-type QuizQuestion = LearningCard & { options: string[] };
+type QuizQuestion = (typeof cards)[number] & { options: string[] };
 
 function shuffled<T>(items: readonly T[]): T[] {
   const result = [...items];
@@ -38,7 +21,7 @@ function shuffled<T>(items: readonly T[]): T[] {
   return result;
 }
 
-function createRound(pool: LearningCard[]): QuizQuestion[] {
+function createRound(pool: typeof cards): QuizQuestion[] {
   return shuffled(pool)
     .slice(0, Math.min(QUESTIONS_PER_ROUND, pool.length))
     .map((card) => {
@@ -66,22 +49,68 @@ export function VocabularyQuiz() {
   const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
   const [score, setScore] = useState(0);
   const [isFinished, setIsFinished] = useState(false);
+  const [moduleId, setModuleId] = useState<string | null>(null);
+  const [modulePathId, setModulePathId] = useState<string | null>(null);
+  const [modulePassed, setModulePassed] = useState(false);
   const { selectedIds } = useStudyList();
+  const { completeModule } = useLearningProgress();
 
-  function startQuiz() {
-    const pool = cards.filter(
-      (card) =>
-        (category === "Kaikki" ||
-          (category === "Omat harjoiteltavat"
-            ? selectedIds.includes(card.id)
-            : card.category === category)) &&
-        (level === "Kaikki tasot" || card.level === level),
-    );
-    setQuestions(createRound(pool));
-    setQuestionIndex(0);
+  const startQuiz = useCallback(
+    (cardIds?: number[], selectedModuleId?: string, selectedPathId?: string) => {
+      const pool = cards.filter(
+        (card) =>
+          (cardIds
+            ? cardIds.includes(card.id)
+            : category === "Kaikki" ||
+              (category === "Omat harjoiteltavat"
+                ? selectedIds.includes(card.id)
+                : card.category === category)) &&
+          (cardIds || level === "Kaikki tasot" || card.level === level),
+      );
+      setQuestions(createRound(pool));
+      setQuestionIndex(0);
+      setSelectedAnswer(null);
+      setScore(0);
+      setIsFinished(false);
+      setModuleId(selectedModuleId ?? null);
+      setModulePathId(selectedPathId ?? null);
+      setModulePassed(false);
+      if (cardIds) setCategory("Omat harjoiteltavat");
+    },
+    [category, level, selectedIds],
+  );
+
+  useEffect(() => {
+    function handlePracticeRequest(event: Event) {
+      const detail = (event as CustomEvent<{
+        cardIds: number[];
+        moduleId: string;
+        pathId: string;
+      }>).detail;
+      if (!detail || !Array.isArray(detail.cardIds)) return;
+      startQuiz(detail.cardIds, detail.moduleId, detail.pathId);
+      document.getElementById("testi")?.scrollIntoView({ behavior: "smooth" });
+    }
+
+    window.addEventListener("skogssvenska-practice-cards", handlePracticeRequest);
+    return () =>
+      window.removeEventListener("skogssvenska-practice-cards", handlePracticeRequest);
+  }, [startQuiz]);
+
+  function showNextQuestion() {
+    if (questionIndex === questions.length - 1) {
+      const passed =
+        moduleId !== null && modulePathId !== null && score / questions.length >= 0.7;
+      if (passed && moduleId && modulePathId) {
+        completeModule(modulePathId, moduleId);
+      }
+      setModulePassed(passed);
+      setIsFinished(true);
+      return;
+    }
+
+    setQuestionIndex((currentIndex) => currentIndex + 1);
     setSelectedAnswer(null);
-    setScore(0);
-    setIsFinished(false);
   }
 
   function selectAnswer(answer: string) {
@@ -91,16 +120,6 @@ export function VocabularyQuiz() {
     if (answer === questions[questionIndex].swedish) {
       setScore((currentScore) => currentScore + 1);
     }
-  }
-
-  function showNextQuestion() {
-    if (questionIndex === questions.length - 1) {
-      setIsFinished(true);
-      return;
-    }
-
-    setQuestionIndex((currentIndex) => currentIndex + 1);
-    setSelectedAnswer(null);
   }
 
   const currentQuestion = questions[questionIndex];
@@ -174,7 +193,7 @@ export function VocabularyQuiz() {
               )}
               <button
                 type="button"
-                onClick={startQuiz}
+                onClick={() => startQuiz()}
                 disabled={category === "Omat harjoiteltavat" && selectedIds.length === 0}
                 className="min-h-12 rounded-2xl bg-forest-900 px-7 font-semibold text-white transition hover:bg-forest-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-700 disabled:cursor-not-allowed disabled:opacity-50"
               >
@@ -193,13 +212,23 @@ export function VocabularyQuiz() {
                 {score} / {questions.length}
               </p>
               <p className="mt-3 text-slate-600">
-                {score === questions.length
+                {modulePassed
+                  ? "Hienoa — läpäisit tilanteen testin ja avasit seuraavan vaiheen!"
+                  : moduleId
+                    ? "Tarvitset vähintään 70 % oikeita vastauksia avataksesi seuraavan vaiheen. Harjoittele ja yritä uudelleen."
+                    : score === questions.length
                   ? "Hienoa, kaikki oikein!"
                   : "Hyvä harjoitus — voit kokeilla uudella kierroksella."}
               </p>
               <button
                 type="button"
-                onClick={startQuiz}
+                onClick={() =>
+                  startQuiz(
+                    moduleId ? questions.map((question) => question.id) : undefined,
+                    moduleId ?? undefined,
+                    modulePathId ?? undefined,
+                  )
+                }
                 className="mt-6 min-h-12 rounded-2xl bg-forest-900 px-7 font-semibold text-white transition hover:bg-forest-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-700"
               >
                 Pelaa uudelleen

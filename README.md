@@ -2,7 +2,7 @@
 
 Käytännön ruotsia arkeen ja maa- ja metsätalouden ammattilaisille. Sovellus on Next.js-, TypeScript- ja Tailwind CSS -pohjainen, ja sen 140 sanan ja lauseen sisältö luetaan paikallisista JSON-tiedostoista. Tietokantaa tai kirjautumista ei tarvita.
 
-Sanasto etenee kolmella kielitasolla (A2, B1 ja B2) ja kattaa yleiskielen, metsä- ja maatalouden sekä vakuutukset. Käyttäjä voi hakea sanoja suomeksi tai ruotsiksi, rajata kortit aiheittain tai kielitason mukaan, valita itselleen uusia sanoja harjoituslistalle ja harjoitella valitsemiaan sanoja sanatestissä.
+Sanasto etenee kolmella kielitasolla (A2, B1 ja B2) ja kattaa yleiskielen, metsä- ja maatalouden sekä vakuutukset. Kolme oppimispolkua ohjaa metsänomistajaa, viljelijää ja vakuutusasioita hoitavaa konkreettisissa työtilanteissa. Käyttäjä voi hakea sanoja, valita harjoituslistan ja seurata etenemistään polulla.
 
 ## Vaatimukset
 
@@ -29,8 +29,11 @@ npm start
 - Oppimiskortit: `data/cards.json`
 - A2–B2-sanasto: `data/vocabulary.json`
 - Kategoriat: `data/categories.json`
+- Oppimispolut ja tilanteiden tavoitteet: `data/learning-paths.json`
+- Sanastoa ja lausekortteja yhdistävä datakerros: `data/learning-cards.ts`
 - Tietotyypit: `types/learning-card.ts`
 - Henkilökohtaisen harjoituslistan tallennus selaimeen: `hooks/use-study-list.ts`
+- Oppimispolun etenemisen tallennus selaimeen: `hooks/use-learning-progress.ts`
 
 Oppimiskortit sisältävät suomenkielisen lauseen, ruotsinnoksen, ääntämisohjeen ja esimerkkilauseen. Erilliset sanastokortit sisältävät sanan, ruotsinnoksen ja ääntämisohjeen. Kortin `category`-kenttä kertoo aihealueen ja `level`-kenttä kielitason.
 
@@ -40,7 +43,9 @@ Lisää lausekortti `data/cards.json`-tiedostoon uutena korttina ja anna sille y
 
 Oppimiskortista voi lisätä sanan omalle harjoituslistalle tai poistaa sen listalta. Lista tallennetaan selaimen paikalliseen tallennustilaan, joten se säilyy sivun sulkemisen jälkeen samalla selaimella ja laitteella.
 
-Etusivun sanastesti arpoo enintään kymmenen kysymystä valituista aiheista ja kielitasoista. Aiheeksi voi valita myös omat harjoiteltavat sanat. Valitse suomenkielistä sanaa tai lausetta vastaava ruotsinkielinen vaihtoehto; saat palautteen heti ja tuloksen kierroksen lopuksi. Ääntämisohjeet näytetään vastauksen jälkeen. Testitulosta ei tallenneta.
+Etusivun oppimispolkuja ovat Metsänomistaja, Viljelijä ja Maatilan vakuutukset. Jokainen polku etenee neljän työtilanteen kautta; seuraava tilanne avautuu, kun edellisen tilanteen sanatestistä saa vähintään 70 %. Testissä on enintään kymmenen kysymystä ja oikeat vastaukset tallentavat suoritetun tilanteen selaimeen.
+
+Kortin **Lisää harjoituslistalle** -painike tallentaa sanan tämän selaimen paikalliseen tallennustilaan. Valitse oppimispolusta tilanteen **Harjoittele nämä sanat testissä** -painike, niin kyseisen tilanteen sanat avautuvat suoraan sanastestiin. Suoritettu testi kasvattaa valitun polun etenemistä. Edistyminen ja harjoituslista eivät synkronoidu eri selainten tai laitteiden välillä.
 
 ## Julkaiseminen GitHub Pagesilla maksutta
 

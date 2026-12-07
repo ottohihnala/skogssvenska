@@ -1,34 +1,16 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import cardsData from "@/data/cards.json";
 import categoriesData from "@/data/categories.json";
-import vocabularyData from "@/data/vocabulary.json";
 import type {
   Category,
   CEFRLevel,
-  LearningCard as LearningCardType,
 } from "@/types/learning-card";
+import { learningCards as cards } from "@/data/learning-cards";
 import { CategoryFilter } from "@/components/category-filter";
 import { LearningCard } from "@/components/learning-card";
 import { useStudyList } from "@/hooks/use-study-list";
 
-const phraseCards = cardsData as LearningCardType[];
-const vocabularyCards: LearningCardType[] = vocabularyData.flatMap((group, groupIndex) =>
-  group.words.map(([finnish, swedish, pronunciation], wordIndex) => ({
-    id: phraseCards.length + groupIndex * 100 + wordIndex + 1,
-    category: group.category as Category,
-    level: group.level as CEFRLevel,
-    topic: "Sanasto",
-    finnish,
-    swedish,
-    pronunciation,
-  })),
-);
-const cards: LearningCardType[] = [
-  ...phraseCards.map((card) => ({ ...card, level: card.level ?? "B1" as CEFRLevel })),
-  ...vocabularyCards,
-];
 const levels: Array<CEFRLevel | "Kaikki tasot"> = ["Kaikki tasot", "A2", "B1", "B2"];
 
 export function LearningLibrary() {

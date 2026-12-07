@@ -1,4 +1,5 @@
 import { LearningLibrary } from "@/components/learning-library";
+import { LearningPath } from "@/components/learning-path";
 import { VocabularyQuiz } from "@/components/vocabulary-quiz";
 
 function LeafIcon() {
@@ -69,10 +70,10 @@ export default function Home() {
             </p>
             <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
               <a
-                href="#kortit"
+                href="#oppimispolku"
                 className="inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-forest-900 px-7 text-base font-semibold text-white shadow-lg shadow-forest-900/15 transition hover:-translate-y-0.5 hover:bg-forest-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest-700"
               >
-                Aloita opiskelu
+                Valitse oppimispolkusi
                 <svg
                   aria-hidden="true"
                   className="h-4 w-4"
@@ -88,7 +89,7 @@ export default function Home() {
                   />
                 </svg>
               </a>
-              <span className="text-sm text-slate-500">140 sanaa ja lausetta · A2–B2</span>
+              <span className="text-sm text-slate-500">Polut tilanteisiin · A2–B2</span>
             </div>
             <div className="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-forest-200/80 pt-6 text-sm text-slate-600">
               <span className="flex items-center gap-2">
@@ -125,6 +126,7 @@ export default function Home() {
           ))}
         </div>
       </div>
+      <LearningPath />
       <VocabularyQuiz />
       <LearningLibrary />
     </main>

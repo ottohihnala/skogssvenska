@@ -1,0 +1,134 @@
+[
+  {
+    "id": "metsanomistaja",
+    "title": "Metsänomistaja",
+    "subtitle": "Valmistaudu keskustelemaan metsästäsi ruotsiksi.",
+    "icon": "tree",
+    "modules": [
+      {
+        "id": "metsanomistaja-esittele-metsa",
+        "title": "Esittele metsäsi",
+        "situation": "Tapaat ruotsinkielisen metsäneuvojan ja kerrot metsätilastasi.",
+        "goal": "Osaat nimetä metsän yleisiä puita, paikkoja ja asioita.",
+        "level": "A2",
+        "words": ["metsä", "puu", "kuusi", "mänty", "koivu", "taimi", "maa", "tie", "kone", "polttopuu"],
+        "phraseIds": [12]
+      },
+      {
+        "id": "metsanomistaja-metsanhoito",
+        "title": "Keskustele metsänhoidosta",
+        "situation": "Neuvottelet taimikon hoidosta ja metsän harventamisesta.",
+        "goal": "Tunnistat tavallisimmat metsänhoidon ja korjuun sanat.",
+        "level": "B1",
+        "words": ["harvennus", "taimikonraivaus", "puusto", "hakkuu", "puutavara", "tukkipuu", "kuitupuu", "puunrunko", "maasto", "uudistuminen"],
+        "phraseIds": [2, 3, 7, 13]
+      },
+      {
+        "id": "metsanomistaja-arvioi-hakkuu",
+        "title": "Arvioi hakkuuvaihtoehtoja",
+        "situation": "Käyt läpi hakkuusuunnitelmaa ja metsän eri käsittelyvaihtoehtoja.",
+        "goal": "Ymmärrät metsäsuunnitelman, hakkuun ja luonnon huomioimisen keskeisiä termejä.",
+        "level": "B2",
+        "words": ["metsänuudistaminen", "kasvupaikka", "harvennusvoimakkuus", "päätehakkuu", "luonnon huomioon ottaminen", "jatkuvapeitteinen metsänkasvatus", "kantavuus", "ajomatka metsässä", "hakkuusuunnitelma", "metsäsuunnitelma"],
+        "phraseIds": [4, 5, 8, 9, 10, 11, 14, 15]
+      },
+      {
+        "id": "metsanomistaja-puukauppa",
+        "title": "Valmistaudu puukauppaan",
+        "situation": "Vertaat puun ostotarjouksia ja sovit hakkuun käytännön asioista.",
+        "goal": "Osaat ottaa puukaupan ja puutavaralajit puheeksi.",
+        "level": "B2",
+        "words": ["puutavara", "tukkipuu", "kuitupuu", "hakkuu", "metsäsuunnitelma", "hakkuusuunnitelma"],
+        "phraseIds": [1, 4, 5, 9, 10]
+      }
+    ]
+  },
+  {
+    "id": "viljelija",
+    "title": "Viljelijä",
+    "subtitle": "Harjoittele maatilan arjesta ja viljelystä kertomista.",
+    "icon": "sprout",
+    "modules": [
+      {
+        "id": "viljelija-esittele-maatila",
+        "title": "Esittele maatilasi",
+        "situation": "Kerrot toiselle viljelijälle tilastasi ja tavallisista töistäsi.",
+        "goal": "Osaat nimetä maatilan, pellon, eläinten ja viljelyn perussanoja.",
+        "level": "A2",
+        "words": ["maatila", "pelto", "maa-aines, multa", "siemen", "sato", "lehmä", "maito", "rehu", "traktori", "lanta"],
+        "phraseIds": []
+      },
+      {
+        "id": "viljelija-viljelysuunnitelma",
+        "title": "Keskustele viljelysuunnitelmasta",
+        "situation": "Suunnittelet kylvöä, nurmea, lannoitusta ja sadonkorjuuta.",
+        "goal": "Tunnistat tavalliset viljelyn työvaiheet ja niihin liittyvät sanat.",
+        "level": "B1",
+        "words": ["viljely", "viljelykasvi", "vilja", "nurmi", "säilörehu", "lannoitus", "kylvö", "sadonkorjuu", "viljelykierto", "maanäyteanalyysi"],
+        "phraseIds": [16, 17, 18, 19, 21, 22, 23, 28]
+      },
+      {
+        "id": "viljelija-kehita-tilaa",
+        "title": "Kehitä tilan tuotantoa",
+        "situation": "Pohdit maan kasvukuntoa, ravinteita ja uusia viljelymenetelmiä.",
+        "goal": "Ymmärrät viljelyn kehittämisessä käytettyjä täsmällisempiä termejä.",
+        "level": "B2",
+        "words": ["ravinnetase", "kasvinsuojelu", "täsmäviljely", "maan tiivistyminen", "maan viljavuus", "vuokraus, maanvuokra", "tukiehto", "kylvösiemen", "sadon laatu", "kuivatus, salaojitus"],
+        "phraseIds": [26, 27, 29, 30]
+      },
+      {
+        "id": "viljelija-tukihakemus",
+        "title": "Hoida tukiasiat",
+        "situation": "Käyt tukihakemuksen ehtoja läpi ja kuvailet tilasi toimintaa.",
+        "goal": "Osaat keskustella tukiehdoista, viljelytoimista ja maatilan arjesta.",
+        "level": "B2",
+        "words": ["tukiehto", "viljelykierto", "viljelykasvi", "maanäyteanalyysi", "lannoitus", "sadonkorjuu"],
+        "phraseIds": [20, 21, 25, 27]
+      }
+    ]
+  },
+  {
+    "id": "vakuutukset",
+    "title": "Maatilan vakuutukset",
+    "subtitle": "Harjoittele vahingosta ja vakuutusturvasta kertomista.",
+    "icon": "shield",
+    "modules": [
+      {
+        "id": "vakuutukset-perussanasto",
+        "title": "Tutustu vakuutuksen perussanoihin",
+        "situation": "Selvität vakuutuksen hintaa, omavastuuta ja korvausta.",
+        "goal": "Tunnistat vakuutuksiin liittyvät tavallisimmat sanat.",
+        "level": "B1",
+        "words": ["vakuutus", "vakuutusyhtiö", "vakuutusmaksu", "omavastuu", "vahinko", "vahinkoilmoitus", "korvaus", "vakuutusturva", "metsävakuutus", "satovakuutus"],
+        "phraseIds": []
+      },
+      {
+        "id": "vakuutukset-vahinkoilmoitus",
+        "title": "Tee vahinkoilmoitus",
+        "situation": "Kuvailet vakuutusyhtiölle tilalla tai metsässä sattunutta vahinkoa.",
+        "goal": "Harjoittelet vahinkoilmoituksen ja korvauksen käsittelyn termejä.",
+        "level": "B1",
+        "words": ["vahinko", "vahinkoilmoitus", "korvaus", "vakuutusyhtiö", "metsävakuutus", "satovakuutus"],
+        "phraseIds": []
+      },
+      {
+        "id": "vakuutukset-tarkista-ehdot",
+        "title": "Tarkista vakuutuksen ehdot",
+        "situation": "Luet vakuutuskirjaa ja selvität, mitä vakuutus kattaa.",
+        "goal": "Ymmärrät vakuutusehtoihin, vakuutussummaan ja rajoituksiin liittyvää sanastoa.",
+        "level": "B2",
+        "words": ["vakuutuskirja", "vakuutusehdot", "vakuutussumma", "vakuutustapahtuma", "rajoitusehto", "omavastuu"],
+        "phraseIds": []
+      },
+      {
+        "id": "vakuutukset-korvausasia",
+        "title": "Hoida korvausasia",
+        "situation": "Keskustelet vahingon käsittelystä ja korvausvaatimuksesta.",
+        "goal": "Osaat seurata korvausasian käsittelyä ruotsiksi.",
+        "level": "B2",
+        "words": ["vahingon käsittely", "vahinkotarkastaja", "vahingonkorvaus", "korvausvaatimus", "keskeytysvakuutus", "vakuutustapahtuma"],
+        "phraseIds": []
+      }
+    ]
+  }
+]

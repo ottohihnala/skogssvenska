@@ -45,13 +45,19 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
             </a>
             <nav className="flex items-center gap-2 sm:gap-3" aria-label="Päänavigaatio">
               <a
+                href="#oppimispolku"
+                className="hidden rounded-full px-3 py-2.5 text-sm font-semibold text-forest-800 transition hover:bg-forest-50 sm:inline-flex sm:px-4"
+              >
+                Oppimispolku
+              </a>
+              <a
                 href="#testi"
                 className="rounded-full px-3 py-2.5 text-sm font-semibold text-forest-800 transition hover:bg-forest-50 sm:px-4"
               >
                 Sanastesti
               </a>
               <a
-                href="#kortit"
+                href="#oppimispolku"
                 className="rounded-full bg-forest-900 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-forest-700 sm:px-5"
               >
                 <span className="sm:hidden">Opiskele</span>
