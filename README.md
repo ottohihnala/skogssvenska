@@ -53,6 +53,7 @@ Sanat ovat tiedostossa `data/studyWords.json`:
 - Vaikeiden sanojen kertauksessa vastataan ensin muistista ja näytetään vastaus vasta sen jälkeen. Kolmen peräkkäisen oikean vastauksen jälkeen ruotsin sana kirjoitetaan itse. Substantiivissa myös en/ett-artikkelin ja verbissä att-muodon on oltava mukana. Kirjainkoko ja ylimääräiset välilyönnit sallitaan; å, ä ja ö pitää kirjoittaa oikein.
 - Väärä vastaus tai kirjoitus nollaa onnistumisputken ja palauttaa sanan kertausjonon loppuun.
 - Vaikean sanan voi lisätä kertausnäkymästä myöhempään lauseharjoitteluun. Harjoituksessa sana kirjoitetaan itse ja muu lause järjestetään napauttamalla sanalaattoja.
+- Lauseharjoittelussa voi avata sanasta kirjain kerrallaan vihjeen. Seuraava kirjain avautuu, kun aiemmat vihjekirjaimet on kirjoitettu oikein. Tarvittaessa koko sanan voi paljastaa.
 - Tallennetut lauseharjoittelusanat, vaikeat sanat, kertausputket, testitulokset, nähdyt sanat ja läpäistyt pakat tallentuvat selaimen localStorageen.
 - Testitulokset, nähdyt sanat, läpäistyt pakat ja vaikeat sanat tallentuvat selaimen localStorageen.
 - Tallennus on selain- ja laitekohtainen. Selaimen tietojen tyhjentäminen poistaa myös edistymisen.

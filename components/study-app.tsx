@@ -1092,6 +1092,8 @@ function SentencePracticeScreen({
   const [selectedSuffixTokens, setSelectedSuffixTokens] = useState<number[]>([]);
   const [feedback, setFeedback] = useState<string | null>(null);
   const [isComplete, setIsComplete] = useState(false);
+  const [hintLength, setHintLength] = useState(0);
+  const [showFullWord, setShowFullWord] = useState(false);
   const word = queue[wordIndex];
 
   if (!word) {
@@ -1184,6 +1186,16 @@ function SentencePracticeScreen({
     typedWord.trim().length > 0 &&
     selectedPrefixTokens.length === prefixTokens.length &&
     selectedSuffixTokens.length === suffixTokens.length;
+  const expectedWord = word.swedish;
+  const normalizedWord = (value: string) =>
+    value.trim().toLocaleLowerCase("sv").normalize("NFC");
+  const hasTypedHint =
+    hintLength === 0 ||
+    (typedWord.length >= hintLength &&
+      normalizedWord(typedWord).startsWith(
+        normalizedWord(expectedWord.slice(0, hintLength)),
+      ));
+  const canRevealHint = hintLength < expectedWord.length && hasTypedHint;
 
   function checkSentence() {
     if (!canCheck) return;
@@ -1202,6 +1214,8 @@ function SentencePracticeScreen({
     setSelectedSuffixTokens([]);
     setFeedback(null);
     setIsComplete(false);
+    setHintLength(0);
+    setShowFullWord(false);
   }
 
   function removeCurrentWord() {
@@ -1218,6 +1232,8 @@ function SentencePracticeScreen({
     setSelectedSuffixTokens([]);
     setFeedback(null);
     setIsComplete(false);
+    setHintLength(0);
+    setShowFullWord(false);
   }
 
   return (
@@ -1281,6 +1297,48 @@ function SentencePracticeScreen({
                 {token.text}
               </button>
             ))}
+          </div>
+          <div className="mt-4 rounded-xl border border-[#dce4da] bg-white p-4">
+            <p className="text-sm font-semibold text-[#345442]">Tarvitsetko vihjettä?</p>
+            <p className="mt-1 text-sm text-slate-600" aria-live="polite">
+              {showFullWord
+                ? `Oikea sana: ${word.swedish}`
+                : hintLength > 0
+                  ? `Kirjaimet: ${word.swedish.slice(0, hintLength)}${"·".repeat(
+                      Math.max(0, Math.min(5, word.swedish.length - hintLength)),
+                    )}`
+                  : "Voit paljastaa kirjaimia yksi kerrallaan."}
+            </p>
+            {!isComplete && (
+              <div className="mt-3 flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  disabled={!canRevealHint}
+                  onClick={() => setHintLength((length) => length + 1)}
+                  className="min-h-10 rounded-lg border border-[#dce4da] px-3 text-sm font-semibold text-[#345442] hover:bg-[#eff4ed] disabled:cursor-not-allowed disabled:opacity-45"
+                  title={
+                    hintLength > 0 && !hasTypedHint
+                      ? "Kirjoita ensin näkyvissä olevat kirjaimet oikein."
+                      : undefined
+                  }
+                >
+                  {hintLength === 0 ? "Näytä ensimmäinen kirjain" : "Näytä seuraava kirjain"}
+                </button>
+                <button
+                  type="button"
+                  disabled={showFullWord}
+                  onClick={() => setShowFullWord(true)}
+                  className="min-h-10 rounded-lg border border-[#dce4da] px-3 text-sm font-semibold text-[#345442] hover:bg-[#eff4ed] disabled:cursor-not-allowed disabled:opacity-45"
+                >
+                  Näytä oikea sana
+                </button>
+              </div>
+            )}
+            {hintLength > 0 && !hasTypedHint && !showFullWord && (
+              <p className="mt-2 text-xs text-slate-500">
+                Kirjoita näkyvissä olevat kirjaimet oikein, niin saat seuraavan vihjeen.
+              </p>
+            )}
           </div>
 
           <p className="mt-5 text-xs font-bold uppercase tracking-[0.14em] text-[#718078]">
