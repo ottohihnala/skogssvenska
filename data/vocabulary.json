@@ -1,0 +1,178 @@
+[
+  {
+    "level": "A2",
+    "category": "Yleiskieli",
+    "words": [
+      ["aika", "tid", "tid"],
+      ["työ", "arbete", "ar-be-te"],
+      ["työpaikka", "arbetsplats", "ar-bets-plats"],
+      ["työkaveri", "arbetskamrat", "ar-bets-kam-rat"],
+      ["kokous", "möte", "mö-te"],
+      ["asiakas", "kund", "kund"],
+      ["kysymys", "fråga", "frå-ga"],
+      ["vastaus", "svar", "svar"],
+      ["apu", "hjälp", "hjälp"],
+      ["sopia", "komma överens", "kom-ma ö-ver-ens"]
+    ]
+  },
+  {
+    "level": "A2",
+    "category": "Metsätalous",
+    "words": [
+      ["metsä", "skog", "skog"],
+      ["puu", "träd", "träd"],
+      ["kuusi", "gran", "gran"],
+      ["mänty", "tall", "tall"],
+      ["koivu", "björk", "björk"],
+      ["taimi", "planta", "plan-ta"],
+      ["maa", "mark", "mark"],
+      ["tie", "väg", "väg"],
+      ["kone", "maskin", "ma-skin"],
+      ["polttopuu", "ved", "ved"]
+    ]
+  },
+  {
+    "level": "A2",
+    "category": "Maatalous",
+    "words": [
+      ["maatila", "gård", "gård"],
+      ["pelto", "åker", "å-ker"],
+      ["maa-aines, multa", "jord", "jord"],
+      ["siemen", "frö", "frö"],
+      ["sato", "skörd", "skörd"],
+      ["lehmä", "ko", "ko"],
+      ["maito", "mjölk", "mjölk"],
+      ["rehu", "foder", "fo-der"],
+      ["traktori", "traktor", "trak-tor"],
+      ["lanta", "gödsel", "göd-sel"]
+    ]
+  },
+  {
+    "level": "B1",
+    "category": "Yleiskieli",
+    "words": [
+      ["vastuu", "ansvar", "ans-var"],
+      ["kokemus", "erfarenhet", "er-fa-ren-het"],
+      ["mahdollisuus", "möjlighet", "möj-lig-het"],
+      ["päätös", "beslut", "be-slut"],
+      ["ehdotus", "förslag", "för-slag"],
+      ["selittää", "förklara", "för-kla-ra"],
+      ["kuvailla", "beskriva", "be-skriva"],
+      ["kehittää", "utveckla", "ut-veck-la"],
+      ["parantaa", "förbättra", "för-bätt-ra"],
+      ["työympäristö", "arbetsmiljö", "ar-bets-mil-jö"]
+    ]
+  },
+  {
+    "level": "B1",
+    "category": "Metsätalous",
+    "words": [
+      ["harvennus", "gallring", "gall-ring"],
+      ["taimikonraivaus", "röjning", "röj-ning"],
+      ["puusto", "bestånd", "be-stånd"],
+      ["hakkuu", "avverkning", "av-verk-ning"],
+      ["puutavara", "virke", "vir-ke"],
+      ["tukkipuu", "timmer", "tim-mer"],
+      ["kuitupuu", "massaved", "mas-sa-ved"],
+      ["puunrunko", "stam", "stam"],
+      ["maasto", "terräng", "ter-räng"],
+      ["uudistuminen", "återväxt", "å-ter-växt"]
+    ]
+  },
+  {
+    "level": "B1",
+    "category": "Maatalous",
+    "words": [
+      ["viljely", "odling", "od-ling"],
+      ["viljelykasvi", "gröda", "grö-da"],
+      ["vilja", "spannmål", "spann-mål"],
+      ["nurmi", "vall", "vall"],
+      ["säilörehu", "ensilage", "en-si-la-ge"],
+      ["lannoitus", "gödsling", "göd-sling"],
+      ["kylvö", "sådd", "sådd"],
+      ["sadonkorjuu", "skörd", "skörd"],
+      ["viljelykierto", "växtföljd", "växt-följd"],
+      ["maanäyteanalyysi", "markkartering", "mark-kar-te-ring"]
+    ]
+  },
+  {
+    "level": "B2",
+    "category": "Yleiskieli",
+    "words": [
+      ["kestävyys", "hållbarhet", "håll-bar-het"],
+      ["kannattavuus", "lönsamhet", "lön-sam-het"],
+      ["voimavara", "resurs", "re-surs"],
+      ["tehostaa", "effektivisera", "ef-fek-ti-vi-se-ra"],
+      ["toteuttaa", "genomföra", "ge-nom-fö-ra"],
+      ["arvioida", "bedöma", "be-dö-ma"],
+      ["edellytys", "förutsättning", "för-ut-sätt-ning"],
+      ["seuraus, vaikutus", "konsekvens", "kon-se-kvens"],
+      ["toimintatapa", "tillvägagångssätt", "till-vä-ga-gångs-sätt"],
+      ["sopimus, yhteisymmärrys", "överenskommelse", "ö-ver-ens-kom-mel-se"]
+    ]
+  },
+  {
+    "level": "B2",
+    "category": "Metsätalous",
+    "words": [
+      ["metsänuudistaminen", "föryngring", "för-yng-ring"],
+      ["kasvupaikka", "ståndort", "stånd-ort"],
+      ["harvennusvoimakkuus", "gallringsstyrka", "gall-rings-styr-ka"],
+      ["päätehakkuu", "slutavverkning", "slut-av-verk-ning"],
+      ["luonnon huomioon ottaminen", "naturhänsyn", "na-tur-hän-syn"],
+      ["jatkuvapeitteinen metsänkasvatus", "hyggesfritt skogsbruk", "hygg-es-fritt skogs-bruk"],
+      ["kantavuus", "bärighet", "bä-rig-het"],
+      ["ajomatka metsässä", "skotningsavstånd", "skot-nings-av-stånd"],
+      ["hakkuusuunnitelma", "avverkningsplan", "av-verk-nings-plan"],
+      ["metsäsuunnitelma", "skogsbruksplan", "skogs-bruks-plan"]
+    ]
+  },
+  {
+    "level": "B2",
+    "category": "Maatalous",
+    "words": [
+      ["ravinnetase", "näringsbalans", "nä-rings-ba-lans"],
+      ["kasvinsuojelu", "växtskydd", "växt-skydd"],
+      ["täsmäviljely", "precisionsodling", "pre-ci-sions-od-ling"],
+      ["maan tiivistyminen", "jordpackning", "jord-pack-ning"],
+      ["maan viljavuus", "markbördighet", "mark-bör-dig-het"],
+      ["vuokraus, maanvuokra", "arrende", "ar-ren-de"],
+      ["tukiehto", "stödvillkor", "stöd-vill-kor"],
+      ["kylvösiemen", "utsäde", "ut-sä-de"],
+      ["sadon laatu", "skördekvalitet", "skörde-kva-li-tet"],
+      ["kuivatus, salaojitus", "dränering", "drä-ne-ring"]
+    ]
+  },
+  {
+    "level": "B1",
+    "category": "Vakuutussanasto",
+    "words": [
+      ["vakuutus", "försäkring", "för-säk-ring"],
+      ["vakuutusyhtiö", "försäkringsbolag", "för-säk-rings-bo-lag"],
+      ["vakuutusmaksu", "försäkringspremie", "för-säk-rings-pre-mie"],
+      ["omavastuu", "självrisk", "själv-risk"],
+      ["vahinko", "skada", "ska-da"],
+      ["vahinkoilmoitus", "skadeanmälan", "ska-de-an-mä-lan"],
+      ["korvaus", "ersättning", "er-sätt-ning"],
+      ["vakuutusturva", "försäkringsskydd", "för-säk-rings-skydd"],
+      ["metsävakuutus", "skogsförsäkring", "skogs-för-säk-ring"],
+      ["satovakuutus", "skördeförsäkring", "skörde-för-säk-ring"]
+    ]
+  },
+  {
+    "level": "B2",
+    "category": "Vakuutussanasto",
+    "words": [
+      ["vakuutuskirja", "försäkringsbrev", "för-säk-rings-brev"],
+      ["vakuutusehdot", "försäkringsvillkor", "för-säk-rings-vill-kor"],
+      ["vakuutussumma", "försäkringsbelopp", "för-säk-rings-be-lopp"],
+      ["vahingonkorvaus", "skadestånd", "ska-de-stånd"],
+      ["vahingon käsittely", "skadereglering", "ska-de-reg-le-ring"],
+      ["vahinkotarkastaja", "skadereglerare", "ska-de-reg-le-ra-re"],
+      ["vakuutustapahtuma", "försäkringsfall", "för-säk-rings-fall"],
+      ["korvausvaatimus", "ersättningskrav", "er-sätt-nings-krav"],
+      ["rajoitusehto", "begränsning", "be-gräns-ning"],
+      ["keskeytysvakuutus", "avbrottsförsäkring", "av-brotts-för-säk-ring"]
+    ]
+  }
+]

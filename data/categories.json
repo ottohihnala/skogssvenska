@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Yleiskieli",
+    "description": "Arjen ja työelämän hyödyllistä ruotsia",
+    "icon": "chat"
+  },
+  {
+    "name": "Metsätalous",
+    "description": "Metsänhoitoa, puukauppaa ja metsätöitä",
+    "icon": "tree"
+  },
+  {
+    "name": "Maatalous",
+    "description": "Viljelyä, karjanhoitoa ja maatilan arkea",
+    "icon": "sprout"
+  },
+  {
+    "name": "Vakuutussanasto",
+    "description": "Vakuutukset, korvaukset ja maatilan riskit",
+    "icon": "shield"
+  }
+]

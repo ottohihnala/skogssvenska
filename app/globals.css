@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-50: #f2f7f1;
+  --color-forest-100: #e3eee1;
+  --color-forest-200: #c9dec8;
+  --color-forest-300: #a4c4a4;
+  --color-forest-400: #78a47e;
+  --color-forest-500: #558660;
+  --color-forest-600: #3c6b4a;
+  --color-forest-700: #31573e;
+  --color-forest-800: #294733;
+  --color-forest-900: #203b2b;
+  --color-forest-950: #13271c;
+  --font-display: Georgia, "Times New Roman", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #1e293b;
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.hero-wash {
+  background:
+    radial-gradient(ellipse at 82% 45%, rgba(218, 233, 214, 0.62), transparent 40%),
+    linear-gradient(135deg, #f8faf5 0%, #f3f7ef 58%, #edf4e9 100%);
+}
+
+::selection {
+  background: #c9dec8;
+  color: #13271c;
+}

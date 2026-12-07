@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "category": "Metsätalous",
+    "topic": "Puukauppa",
+    "finnish": "Kilpailutan puukaupan.",
+    "swedish": "Jag konkurrensutsätter virkesaffären.",
+    "pronunciation": "Jag konkurrens-utsätter virkes-affären.",
+    "example": "Jag ska konkurrensutsätta virkesaffären nästa vecka."
+  },
+  {
+    "id": 2,
+    "category": "Metsätalous",
+    "topic": "Taimikonhoito",
+    "finnish": "Taimikko pitää hoitaa tänä kesänä.",
+    "swedish": "Plantskogen behöver röjas i sommar.",
+    "pronunciation": "Plant-skog-en behöver röjas i som-mar.",
+    "example": "Plantskogen på det här skiftet behöver röjas i sommar."
+  },
+  {
+    "id": 3,
+    "category": "Metsätalous",
+    "topic": "Harvennus",
+    "finnish": "Metsä harvennetaan talvella.",
+    "swedish": "Skogen gallras på vintern.",
+    "pronunciation": "Sko-gen gall-ras på vin-tern.",
+    "example": "Vi planerar att gallra skogen på vintern."
+  },
+  {
+    "id": 4,
+    "category": "Metsätalous",
+    "topic": "Päätehakkuu",
+    "finnish": "Tälle kuviolle tehdään päätehakkuu.",
+    "swedish": "På det här skiftet görs en slutavverkning.",
+    "pronunciation": "På det här skiftet görs en slut-av-verk-ning.",
+    "example": "Slutavverkningen på det här skiftet börjar i oktober."
+  },
+  {
+    "id": 5,
+    "category": "Metsätalous",
+    "topic": "Metsäsuunnitelma",
+    "finnish": "Voinko nähdä metsäsuunnitelman?",
+    "swedish": "Kan jag få se skogsbruksplanen?",
+    "pronunciation": "Kan jag få se skogs-bruks-plan-en?",
+    "example": "Kan du skicka den uppdaterade skogsbruksplanen till mig?"
+  },
+  {
+    "id": 6,
+    "category": "Metsätalous",
+    "topic": "Energiapuu",
+    "finnish": "Keräämme energiapuun talteen.",
+    "swedish": "Vi tar till vara energiveden.",
+    "pronunciation": "Vi tar till va-ra e-ner-gi-ve-den.",
+    "example": "Vi tar till vara energiveden från gallringen."
+  },
+  {
+    "id": 7,
+    "category": "Metsätalous",
+    "topic": "Metsän uudistaminen",
+    "finnish": "Istutamme kuusentaimet keväällä.",
+    "swedish": "Vi planterar granplantorna på våren.",
+    "pronunciation": "Vi plan-te-rar gran-plant-or-na på vå-ren.",
+    "example": "Vi planterar granplantorna när marken har tinat."
+  },
+  {
+    "id": 8,
+    "category": "Metsätalous",
+    "topic": "Metsätie",
+    "finnish": "Metsätie on huonossa kunnossa.",
+    "swedish": "Skogsbilvägen är i dåligt skick.",
+    "pronunciation": "Skogs-bil-vä-gen är i då-ligt skick.",
+    "example": "Skogsbilvägen behöver repareras före avverkningen."
+  },
+  {
+    "id": 9,
+    "category": "Metsätalous",
+    "topic": "Leimikko",
+    "finnish": "Leimikko on valmis korjuuseen.",
+    "swedish": "Avverkningsområdet är klart för drivning.",
+    "pronunciation": "Av-verknings-om-rå-det är klart för driv-ning.",
+    "example": "Avverkningsområdet är klart för drivning nästa vecka."
+  },
+  {
+    "id": 10,
+    "category": "Metsätalous",
+    "topic": "Puutavaralajit",
+    "finnish": "Mihin puutavaralajiin rungot lajitellaan?",
+    "swedish": "Vilka virkessortiment sorteras stammarna i?",
+    "pronunciation": "Vil-ka vir-kes-sor-ti-ment sor-te-ras stam-mar-na i?",
+    "example": "Stammarna sorteras i olika virkessortiment vid avverkningen."
+  },
+  {
+    "id": 11,
+    "category": "Metsätalous",
+    "topic": "Hakkuukone",
+    "finnish": "Hakkuukone aloittaa työt aamulla.",
+    "swedish": "Skördaren börjar arbeta på morgonen.",
+    "pronunciation": "Skör-da-ren börjar ar-be-ta på mor-go-nen.",
+    "example": "Skördaren börjar arbeta på morgonen om vädret tillåter."
+  },
+  {
+    "id": 12,
+    "category": "Metsätalous",
+    "topic": "Maanomistaja",
+    "finnish": "Olen tämän metsätilan omistaja.",
+    "swedish": "Jag äger den här skogsfastigheten.",
+    "pronunciation": "Jag ä-ger den här skogs-fast-ig-he-ten.",
+    "example": "Jag äger skogsfastigheten tillsammans med min syster."
+  },
+  {
+    "id": 13,
+    "category": "Metsätalous",
+    "topic": "Metsänhoito",
+    "finnish": "Tarvitsemme apua metsänhoitotöihin.",
+    "swedish": "Vi behöver hjälp med skogsvårdsarbetet.",
+    "pronunciation": "Vi be-hö-ver hjälp med skogs-vårds-ar-be-tet.",
+    "example": "Vi behöver hjälp med skogsvårdsarbetet i höst."
+  },
+  {
+    "id": 14,
+    "category": "Metsätalous",
+    "topic": "Puutavaran mittaus",
+    "finnish": "Puutavara mitataan tienvarressa.",
+    "swedish": "Virkesvolymen mäts vid vägkanten.",
+    "pronunciation": "Vir-kes-vo-ly-men mäts vid väg-kan-ten.",
+    "example": "Virkesvolymen mäts vid vägkanten innan transporten."
+  },
+  {
+    "id": 15,
+    "category": "Metsätalous",
+    "topic": "Metsävarat",
+    "finnish": "Metsävarat inventoidaan tänä vuonna.",
+    "swedish": "Skogstillgångarna inventeras i år.",
+    "pronunciation": "Skogs-till-gång-ar-na in-ven-te-ras i år.",
+    "example": "Skogstillgångarna inventeras innan planen uppdateras."
+  },
+  {
+    "id": 16,
+    "category": "Maatalous",
+    "topic": "Lannoitus",
+    "finnish": "Lannoitamme pellon ennen kylvöä.",
+    "swedish": "Vi gödslar åkern före sådden.",
+    "pronunciation": "Vi göds-lar å-kern fö-re såd-den.",
+    "example": "Vi gödslar åkern före sådden om vädret är torrt."
+  },
+  {
+    "id": 17,
+    "category": "Maatalous",
+    "topic": "Viljelysuunnitelma",
+    "finnish": "Viljelysuunnitelma pitää päivittää.",
+    "swedish": "Odlingsplanen behöver uppdateras.",
+    "pronunciation": "Od-lings-plan-en behöver upp-da-te-ras.",
+    "example": "Odlingsplanen behöver uppdateras före nästa säsong."
+  },
+  {
+    "id": 18,
+    "category": "Maatalous",
+    "topic": "Nurmi",
+    "finnish": "Nurmi kasvaa hyvin tänä vuonna.",
+    "swedish": "Vallen växer bra i år.",
+    "pronunciation": "Val-len väx-er bra i år.",
+    "example": "Vallen växer bra tack vare det varma vädret."
+  },
+  {
+    "id": 19,
+    "category": "Maatalous",
+    "topic": "Säilörehu",
+    "finnish": "Teemme säilörehua ensi viikolla.",
+    "swedish": "Vi gör ensilage nästa vecka.",
+    "pronunciation": "Vi gör en-si-la-ge näs-ta vec-ka.",
+    "example": "Vi gör ensilage nästa vecka om vädret håller i sig."
+  },
+  {
+    "id": 20,
+    "category": "Maatalous",
+    "topic": "Tukihakemus",
+    "finnish": "Tukihakemus pitää lähettää ajoissa.",
+    "swedish": "Stödansökan måste skickas in i tid.",
+    "pronunciation": "Stö-dan-sö-kan måste skick-as in i tid.",
+    "example": "Stödansökan måste skickas in senast i maj."
+  },
+  {
+    "id": 21,
+    "category": "Maatalous",
+    "topic": "Peltotyöt",
+    "finnish": "Aloitamme peltotyöt heti kun maa kuivuu.",
+    "swedish": "Vi börjar med åkerarbetet så snart marken torkar.",
+    "pronunciation": "Vi börjar med å-ker-ar-be-tet så snart mark-en tor-kar.",
+    "example": "Vi börjar med åkerarbetet så snart marken torkar upp."
+  },
+  {
+    "id": 22,
+    "category": "Maatalous",
+    "topic": "Kylvö",
+    "finnish": "Kylvämme ohran ensi viikolla.",
+    "swedish": "Vi sår korn nästa vecka.",
+    "pronunciation": "Vi så-r korn näs-ta vec-ka.",
+    "example": "Vi sår korn nästa vecka om det inte regnar."
+  },
+  {
+    "id": 23,
+    "category": "Maatalous",
+    "topic": "Sato",
+    "finnish": "Sato korjataan syyskuussa.",
+    "swedish": "Skörden bärgas i september.",
+    "pronunciation": "Skör-den bär-gas i sep-tem-ber.",
+    "example": "Skörden bärgas i september när spannmålen är mogen."
+  },
+  {
+    "id": 24,
+    "category": "Maatalous",
+    "topic": "Traktori",
+    "finnish": "Traktori tarvitsee huoltoa.",
+    "swedish": "Traktorn behöver service.",
+    "pronunciation": "Trak-torn behöver ser-vice.",
+    "example": "Traktorn behöver service innan vårbruket börjar."
+  },
+  {
+    "id": 25,
+    "category": "Maatalous",
+    "topic": "Peltolohko",
+    "finnish": "Tämä peltolohko on liian märkä.",
+    "swedish": "Det här åkerskiftet är för blött.",
+    "pronunciation": "Det här å-ker-skift-et är för blött.",
+    "example": "Vi väntar med sådden eftersom åkerskiftet är för blött."
+  },
+  {
+    "id": 26,
+    "category": "Maatalous",
+    "topic": "Maidontuotanto",
+    "finnish": "Lehmät lypsetään kahdesti päivässä.",
+    "swedish": "Kor mjölkas två gånger om dagen.",
+    "pronunciation": "Kor mjöl-kas två gång-er om da-gen.",
+    "example": "På vår gård mjölkas korna två gånger om dagen."
+  },
+  {
+    "id": 27,
+    "category": "Maatalous",
+    "topic": "Eläinten hyvinvointi",
+    "finnish": "Eläinten hyvinvointi on meille tärkeää.",
+    "swedish": "Djurens välmående är viktigt för oss.",
+    "pronunciation": "Djur-ens väl-må-en-de är vik-tigt för oss.",
+    "example": "Djurens välmående är viktigt för hela gården."
+  },
+  {
+    "id": 28,
+    "category": "Maatalous",
+    "topic": "Lannan levitys",
+    "finnish": "Levitä lanta tasaisesti pellolle.",
+    "swedish": "Sprid gödseln jämnt på åkern.",
+    "pronunciation": "Sprid göd-seln jämnt på å-kern.",
+    "example": "Sprid gödseln jämnt på åkern före plöjningen."
+  },
+  {
+    "id": 29,
+    "category": "Maatalous",
+    "topic": "Kasvinsuojelu",
+    "finnish": "Tarkistamme kasvuston ennen ruiskutusta.",
+    "swedish": "Vi kontrollerar grödan före besprutningen.",
+    "pronunciation": "Vi kon-trol-le-rar grö-dan fö-re be-sprut-ning-en.",
+    "example": "Vi kontrollerar grödan före besprutningen på måndag."
+  },
+  {
+    "id": 30,
+    "category": "Maatalous",
+    "topic": "Puinti",
+    "finnish": "Aloitamme puinnin pellon reunalta.",
+    "swedish": "Vi börjar tröska från kanten av åkern.",
+    "pronunciation": "Vi börjar trös-ka från kant-en av å-kern.",
+    "example": "Vi börjar tröska från kanten när vädret blir bättre."
+  }
+]
