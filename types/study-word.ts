@@ -2,8 +2,10 @@ export type StudyWord = {
   id: number;
   swedish: string;
   finnish: string;
-  level: "A2" | "B1";
+  level: "B1" | "B2";
   category: string;
+  exampleSwedish?: string;
+  exampleFinnish?: string;
 };
 
 export type TestResult = {
@@ -18,5 +20,6 @@ export type StudyProgress = {
   completedPacks: number[];
   seenWordsByPack: Record<string, number[]>;
   difficultWordIds: number[];
+  reviewStreaks: Record<string, number>;
   testResults: TestResult[];
 };

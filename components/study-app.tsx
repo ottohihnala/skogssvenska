@@ -8,6 +8,13 @@ import type { StudyWord, TestResult } from "@/types/study-word";
 const WORDS_PER_PACK = 25;
 const PASS_PERCENT = 80;
 const studyWords = [...(studyWordsData as StudyWord[])].sort((a, b) => a.id - b.id);
+const wordCountsByLevel = studyWords.reduce(
+  (counts, word) => {
+    counts[word.level] += 1;
+    return counts;
+  },
+  { B1: 0, B2: 0 },
+);
 
 type Pack = {
   number: number;
@@ -86,7 +93,15 @@ function ArrowIcon({ direction }: { direction: "left" | "right" }) {
 
 export function StudyApp() {
   const packs = useMemo(() => createPacks(studyWords), []);
-  const { progress, storageError, markWordSeen, saveTest } = useStudyProgress();
+  const {
+    progress,
+    storageError,
+    markWordSeen,
+    saveTest,
+    toggleDifficultWord,
+    recordReviewAnswer,
+    recordWritingAnswer,
+  } = useStudyProgress();
   const [screen, setScreen] = useState<Screen>("home");
   const [selectedPackNumber, setSelectedPackNumber] = useState(1);
   const [cardIndex, setCardIndex] = useState(0);
@@ -98,7 +113,6 @@ export function StudyApp() {
   const [answer, setAnswer] = useState<string | null>(null);
   const [score, setScore] = useState(0);
   const [wrongWordIds, setWrongWordIds] = useState<number[]>([]);
-  const [correctWordIds, setCorrectWordIds] = useState<number[]>([]);
   const [lastResult, setLastResult] = useState<TestResult | null>(null);
   const [lastWrongWords, setLastWrongWords] = useState<StudyWord[]>([]);
   const [lastProgressSaved, setLastProgressSaved] = useState(true);
@@ -149,7 +163,6 @@ export function StudyApp() {
     setAnswer(null);
     setScore(0);
     setWrongWordIds([]);
-    setCorrectWordIds([]);
     setLastResult(null);
     setSelectedPackNumber(packNumber ?? selectedPackNumber);
     setScreen("test");
@@ -166,17 +179,12 @@ export function StudyApp() {
     setScreen("review");
   }
 
-  function startDifficultWordTest() {
-    startTest(reviewWords, null);
-  }
-
   function chooseAnswer(option: string) {
     if (!activeQuestion || answer !== null) return;
 
     setAnswer(option);
     if (option === activeQuestion.word.finnish) {
       setScore((currentScore) => currentScore + 1);
-      setCorrectWordIds((ids) => [...ids, activeQuestion.word.id]);
     } else {
       setWrongWordIds((ids) => [...ids, activeQuestion.word.id]);
     }
@@ -196,7 +204,7 @@ export function StudyApp() {
       completedAt: new Date().toISOString(),
     };
 
-    setLastProgressSaved(saveTest(result, wrongWordIds, correctWordIds));
+    setLastProgressSaved(saveTest(result, wrongWordIds));
     setLastResult(result);
     setLastWrongWords(studyWords.filter((word) => wrongWordIds.includes(word.id)));
     setScreen("result");
@@ -239,7 +247,7 @@ export function StudyApp() {
               </p>
               <pre className="mt-3 overflow-x-auto text-xs leading-6 text-slate-600">
                 {`[
-  { "id": 1, "swedish": "ett exempel", "finnish": "esimerkki", "level": "A2", "category": "Arki" }
+  { "id": 1, "swedish": "ett exempel", "finnish": "esimerkki", "level": "B1", "category": "Arki" }
 ]`}
               </pre>
             </div>
@@ -307,7 +315,8 @@ export function StudyApp() {
                 />
               </div>
               <p className="mt-3 text-sm text-[#d3dfd4]">
-                {packs.length} pakkaa · 25 sanaa per pakka
+                {packs.length} pakkaa · 25 sanaa per pakka · {wordCountsByLevel.B1} B1 ·{" "}
+                {wordCountsByLevel.B2} B2
               </p>
             </div>
 
@@ -378,7 +387,9 @@ export function StudyApp() {
             isCardFlipped={isCardFlipped}
             seenCount={seenWordCount}
             seenIds={selectedPackSeenIds}
+            difficultWordIds={progress.difficultWordIds}
             onFlip={flipCard}
+            onToggleDifficult={toggleDifficultWord}
             onPrevious={() => {
               setCardIndex((index) => Math.max(0, index - 1));
               setIsCardFlipped(false);
@@ -422,7 +433,9 @@ export function StudyApp() {
         {screen === "review" && (
           <ReviewScreen
             words={reviewWords.length > 0 ? reviewWords : difficultWords}
-            onStartTest={startDifficultWordTest}
+            reviewStreaks={progress.reviewStreaks}
+            onRate={recordReviewAnswer}
+            onWritingAnswer={recordWritingAnswer}
             onBack={goHome}
           />
         )}
@@ -448,7 +461,9 @@ function PackScreen({
   isCardFlipped,
   seenCount,
   seenIds,
+  difficultWordIds,
   onFlip,
+  onToggleDifficult,
   onPrevious,
   onNext,
   onStartTest,
@@ -459,7 +474,9 @@ function PackScreen({
   isCardFlipped: boolean;
   seenCount: number;
   seenIds: number[];
+  difficultWordIds: number[];
   onFlip: () => void;
+  onToggleDifficult: (wordId: number) => boolean;
   onPrevious: () => void;
   onNext: () => void;
   onStartTest: () => void;
@@ -516,7 +533,35 @@ function PackScreen({
         <span className="mt-5 font-display text-4xl font-semibold tracking-tight text-[#173629] sm:text-5xl">
           {isCardFlipped ? word.finnish : word.swedish}
         </span>
+        {isCardFlipped && word.exampleSwedish && word.exampleFinnish && (
+          <span className="mt-7 max-w-2xl border-t border-[#e7ece5] pt-5 text-left">
+            <span className="block text-xs font-bold uppercase tracking-[0.14em] text-[#718078]">
+              Esimerkkilause
+            </span>
+            <span className="mt-2 block text-base font-semibold text-[#294a36]">
+              {word.exampleSwedish}
+            </span>
+            <span className="mt-1 block text-sm text-slate-600">
+              {word.exampleFinnish}
+            </span>
+          </span>
+        )}
         <span className="mt-8 text-sm text-slate-400">Napauta korttia kääntääksesi</span>
+      </button>
+
+      <button
+        type="button"
+        onClick={() => onToggleDifficult(word.id)}
+        aria-pressed={difficultWordIds.includes(word.id)}
+        className={`mt-4 min-h-11 w-full rounded-xl border px-4 text-sm font-semibold transition sm:w-auto ${
+          difficultWordIds.includes(word.id)
+            ? "border-amber-300 bg-amber-50 text-amber-900 hover:bg-amber-100"
+            : "border-[#dce4da] bg-white text-[#345442] hover:bg-[#eff4ed]"
+        }`}
+      >
+        {difficultWordIds.includes(word.id)
+          ? "★ Vaikeissa sanoissa · poista"
+          : "☆ Lisää vaikeisiin sanoihin"}
       </button>
 
       <div className="mt-5 grid grid-cols-[1fr_auto_1fr] items-center gap-3">
@@ -771,13 +816,78 @@ function ResultScreen({
 
 function ReviewScreen({
   words,
-  onStartTest,
+  reviewStreaks,
+  onRate,
+  onWritingAnswer,
   onBack,
 }: {
   words: StudyWord[];
-  onStartTest: () => void;
+  reviewStreaks: Record<string, number>;
+  onRate: (
+    wordId: number,
+    remembered: boolean,
+  ) => { saved: boolean; streak: number; writingReady: boolean };
+  onWritingAnswer: (wordId: number, correct: boolean) => boolean;
   onBack: () => void;
 }) {
+  const [queue, setQueue] = useState(words);
+  const [isAnswerVisible, setIsAnswerVisible] = useState(false);
+  const [feedback, setFeedback] = useState<string | null>(null);
+  const [writingWordId, setWritingWordId] = useState<number | null>(null);
+  const [typedAnswer, setTypedAnswer] = useState("");
+  const currentWord = queue[0];
+
+  function moveCurrentWordToEnd() {
+    setQueue((remaining) =>
+      remaining.length > 1 ? [...remaining.slice(1), remaining[0]] : remaining,
+    );
+    setIsAnswerVisible(false);
+    setTypedAnswer("");
+    setWritingWordId(null);
+  }
+
+  function rateWord(remembered: boolean) {
+    if (!currentWord) return;
+
+    const result = onRate(currentWord.id, remembered);
+    if (!result.saved) return;
+
+    setIsAnswerVisible(false);
+    if (result.writingReady) {
+      setWritingWordId(currentWord.id);
+      setIsAnswerVisible(true);
+      setFeedback("Kolme oikein muistista — kirjoita nyt ruotsin sana perusmuodossa.");
+      return;
+    }
+
+    if (remembered) {
+      setFeedback(`Oikein ${result.streak}/3. Sana tulee vielä uudelleen kertaukseen.`);
+    } else {
+      setFeedback("Ei haittaa — sana palaa kertausjonon loppuun.");
+    }
+    moveCurrentWordToEnd();
+  }
+
+  function submitWrittenAnswer() {
+    if (!currentWord || writingWordId !== currentWord.id) return;
+
+    const normalize = (value: string) =>
+      value.trim().toLocaleLowerCase("sv").replace(/\s+/g, " ").normalize("NFC");
+    const correct = normalize(typedAnswer) === normalize(currentWord.swedish);
+    if (!onWritingAnswer(currentWord.id, correct)) return;
+
+    if (correct) {
+      setFeedback(`${currentWord.swedish} oikein kirjoitettu — sana hallussa!`);
+      setQueue((remaining) => remaining.slice(1));
+      setIsAnswerVisible(false);
+      setTypedAnswer("");
+      setWritingWordId(null);
+    } else {
+      setFeedback(`Kirjoitus ei ollut aivan oikein. Oikea muoto: ${currentWord.swedish}. Aloitetaan muistiputki alusta.`);
+      moveCurrentWordToEnd();
+    }
+  }
+
   return (
     <section className="mx-auto max-w-2xl">
       <button
@@ -792,31 +902,132 @@ function ReviewScreen({
         <h1 className="mt-1 font-display text-3xl font-semibold text-[#173629]">
           Kertaa vaikeat sanat
         </h1>
-        {words.length === 0 ? (
+        {queue.length === 0 ? (
           <p className="mt-5 rounded-xl bg-[#f6f7f4] p-4 text-sm leading-6 text-slate-600">
-            Vaikeita sanoja ei ole vielä tallentunut. Ne lisätään tähän, kun vastaat
-            testissä väärin.
+            Hienoa — tämän kertauskerran sanat on muistettu ja kirjoitettu oikein.
           </p>
         ) : (
           <>
-            <p className="mt-2 text-sm text-slate-500">{words.length} sanaa kertauksessa</p>
-            <ul className="mt-5 divide-y divide-slate-100">
-              {words.map((word) => (
-                <li key={word.id} className="flex justify-between gap-4 py-3 text-sm">
-                  <span className="font-semibold text-[#173629]">{word.swedish}</span>
-                  <span className="text-right text-slate-600">{word.finnish}</span>
-                </li>
-              ))}
-            </ul>
-            <button
-              type="button"
-              onClick={onStartTest}
-              className="mt-6 min-h-12 w-full rounded-xl bg-[#214a34] px-5 text-sm font-semibold text-white hover:bg-[#173b2a] sm:w-auto"
-            >
-              Testaa vaikeat sanat
-            </button>
+            <p className="mt-2 text-sm text-slate-500">
+              {queue.length} sanaa jonossa · tavoite: 3 muistista oikein + kirjoitus
+            </p>
+            <div className="mt-6 rounded-2xl bg-[#f6f7f4] p-6 text-center sm:p-8">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#718078]">
+                {currentWord.level} · {currentWord.category}
+              </p>
+              <p className="mt-4 font-display text-3xl font-semibold text-[#173629] sm:text-4xl">
+                {currentWord.finnish}
+              </p>
+              {isAnswerVisible ? (
+                <div className="mt-4">
+                  {writingWordId === currentWord.id ? (
+                    <>
+                      <p className="text-sm font-medium text-slate-500">
+                        Kirjoita ruotsiksi perusmuoto ja artikkeli (en/ett) tai verbin att-muoto.
+                      </p>
+                      {currentWord.exampleSwedish && currentWord.exampleFinnish && (
+                        <div className="mt-4 rounded-xl bg-white p-4 text-left">
+                          <p className="text-sm font-semibold text-[#294a36]">
+                            {currentWord.exampleFinnish}
+                          </p>
+                        </div>
+                      )}
+                      <form
+                        className="mt-4 flex flex-col gap-3 sm:flex-row"
+                        onSubmit={(event) => {
+                          event.preventDefault();
+                          submitWrittenAnswer();
+                        }}
+                      >
+                        <input
+                          autoComplete="off"
+                          autoCapitalize="none"
+                          value={typedAnswer}
+                          onChange={(event) => setTypedAnswer(event.target.value)}
+                          aria-label="Kirjoita ruotsin sana"
+                          className="min-h-12 min-w-0 flex-1 rounded-xl border border-[#cbd6c9] bg-white px-4 text-base text-[#173629] outline-none focus:border-[#527a5d] focus:ring-2 focus:ring-[#d6e5d4]"
+                          placeholder="Kirjoita ruotsiksi"
+                        />
+                        <button
+                          type="submit"
+                          disabled={!typedAnswer.trim()}
+                          className="min-h-12 rounded-xl bg-[#214a34] px-5 text-sm font-semibold text-white hover:bg-[#173b2a] disabled:cursor-not-allowed disabled:opacity-50"
+                        >
+                          Tarkista
+                        </button>
+                      </form>
+                    </>
+                  ) : (
+                    <>
+                      <p className="text-xl font-medium text-[#345442]">
+                        {currentWord.swedish}
+                      </p>
+                      {currentWord.exampleSwedish && currentWord.exampleFinnish && (
+                        <div className="mt-4 rounded-xl bg-white p-4 text-left">
+                          <p className="text-sm font-semibold text-[#294a36]">
+                            {currentWord.exampleSwedish}
+                          </p>
+                          <p className="mt-1 text-sm text-slate-600">
+                            {currentWord.exampleFinnish}
+                          </p>
+                        </div>
+                      )}
+                    </>
+                  )}
+                </div>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => setIsAnswerVisible(true)}
+                  className="mt-6 min-h-12 rounded-xl bg-[#214a34] px-6 text-sm font-semibold text-white hover:bg-[#173b2a]"
+                >
+                  Näytä vastaus
+                </button>
+              )}
+              {isAnswerVisible && writingWordId !== currentWord.id && (
+                <div className="mt-6 grid gap-3 sm:grid-cols-2">
+                  <button
+                    type="button"
+                    onClick={() => rateWord(false)}
+                    className="min-h-12 rounded-xl border border-rose-200 bg-white px-4 text-sm font-semibold text-rose-800 hover:bg-rose-50"
+                  >
+                    En muistanut
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => rateWord(true)}
+                    className="min-h-12 rounded-xl border border-emerald-200 bg-emerald-50 px-4 text-sm font-semibold text-emerald-900 hover:bg-emerald-100"
+                  >
+                    Osasin
+                  </button>
+                </div>
+              )}
+              {writingWordId !== currentWord.id && (
+                <p className="mt-4 text-xs text-slate-500">
+                  Oikein peräkkäin: {reviewStreaks[String(currentWord.id)] ?? 0}/3
+                </p>
+              )}
+            </div>
+            {feedback && (
+              <p className="mt-4 text-center text-sm font-medium text-[#345442]" aria-live="polite">
+                {feedback}
+              </p>
+            )}
           </>
         )}
+        {queue.length > 0 && (
+          <p className="mt-4 text-xs leading-5 text-slate-500">
+            Väärä vastaus nollaa putken. Kolmen peräkkäisen muistista oikein -vastauksen
+            jälkeen kirjoitat sanan itse. Se poistuu listalta vasta, kun kirjoitus onnistuu.
+          </p>
+        )}
+        <button
+          type="button"
+          onClick={onBack}
+          className="mt-6 min-h-11 rounded-xl border border-[#dce4da] px-4 text-sm font-semibold text-[#345442] hover:bg-[#f2f6f1]"
+        >
+          Takaisin pakkoihin
+        </button>
       </div>
     </section>
   );

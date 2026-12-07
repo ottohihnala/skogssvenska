@@ -1,521 +1,3596 @@
 [
-  { "id": 1, "swedish": "en dag", "finnish": "päivä", "level": "A2", "category": "Arki" },
-  { "id": 2, "swedish": "en vecka", "finnish": "viikko", "level": "A2", "category": "Arki" },
-  { "id": 3, "swedish": "en månad", "finnish": "kuukausi", "level": "A2", "category": "Arki" },
-  { "id": 4, "swedish": "ett år", "finnish": "vuosi", "level": "A2", "category": "Arki" },
-  { "id": 5, "swedish": "en morgon", "finnish": "aamu", "level": "A2", "category": "Arki" },
-  { "id": 6, "swedish": "en kväll", "finnish": "ilta", "level": "A2", "category": "Arki" },
-  { "id": 7, "swedish": "en situation", "finnish": "tilanne", "level": "A2", "category": "Arki" },
-  { "id": 8, "swedish": "ett slut", "finnish": "loppu", "level": "A2", "category": "Arki" },
-  { "id": 9, "swedish": "en plats", "finnish": "paikka", "level": "A2", "category": "Arki" },
-  { "id": 10, "swedish": "ett ställe", "finnish": "paikka, seutu", "level": "A2", "category": "Arki" },
-  { "id": 11, "swedish": "ett sätt", "finnish": "tapa", "level": "A2", "category": "Arki" },
-  { "id": 12, "swedish": "en sak", "finnish": "asia, esine", "level": "A2", "category": "Arki" },
-  { "id": 13, "swedish": "en gång", "finnish": "kerta", "level": "A2", "category": "Arki" },
-  { "id": 14, "swedish": "en del", "finnish": "osa", "level": "A2", "category": "Arki" },
-  { "id": 15, "swedish": "en sida", "finnish": "puoli, sivu", "level": "A2", "category": "Arki" },
-  { "id": 16, "swedish": "en skillnad", "finnish": "ero", "level": "A2", "category": "Arki" },
-  { "id": 17, "swedish": "en möjlighet", "finnish": "mahdollisuus", "level": "A2", "category": "Arki" },
-  { "id": 18, "swedish": "ett problem", "finnish": "ongelma", "level": "A2", "category": "Arki" },
-  { "id": 19, "swedish": "ett exempel", "finnish": "esimerkki", "level": "A2", "category": "Arki" },
-  { "id": 20, "swedish": "ett resultat", "finnish": "tulos", "level": "A2", "category": "Arki" },
-  { "id": 21, "swedish": "ett behov", "finnish": "tarve", "level": "A2", "category": "Arki" },
-  { "id": 22, "swedish": "ett mål", "finnish": "tavoite, maali", "level": "A2", "category": "Arki" },
-  { "id": 23, "swedish": "en chans", "finnish": "tilaisuus, mahdollisuus", "level": "A2", "category": "Arki" },
-  { "id": 24, "swedish": "en vana", "finnish": "tapa, tottumus", "level": "A2", "category": "Arki" },
-  { "id": 25, "swedish": "en förändring", "finnish": "muutos", "level": "A2", "category": "Arki" },
-
-  { "id": 26, "swedish": "en person", "finnish": "henkilö", "level": "A2", "category": "Ihmiset" },
-  { "id": 27, "swedish": "en människa", "finnish": "ihminen", "level": "A2", "category": "Ihmiset" },
-  { "id": 28, "swedish": "en familj", "finnish": "perhe", "level": "A2", "category": "Ihmiset" },
-  { "id": 29, "swedish": "en förälder", "finnish": "vanhempi", "level": "A2", "category": "Ihmiset" },
-  { "id": 30, "swedish": "ett barn", "finnish": "lapsi", "level": "A2", "category": "Ihmiset" },
-  { "id": 31, "swedish": "ett syskon", "finnish": "sisarus", "level": "A2", "category": "Ihmiset" },
-  { "id": 32, "swedish": "en släkting", "finnish": "sukulainen", "level": "A2", "category": "Ihmiset" },
-  { "id": 33, "swedish": "en vän", "finnish": "ystävä", "level": "A2", "category": "Ihmiset" },
-  { "id": 34, "swedish": "en granne", "finnish": "naapuri", "level": "A2", "category": "Ihmiset" },
-  { "id": 35, "swedish": "en kollega", "finnish": "työkaveri", "level": "A2", "category": "Ihmiset" },
-  { "id": 36, "swedish": "en kund", "finnish": "asiakas", "level": "A2", "category": "Ihmiset" },
-  { "id": 37, "swedish": "en gäst", "finnish": "vieras", "level": "A2", "category": "Ihmiset" },
-  { "id": 38, "swedish": "en besökare", "finnish": "vierailija", "level": "A2", "category": "Ihmiset" },
-  { "id": 39, "swedish": "en chef", "finnish": "esihenkilö, johtaja", "level": "A2", "category": "Ihmiset" },
-  { "id": 40, "swedish": "en anställd", "finnish": "työntekijä", "level": "A2", "category": "Ihmiset" },
-  { "id": 41, "swedish": "en arbetsledare", "finnish": "työnjohtaja", "level": "A2", "category": "Ihmiset" },
-  { "id": 42, "swedish": "en arbetstagare", "finnish": "työntekijä, palkansaaja", "level": "A2", "category": "Ihmiset" },
-  { "id": 43, "swedish": "en lärare", "finnish": "opettaja", "level": "A2", "category": "Ihmiset" },
-  { "id": 44, "swedish": "en elev", "finnish": "oppilas", "level": "A2", "category": "Ihmiset" },
-  { "id": 45, "swedish": "en studerande", "finnish": "opiskelija", "level": "A2", "category": "Ihmiset" },
-  { "id": 46, "swedish": "en läkare", "finnish": "lääkäri", "level": "A2", "category": "Ihmiset" },
-  { "id": 47, "swedish": "en sjukskötare", "finnish": "sairaanhoitaja", "level": "A2", "category": "Ihmiset" },
-  { "id": 48, "swedish": "en polis", "finnish": "poliisi", "level": "A2", "category": "Ihmiset" },
-  { "id": 49, "swedish": "en hantverkare", "finnish": "käsityöläinen, ammattilainen", "level": "A2", "category": "Ihmiset" },
-  { "id": 50, "swedish": "en ansvarig", "finnish": "vastuuhenkilö", "level": "A2", "category": "Ihmiset" },
-
-  { "id": 51, "swedish": "ett hem", "finnish": "koti", "level": "A2", "category": "Koti" },
-  { "id": 52, "swedish": "en lägenhet", "finnish": "asunto, huoneisto", "level": "A2", "category": "Koti" },
-  { "id": 53, "swedish": "ett hus", "finnish": "talo", "level": "A2", "category": "Koti" },
-  { "id": 54, "swedish": "ett rum", "finnish": "huone", "level": "A2", "category": "Koti" },
-  { "id": 55, "swedish": "ett kök", "finnish": "keittiö", "level": "A2", "category": "Koti" },
-  { "id": 56, "swedish": "ett badrum", "finnish": "kylpyhuone", "level": "A2", "category": "Koti" },
-  { "id": 57, "swedish": "ett sovrum", "finnish": "makuuhuone", "level": "A2", "category": "Koti" },
-  { "id": 58, "swedish": "ett vardagsrum", "finnish": "olohuone", "level": "A2", "category": "Koti" },
-  { "id": 59, "swedish": "en dörr", "finnish": "ovi", "level": "A2", "category": "Koti" },
-  { "id": 60, "swedish": "ett fönster", "finnish": "ikkuna", "level": "A2", "category": "Koti" },
-  { "id": 61, "swedish": "ett golv", "finnish": "lattia", "level": "A2", "category": "Koti" },
-  { "id": 62, "swedish": "ett tak", "finnish": "katto", "level": "A2", "category": "Koti" },
-  { "id": 63, "swedish": "en vägg", "finnish": "seinä", "level": "A2", "category": "Koti" },
-  { "id": 64, "swedish": "en trappa", "finnish": "portaikko", "level": "A2", "category": "Koti" },
-  { "id": 65, "swedish": "en nyckel", "finnish": "avain", "level": "A2", "category": "Koti" },
-  { "id": 66, "swedish": "en möbel", "finnish": "huonekalu", "level": "A2", "category": "Koti" },
-  { "id": 67, "swedish": "ett bord", "finnish": "pöytä", "level": "A2", "category": "Koti" },
-  { "id": 68, "swedish": "en stol", "finnish": "tuoli", "level": "A2", "category": "Koti" },
-  { "id": 69, "swedish": "en säng", "finnish": "sänky", "level": "A2", "category": "Koti" },
-  { "id": 70, "swedish": "en lampa", "finnish": "lamppu", "level": "A2", "category": "Koti" },
-  { "id": 71, "swedish": "en hylla", "finnish": "hylly", "level": "A2", "category": "Koti" },
-  { "id": 72, "swedish": "en garderob", "finnish": "vaatekaappi", "level": "A2", "category": "Koti" },
-  { "id": 73, "swedish": "en tvättmaskin", "finnish": "pesukone", "level": "A2", "category": "Koti" },
-  { "id": 74, "swedish": "en diskmaskin", "finnish": "astianpesukone", "level": "A2", "category": "Koti" },
-  { "id": 75, "swedish": "en hyra", "finnish": "vuokra", "level": "A2", "category": "Koti" },
-
-  { "id": 76, "swedish": "mat", "finnish": "ruoka", "level": "A2", "category": "Ruoka" },
-  { "id": 77, "swedish": "en måltid", "finnish": "ateria", "level": "A2", "category": "Ruoka" },
-  { "id": 78, "swedish": "en frukost", "finnish": "aamiainen", "level": "A2", "category": "Ruoka" },
-  { "id": 79, "swedish": "en lunch", "finnish": "lounas", "level": "A2", "category": "Ruoka" },
-  { "id": 80, "swedish": "en middag", "finnish": "päivällinen", "level": "A2", "category": "Ruoka" },
-  { "id": 81, "swedish": "ett bröd", "finnish": "leipä", "level": "A2", "category": "Ruoka" },
-  { "id": 82, "swedish": "smör", "finnish": "voi", "level": "A2", "category": "Ruoka" },
-  { "id": 83, "swedish": "en ost", "finnish": "juusto", "level": "A2", "category": "Ruoka" },
-  { "id": 84, "swedish": "ett ägg", "finnish": "kananmuna", "level": "A2", "category": "Ruoka" },
-  { "id": 85, "swedish": "en grönsak", "finnish": "vihannes", "level": "A2", "category": "Ruoka" },
-  { "id": 86, "swedish": "en frukt", "finnish": "hedelmä", "level": "A2", "category": "Ruoka" },
-  { "id": 87, "swedish": "en potatis", "finnish": "peruna", "level": "A2", "category": "Ruoka" },
-  { "id": 88, "swedish": "en lök", "finnish": "sipuli", "level": "A2", "category": "Ruoka" },
-  { "id": 89, "swedish": "en morot", "finnish": "porkkana", "level": "A2", "category": "Ruoka" },
-  { "id": 90, "swedish": "ett äpple", "finnish": "omena", "level": "A2", "category": "Ruoka" },
-  { "id": 91, "swedish": "ett päron", "finnish": "päärynä", "level": "A2", "category": "Ruoka" },
-  { "id": 92, "swedish": "en fisk", "finnish": "kala", "level": "A2", "category": "Ruoka" },
-  { "id": 93, "swedish": "kött", "finnish": "liha", "level": "A2", "category": "Ruoka" },
-  { "id": 94, "swedish": "en kyckling", "finnish": "kana", "level": "A2", "category": "Ruoka" },
-  { "id": 95, "swedish": "ett ris", "finnish": "riisi", "level": "A2", "category": "Ruoka" },
-  { "id": 96, "swedish": "en soppa", "finnish": "keitto", "level": "A2", "category": "Ruoka" },
-  { "id": 97, "swedish": "en sallad", "finnish": "salaatti", "level": "A2", "category": "Ruoka" },
-  { "id": 98, "swedish": "ett salt", "finnish": "suola", "level": "A2", "category": "Ruoka" },
-  { "id": 99, "swedish": "peppar", "finnish": "pippuri", "level": "A2", "category": "Ruoka" },
-  { "id": 100, "swedish": "en dryck", "finnish": "juoma", "level": "A2", "category": "Ruoka" },
-
-  { "id": 101, "swedish": "en timme", "finnish": "tunti", "level": "A2", "category": "Aika ja arki" },
-  { "id": 102, "swedish": "en minut", "finnish": "minuutti", "level": "A2", "category": "Aika ja arki" },
-  { "id": 103, "swedish": "en sekund", "finnish": "sekunti", "level": "A2", "category": "Aika ja arki" },
-  { "id": 104, "swedish": "en kalender", "finnish": "kalenteri", "level": "A2", "category": "Aika ja arki" },
-  { "id": 105, "swedish": "en tidtabell", "finnish": "aikataulu", "level": "A2", "category": "Aika ja arki" },
-  { "id": 106, "swedish": "fritid", "finnish": "vapaa-aika", "level": "A2", "category": "Aika ja arki" },
-  { "id": 107, "swedish": "en vardag", "finnish": "arkipäivä", "level": "A2", "category": "Aika ja arki" },
-  { "id": 108, "swedish": "en helg", "finnish": "viikonloppu", "level": "A2", "category": "Aika ja arki" },
-  { "id": 109, "swedish": "en semester", "finnish": "loma", "level": "A2", "category": "Aika ja arki" },
-  { "id": 110, "swedish": "en ledighet", "finnish": "vapaa, vapaapäivä", "level": "A2", "category": "Aika ja arki" },
-  { "id": 111, "swedish": "en rutin", "finnish": "rutiini", "level": "A2", "category": "Aika ja arki" },
-  { "id": 112, "swedish": "en uppgift", "finnish": "tehtävä", "level": "A2", "category": "Aika ja arki" },
-  { "id": 113, "swedish": "en plan", "finnish": "suunnitelma", "level": "A2", "category": "Aika ja arki" },
-  { "id": 114, "swedish": "en lista", "finnish": "lista", "level": "A2", "category": "Aika ja arki" },
-  { "id": 115, "swedish": "en förmiddag", "finnish": "aamupäivä", "level": "A2", "category": "Aika ja arki" },
-  { "id": 116, "swedish": "en avslutning", "finnish": "päätös, lopetus", "level": "A2", "category": "Aika ja arki" },
-  { "id": 117, "swedish": "en fortsättning", "finnish": "jatko", "level": "A2", "category": "Aika ja arki" },
-  { "id": 118, "swedish": "en deadline", "finnish": "määräaika", "level": "A2", "category": "Aika ja arki" },
-  { "id": 119, "swedish": "en kalendervecka", "finnish": "kalenteriviikko", "level": "A2", "category": "Aika ja arki" },
-  { "id": 120, "swedish": "en födelsedag", "finnish": "syntymäpäivä", "level": "A2", "category": "Aika ja arki" },
-  { "id": 121, "swedish": "ett datum", "finnish": "päivämäärä", "level": "A2", "category": "Aika ja arki" },
-  { "id": 122, "swedish": "en kalenderdag", "finnish": "kalenteripäivä", "level": "A2", "category": "Aika ja arki" },
-  { "id": 123, "swedish": "ett dröjsmål", "finnish": "viivästys", "level": "A2", "category": "Aika ja arki" },
-  { "id": 124, "swedish": "en väntan", "finnish": "odotus", "level": "A2", "category": "Aika ja arki" },
-  { "id": 125, "swedish": "sömn", "finnish": "uni", "level": "A2", "category": "Aika ja arki" },
-
-  { "id": 126, "swedish": "en kropp", "finnish": "keho", "level": "A2", "category": "Terveys" },
-  { "id": 127, "swedish": "ett huvud", "finnish": "pää", "level": "A2", "category": "Terveys" },
-  { "id": 128, "swedish": "ett ansikte", "finnish": "kasvot", "level": "A2", "category": "Terveys" },
-  { "id": 129, "swedish": "en hand", "finnish": "käsi", "level": "A2", "category": "Terveys" },
-  { "id": 130, "swedish": "en arm", "finnish": "käsivarsi", "level": "A2", "category": "Terveys" },
-  { "id": 131, "swedish": "ett ben", "finnish": "jalka, luu", "level": "A2", "category": "Terveys" },
-  { "id": 132, "swedish": "en fot", "finnish": "jalkaterä", "level": "A2", "category": "Terveys" },
-  { "id": 133, "swedish": "en rygg", "finnish": "selkä", "level": "A2", "category": "Terveys" },
-  { "id": 134, "swedish": "en mage", "finnish": "vatsa", "level": "A2", "category": "Terveys" },
-  { "id": 135, "swedish": "en tand", "finnish": "hammas", "level": "A2", "category": "Terveys" },
-  { "id": 136, "swedish": "en smärta", "finnish": "kipu", "level": "A2", "category": "Terveys" },
-  { "id": 137, "swedish": "en sjukdom", "finnish": "sairaus", "level": "A2", "category": "Terveys" },
-  { "id": 138, "swedish": "en förkylning", "finnish": "flunssa", "level": "A2", "category": "Terveys" },
-  { "id": 139, "swedish": "en feber", "finnish": "kuume", "level": "A2", "category": "Terveys" },
-  { "id": 140, "swedish": "en medicin", "finnish": "lääke", "level": "A2", "category": "Terveys" },
-  { "id": 141, "swedish": "ett recept", "finnish": "resepti", "level": "A2", "category": "Terveys" },
-  { "id": 142, "swedish": "en vårdcentral", "finnish": "terveysasema", "level": "A2", "category": "Terveys" },
-  { "id": 143, "swedish": "en undersökning", "finnish": "tutkimus, tarkastus", "level": "A2", "category": "Terveys" },
-  { "id": 144, "swedish": "en behandling", "finnish": "hoito", "level": "A2", "category": "Terveys" },
-  { "id": 145, "swedish": "en olycka", "finnish": "onnettomuus", "level": "A2", "category": "Terveys" },
-  { "id": 146, "swedish": "en skada", "finnish": "vamma, vahinko", "level": "A2", "category": "Terveys" },
-  { "id": 147, "swedish": "en allergi", "finnish": "allergia", "level": "A2", "category": "Terveys" },
-  { "id": 148, "swedish": "en motion", "finnish": "liikunta", "level": "A2", "category": "Terveys" },
-  { "id": 149, "swedish": "en muskel", "finnish": "lihas", "level": "A2", "category": "Terveys" },
-  { "id": 150, "swedish": "hälsa", "finnish": "terveys", "level": "A2", "category": "Terveys" },
-
-  { "id": 151, "swedish": "en resa", "finnish": "matka", "level": "A2", "category": "Matkustaminen" },
-  { "id": 152, "swedish": "en biljett", "finnish": "lippu", "level": "A2", "category": "Matkustaminen" },
-  { "id": 153, "swedish": "en station", "finnish": "asema", "level": "A2", "category": "Matkustaminen" },
-  { "id": 154, "swedish": "en hållplats", "finnish": "pysäkki", "level": "A2", "category": "Matkustaminen" },
-  { "id": 155, "swedish": "en busshållplats", "finnish": "bussipysäkki", "level": "A2", "category": "Matkustaminen" },
-  { "id": 156, "swedish": "ett tåg", "finnish": "juna", "level": "A2", "category": "Matkustaminen" },
-  { "id": 157, "swedish": "en buss", "finnish": "bussi", "level": "A2", "category": "Matkustaminen" },
-  { "id": 158, "swedish": "en bil", "finnish": "auto", "level": "A2", "category": "Matkustaminen" },
-  { "id": 159, "swedish": "en cykel", "finnish": "polkupyörä", "level": "A2", "category": "Matkustaminen" },
-  { "id": 160, "swedish": "en väg", "finnish": "tie", "level": "A2", "category": "Matkustaminen" },
-  { "id": 161, "swedish": "en gata", "finnish": "katu", "level": "A2", "category": "Matkustaminen" },
-  { "id": 162, "swedish": "en korsning", "finnish": "risteys", "level": "A2", "category": "Matkustaminen" },
-  { "id": 163, "swedish": "en karta", "finnish": "kartta", "level": "A2", "category": "Matkustaminen" },
-  { "id": 164, "swedish": "en adress", "finnish": "osoite", "level": "A2", "category": "Matkustaminen" },
-  { "id": 165, "swedish": "en flygplats", "finnish": "lentokenttä", "level": "A2", "category": "Matkustaminen" },
-  { "id": 166, "swedish": "ett flygplan", "finnish": "lentokone", "level": "A2", "category": "Matkustaminen" },
-  { "id": 167, "swedish": "en hamn", "finnish": "satama", "level": "A2", "category": "Matkustaminen" },
-  { "id": 168, "swedish": "en färja", "finnish": "lautta", "level": "A2", "category": "Matkustaminen" },
-  { "id": 169, "swedish": "ett bagage", "finnish": "matkatavarat", "level": "A2", "category": "Matkustaminen" },
-  { "id": 170, "swedish": "en resväska", "finnish": "matkalaukku", "level": "A2", "category": "Matkustaminen" },
-  { "id": 171, "swedish": "ett pass", "finnish": "passi", "level": "A2", "category": "Matkustaminen" },
-  { "id": 172, "swedish": "en trafikolycka", "finnish": "liikenneonnettomuus", "level": "A2", "category": "Matkustaminen" },
-  { "id": 173, "swedish": "en avgång", "finnish": "lähtö", "level": "A2", "category": "Matkustaminen" },
-  { "id": 174, "swedish": "en ankomst", "finnish": "saapuminen", "level": "A2", "category": "Matkustaminen" },
-  { "id": 175, "swedish": "en destination", "finnish": "määränpää", "level": "A2", "category": "Matkustaminen" },
-
-  { "id": 176, "swedish": "en butik", "finnish": "myymälä", "level": "A2", "category": "Asiointi" },
-  { "id": 177, "swedish": "en affär", "finnish": "kauppa, liike", "level": "A2", "category": "Asiointi" },
-  { "id": 178, "swedish": "ett köpcentrum", "finnish": "kauppakeskus", "level": "A2", "category": "Asiointi" },
-  { "id": 179, "swedish": "ett pris", "finnish": "hinta", "level": "A2", "category": "Asiointi" },
-  { "id": 180, "swedish": "en rabatt", "finnish": "alennus", "level": "A2", "category": "Asiointi" },
-  { "id": 181, "swedish": "ett kvitto", "finnish": "kuitti", "level": "A2", "category": "Asiointi" },
-  { "id": 182, "swedish": "en kassa", "finnish": "kassa", "level": "A2", "category": "Asiointi" },
-  { "id": 183, "swedish": "en kundvagn", "finnish": "ostoskori", "level": "A2", "category": "Asiointi" },
-  { "id": 184, "swedish": "en vara", "finnish": "tavara, tuote", "level": "A2", "category": "Asiointi" },
-  { "id": 185, "swedish": "en storlek", "finnish": "koko", "level": "A2", "category": "Asiointi" },
-  { "id": 186, "swedish": "en färg", "finnish": "väri", "level": "A2", "category": "Asiointi" },
-  { "id": 187, "swedish": "en beställning", "finnish": "tilaus", "level": "A2", "category": "Asiointi" },
-  { "id": 188, "swedish": "en leverans", "finnish": "toimitus", "level": "A2", "category": "Asiointi" },
-  { "id": 189, "swedish": "en retur", "finnish": "palautus", "level": "A2", "category": "Asiointi" },
-  { "id": 190, "swedish": "en garanti", "finnish": "takuu", "level": "A2", "category": "Asiointi" },
-  { "id": 191, "swedish": "ett apotek", "finnish": "apteekki", "level": "A2", "category": "Asiointi" },
-  { "id": 192, "swedish": "ett bibliotek", "finnish": "kirjasto", "level": "A2", "category": "Asiointi" },
-  { "id": 193, "swedish": "ett postkontor", "finnish": "postitoimisto", "level": "A2", "category": "Asiointi" },
-  { "id": 194, "swedish": "en frisör", "finnish": "kampaaja", "level": "A2", "category": "Asiointi" },
-  { "id": 195, "swedish": "en restaurang", "finnish": "ravintola", "level": "A2", "category": "Asiointi" },
-  { "id": 196, "swedish": "en meny", "finnish": "ruokalista", "level": "A2", "category": "Asiointi" },
-  { "id": 197, "swedish": "ett inköp", "finnish": "ostos, hankinta", "level": "A2", "category": "Asiointi" },
-  { "id": 198, "swedish": "en service", "finnish": "palvelu", "level": "A2", "category": "Asiointi" },
-  { "id": 199, "swedish": "en kundservice", "finnish": "asiakaspalvelu", "level": "A2", "category": "Asiointi" },
-  { "id": 200, "swedish": "en reklamation", "finnish": "reklamaatio", "level": "A2", "category": "Asiointi" },
-
-  { "id": 201, "swedish": "en skola", "finnish": "koulu", "level": "A2", "category": "Opiskelu" },
-  { "id": 202, "swedish": "en lektion", "finnish": "oppitunti", "level": "A2", "category": "Opiskelu" },
-  { "id": 203, "swedish": "en kurs", "finnish": "kurssi", "level": "A2", "category": "Opiskelu" },
-  { "id": 204, "swedish": "en kursbok", "finnish": "kurssikirja", "level": "A2", "category": "Opiskelu" },
-  { "id": 205, "swedish": "en läxa", "finnish": "läksy", "level": "A2", "category": "Opiskelu" },
-  { "id": 206, "swedish": "ett prov", "finnish": "koe", "level": "A2", "category": "Opiskelu" },
-  { "id": 207, "swedish": "ett betyg", "finnish": "arvosana", "level": "A2", "category": "Opiskelu" },
-  { "id": 208, "swedish": "ett ämne", "finnish": "oppiaine, aihe", "level": "A2", "category": "Opiskelu" },
-  { "id": 209, "swedish": "ett språk", "finnish": "kieli", "level": "A2", "category": "Opiskelu" },
-  { "id": 210, "swedish": "ett ord", "finnish": "sana", "level": "A2", "category": "Opiskelu" },
-  { "id": 211, "swedish": "en mening", "finnish": "lause", "level": "A2", "category": "Opiskelu" },
-  { "id": 212, "swedish": "en bokstav", "finnish": "kirjain", "level": "A2", "category": "Opiskelu" },
-  { "id": 213, "swedish": "en övning", "finnish": "harjoitus", "level": "A2", "category": "Opiskelu" },
-  { "id": 214, "swedish": "en fråga", "finnish": "kysymys", "level": "A2", "category": "Opiskelu" },
-  { "id": 215, "swedish": "ett svar", "finnish": "vastaus", "level": "A2", "category": "Opiskelu" },
-  { "id": 216, "swedish": "en översättning", "finnish": "käännös", "level": "A2", "category": "Opiskelu" },
-  { "id": 217, "swedish": "en kunskap", "finnish": "tieto, osaaminen", "level": "A2", "category": "Opiskelu" },
-  { "id": 218, "swedish": "en färdighet", "finnish": "taito", "level": "A2", "category": "Opiskelu" },
-  { "id": 219, "swedish": "en examen", "finnish": "tutkinto", "level": "A2", "category": "Opiskelu" },
-  { "id": 220, "swedish": "ett universitet", "finnish": "yliopisto", "level": "A2", "category": "Opiskelu" },
-  { "id": 221, "swedish": "en högskola", "finnish": "korkeakoulu", "level": "A2", "category": "Opiskelu" },
-  { "id": 222, "swedish": "en utbildning", "finnish": "koulutus", "level": "A2", "category": "Opiskelu" },
-  { "id": 223, "swedish": "en anteckning", "finnish": "muistiinpano", "level": "A2", "category": "Opiskelu" },
-  { "id": 224, "swedish": "ett schema", "finnish": "lukujärjestys, aikataulu", "level": "A2", "category": "Opiskelu" },
-  { "id": 225, "swedish": "en rast", "finnish": "välitunti, tauko", "level": "A2", "category": "Opiskelu" },
-
-  { "id": 226, "swedish": "ett arbete", "finnish": "työ", "level": "A2", "category": "Työ" },
-  { "id": 227, "swedish": "en arbetsplats", "finnish": "työpaikka", "level": "A2", "category": "Työ" },
-  { "id": 228, "swedish": "ett yrke", "finnish": "ammatti", "level": "A2", "category": "Työ" },
-  { "id": 229, "swedish": "en arbetsdag", "finnish": "työpäivä", "level": "A2", "category": "Työ" },
-  { "id": 230, "swedish": "en arbetstid", "finnish": "työaika", "level": "A2", "category": "Työ" },
-  { "id": 231, "swedish": "en lön", "finnish": "palkka", "level": "A2", "category": "Työ" },
-  { "id": 232, "swedish": "en ansökan", "finnish": "hakemus", "level": "A2", "category": "Työ" },
-  { "id": 233, "swedish": "en intervju", "finnish": "haastattelu", "level": "A2", "category": "Työ" },
-  { "id": 234, "swedish": "ett anställningsavtal", "finnish": "työsopimus", "level": "A2", "category": "Työ" },
-  { "id": 235, "swedish": "en arbetsuppgift", "finnish": "työtehtävä", "level": "A2", "category": "Työ" },
-  { "id": 236, "swedish": "ett kontor", "finnish": "toimisto", "level": "A2", "category": "Työ" },
-  { "id": 237, "swedish": "ett möte", "finnish": "kokous", "level": "A2", "category": "Työ" },
-  { "id": 238, "swedish": "en arbetsgrupp", "finnish": "työryhmä", "level": "A2", "category": "Työ" },
-  { "id": 239, "swedish": "en rapport", "finnish": "raportti", "level": "A2", "category": "Työ" },
-  { "id": 240, "swedish": "ett dokument", "finnish": "asiakirja", "level": "A2", "category": "Työ" },
-  { "id": 241, "swedish": "en arbetsledning", "finnish": "työnjohto", "level": "A2", "category": "Työ" },
-  { "id": 242, "swedish": "en kompetens", "finnish": "osaaminen, pätevyys", "level": "A2", "category": "Työ" },
-  { "id": 243, "swedish": "ett ansvar", "finnish": "vastuu", "level": "A2", "category": "Työ" },
-  { "id": 244, "swedish": "en arbetsmiljö", "finnish": "työympäristö", "level": "A2", "category": "Työ" },
-  { "id": 245, "swedish": "en arbetskamrat", "finnish": "työkaveri", "level": "A2", "category": "Työ" },
-  { "id": 246, "swedish": "en personalchef", "finnish": "henkilöstöpäällikkö", "level": "A2", "category": "Työ" },
-  { "id": 247, "swedish": "en arbetssökande", "finnish": "työnhakija", "level": "A2", "category": "Työ" },
-  { "id": 248, "swedish": "en uppsägning", "finnish": "irtisanominen", "level": "A2", "category": "Työ" },
-  { "id": 249, "swedish": "en arbetsintervju", "finnish": "työhaastattelu", "level": "A2", "category": "Työ" },
-  { "id": 250, "swedish": "ett arbetsliv", "finnish": "työelämä", "level": "A2", "category": "Työ" },
-
-  { "id": 251, "swedish": "en diskussion", "finnish": "keskustelu", "level": "B1", "category": "Viestintä" },
-  { "id": 252, "swedish": "en åsikt", "finnish": "mielipide", "level": "B1", "category": "Viestintä" },
-  { "id": 253, "swedish": "ett förslag", "finnish": "ehdotus", "level": "B1", "category": "Viestintä" },
-  { "id": 254, "swedish": "en överenskommelse", "finnish": "sopimus, yhteisymmärrys", "level": "B1", "category": "Viestintä" },
-  { "id": 255, "swedish": "en förhandling", "finnish": "neuvottelu", "level": "B1", "category": "Viestintä" },
-  { "id": 256, "swedish": "en synpunkt", "finnish": "näkökohta, mielipide", "level": "B1", "category": "Viestintä" },
-  { "id": 257, "swedish": "en kommentar", "finnish": "kommentti", "level": "B1", "category": "Viestintä" },
-  { "id": 258, "swedish": "en återkoppling", "finnish": "palaute", "level": "B1", "category": "Viestintä" },
-  { "id": 259, "swedish": "en kommunikation", "finnish": "viestintä", "level": "B1", "category": "Viestintä" },
-  { "id": 260, "swedish": "en kontakt", "finnish": "yhteys, kontakti", "level": "B1", "category": "Viestintä" },
-  { "id": 261, "swedish": "en förfrågan", "finnish": "tiedustelu", "level": "B1", "category": "Viestintä" },
-  { "id": 262, "swedish": "ett klagomål", "finnish": "valitus, reklamaatio", "level": "B1", "category": "Viestintä" },
-  { "id": 263, "swedish": "ett argument", "finnish": "perustelu, argumentti", "level": "B1", "category": "Viestintä" },
-  { "id": 264, "swedish": "en fördel", "finnish": "etu, hyöty", "level": "B1", "category": "Viestintä" },
-  { "id": 265, "swedish": "en nackdel", "finnish": "haitta, huono puoli", "level": "B1", "category": "Viestintä" },
-  { "id": 266, "swedish": "en tolkning", "finnish": "tulkinta", "level": "B1", "category": "Viestintä" },
-  { "id": 267, "swedish": "en beskrivning", "finnish": "kuvaus", "level": "B1", "category": "Viestintä" },
-  { "id": 268, "swedish": "en sammanfattning", "finnish": "yhteenveto", "level": "B1", "category": "Viestintä" },
-  { "id": 269, "swedish": "en instruktion", "finnish": "ohje", "level": "B1", "category": "Viestintä" },
-  { "id": 270, "swedish": "en anvisning", "finnish": "ohje, opastus", "level": "B1", "category": "Viestintä" },
-  { "id": 271, "swedish": "ett språkbruk", "finnish": "kielenkäyttö", "level": "B1", "category": "Viestintä" },
-  { "id": 272, "swedish": "ett uttal", "finnish": "ääntäminen", "level": "B1", "category": "Viestintä" },
-  { "id": 273, "swedish": "en ton", "finnish": "sävy, äänensävy", "level": "B1", "category": "Viestintä" },
-  { "id": 274, "swedish": "en formulering", "finnish": "sanamuoto", "level": "B1", "category": "Viestintä" },
-  { "id": 275, "swedish": "ett missförstånd", "finnish": "väärinkäsitys", "level": "B1", "category": "Viestintä" },
-
-  { "id": 276, "swedish": "en ekonomi", "finnish": "talous", "level": "B1", "category": "Talous" },
-  { "id": 277, "swedish": "en inkomst", "finnish": "tulo", "level": "B1", "category": "Talous" },
-  { "id": 278, "swedish": "en utgift", "finnish": "meno, kulu", "level": "B1", "category": "Talous" },
-  { "id": 279, "swedish": "en budget", "finnish": "budjetti", "level": "B1", "category": "Talous" },
-  { "id": 280, "swedish": "en betalning", "finnish": "maksu", "level": "B1", "category": "Talous" },
-  { "id": 281, "swedish": "en räkning", "finnish": "lasku", "level": "B1", "category": "Talous" },
-  { "id": 282, "swedish": "en faktura", "finnish": "lasku", "level": "B1", "category": "Talous" },
-  { "id": 283, "swedish": "en skuld", "finnish": "velka", "level": "B1", "category": "Talous" },
-  { "id": 284, "swedish": "ett lån", "finnish": "laina", "level": "B1", "category": "Talous" },
-  { "id": 285, "swedish": "en ränta", "finnish": "korko", "level": "B1", "category": "Talous" },
-  { "id": 286, "swedish": "en avgift", "finnish": "maksu, maksuosuus", "level": "B1", "category": "Talous" },
-  { "id": 287, "swedish": "en skatt", "finnish": "vero", "level": "B1", "category": "Talous" },
-  { "id": 288, "swedish": "en vinst", "finnish": "voitto", "level": "B1", "category": "Talous" },
-  { "id": 289, "swedish": "en kostnad", "finnish": "kustannus", "level": "B1", "category": "Talous" },
-  { "id": 290, "swedish": "en besparing", "finnish": "säästö", "level": "B1", "category": "Talous" },
-  { "id": 291, "swedish": "en försäljning", "finnish": "myynti", "level": "B1", "category": "Talous" },
-  { "id": 292, "swedish": "en förfallodag", "finnish": "eräpäivä", "level": "B1", "category": "Talous" },
-  { "id": 293, "swedish": "en bank", "finnish": "pankki", "level": "B1", "category": "Talous" },
-  { "id": 294, "swedish": "ett konto", "finnish": "tili", "level": "B1", "category": "Talous" },
-  { "id": 295, "swedish": "ett bankkort", "finnish": "pankkikortti", "level": "B1", "category": "Talous" },
-  { "id": 296, "swedish": "en överföring", "finnish": "tilisiirto", "level": "B1", "category": "Talous" },
-  { "id": 297, "swedish": "ett kontoutdrag", "finnish": "tiliote", "level": "B1", "category": "Talous" },
-  { "id": 298, "swedish": "ett prisförslag", "finnish": "hintatarjous", "level": "B1", "category": "Talous" },
-  { "id": 299, "swedish": "en ersättning", "finnish": "korvaus, korvaussumma", "level": "B1", "category": "Talous" },
-  { "id": 300, "swedish": "ett bidrag", "finnish": "avustus, tuki", "level": "B1", "category": "Talous" },
-
-  { "id": 301, "swedish": "ett samhälle", "finnish": "yhteiskunta", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 302, "swedish": "en kommun", "finnish": "kunta", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 303, "swedish": "en myndighet", "finnish": "viranomainen", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 304, "swedish": "en ansökningsblankett", "finnish": "hakemuslomake", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 305, "swedish": "ett tillstånd", "finnish": "lupa", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 306, "swedish": "en regel", "finnish": "sääntö", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 307, "swedish": "en lag", "finnish": "laki", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 308, "swedish": "en rättighet", "finnish": "oikeus", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 309, "swedish": "en skyldighet", "finnish": "velvollisuus", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 310, "swedish": "en servicepunkt", "finnish": "palvelupiste", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 311, "swedish": "hälso- och sjukvård", "finnish": "terveydenhuolto", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 312, "swedish": "en socialtjänst", "finnish": "sosiaalipalvelu", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 313, "swedish": "en arbetslöshetskassa", "finnish": "työttömyyskassa", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 314, "swedish": "en pension", "finnish": "eläke", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 315, "swedish": "en förmån", "finnish": "etuus", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 316, "swedish": "en omröstning", "finnish": "äänestys", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 317, "swedish": "ett riksdagsval", "finnish": "eduskuntavaalit", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 318, "swedish": "en invånare", "finnish": "asukas", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 319, "swedish": "en medborgare", "finnish": "kansalainen", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 320, "swedish": "en befolkning", "finnish": "väestö", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 321, "swedish": "en trygghet", "finnish": "turvallisuus, turva", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 322, "swedish": "en jämlikhet", "finnish": "tasa-arvo", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 323, "swedish": "en jämställdhet", "finnish": "sukupuolten tasa-arvo", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 324, "swedish": "ett myndighetsbeslut", "finnish": "viranomaispäätös", "level": "B1", "category": "Yhteiskunta" },
-  { "id": 325, "swedish": "en anmälan", "finnish": "ilmoitus", "level": "B1", "category": "Yhteiskunta" },
-
-  { "id": 326, "swedish": "natur", "finnish": "luonto", "level": "B1", "category": "Luonto" },
-  { "id": 327, "swedish": "en miljö", "finnish": "ympäristö", "level": "B1", "category": "Luonto" },
-  { "id": 328, "swedish": "en skog", "finnish": "metsä", "level": "B1", "category": "Luonto" },
-  { "id": 329, "swedish": "ett träd", "finnish": "puu", "level": "B1", "category": "Luonto" },
-  { "id": 330, "swedish": "en blomma", "finnish": "kukka", "level": "B1", "category": "Luonto" },
-  { "id": 331, "swedish": "gräs", "finnish": "ruoho", "level": "B1", "category": "Luonto" },
-  { "id": 332, "swedish": "en buske", "finnish": "pensas", "level": "B1", "category": "Luonto" },
-  { "id": 333, "swedish": "en fågel", "finnish": "lintu", "level": "B1", "category": "Luonto" },
-  { "id": 334, "swedish": "ett djur", "finnish": "eläin", "level": "B1", "category": "Luonto" },
-  { "id": 335, "swedish": "en insekt", "finnish": "hyönteinen", "level": "B1", "category": "Luonto" },
-  { "id": 336, "swedish": "en sjö", "finnish": "järvi", "level": "B1", "category": "Luonto" },
-  { "id": 337, "swedish": "ett hav", "finnish": "meri", "level": "B1", "category": "Luonto" },
-  { "id": 338, "swedish": "en strand", "finnish": "ranta", "level": "B1", "category": "Luonto" },
-  { "id": 339, "swedish": "en flod", "finnish": "joki", "level": "B1", "category": "Luonto" },
-  { "id": 340, "swedish": "en mark", "finnish": "maa, maaperä", "level": "B1", "category": "Luonto" },
-  { "id": 341, "swedish": "en jord", "finnish": "maa-aines, multa", "level": "B1", "category": "Luonto" },
-  { "id": 342, "swedish": "en sten", "finnish": "kivi", "level": "B1", "category": "Luonto" },
-  { "id": 343, "swedish": "en resurs", "finnish": "luonnonvara, resurssi", "level": "B1", "category": "Luonto" },
-  { "id": 344, "swedish": "en återvinning", "finnish": "kierrätys", "level": "B1", "category": "Luonto" },
-  { "id": 345, "swedish": "avfall", "finnish": "jäte", "level": "B1", "category": "Luonto" },
-  { "id": 346, "swedish": "en förorening", "finnish": "saaste", "level": "B1", "category": "Luonto" },
-  { "id": 347, "swedish": "en klimatförändring", "finnish": "ilmastonmuutos", "level": "B1", "category": "Luonto" },
-  { "id": 348, "swedish": "en hållbar utveckling", "finnish": "kestävä kehitys", "level": "B1", "category": "Luonto" },
-  { "id": 349, "swedish": "en energikälla", "finnish": "energialähde", "level": "B1", "category": "Luonto" },
-  { "id": 350, "swedish": "förnybar energi", "finnish": "uusiutuva energia", "level": "B1", "category": "Luonto" },
-
-  { "id": 351, "swedish": "väder", "finnish": "sää", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 352, "swedish": "en årstid", "finnish": "vuodenaika", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 353, "swedish": "en vår", "finnish": "kevät", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 354, "swedish": "en sommar", "finnish": "kesä", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 355, "swedish": "en höst", "finnish": "syksy", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 356, "swedish": "en vinter", "finnish": "talvi", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 357, "swedish": "en temperatur", "finnish": "lämpötila", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 358, "swedish": "en grad", "finnish": "aste", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 359, "swedish": "regn", "finnish": "sade", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 360, "swedish": "snö", "finnish": "lumi", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 361, "swedish": "en vind", "finnish": "tuuli", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 362, "swedish": "en storm", "finnish": "myrsky", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 363, "swedish": "halka", "finnish": "liukkaus", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 364, "swedish": "is", "finnish": "jää", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 365, "swedish": "en dimma", "finnish": "sumu", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 366, "swedish": "ett solsken", "finnish": "auringonpaiste", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 367, "swedish": "molnighet", "finnish": "pilvisyys", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 368, "swedish": "en prognos", "finnish": "ennuste", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 369, "swedish": "nederbörd", "finnish": "sademäärä, sade", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 370, "swedish": "en torka", "finnish": "kuivuus", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 371, "swedish": "en översvämning", "finnish": "tulva", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 372, "swedish": "en värmebölja", "finnish": "helleaalto", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 373, "swedish": "en köld", "finnish": "pakkanen, kylmyys", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 374, "swedish": "en väderlek", "finnish": "säätila", "level": "B1", "category": "Sää ja vuodenajat" },
-  { "id": 375, "swedish": "en vädervarning", "finnish": "säävaroitus", "level": "B1", "category": "Sää ja vuodenajat" },
-
-  { "id": 376, "swedish": "en hobby", "finnish": "harrastus", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 377, "swedish": "en idrott", "finnish": "urheilu", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 378, "swedish": "en match", "finnish": "ottelu", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 379, "swedish": "ett lag", "finnish": "joukkue", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 380, "swedish": "en träning", "finnish": "harjoittelu", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 381, "swedish": "musik", "finnish": "musiikki", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 382, "swedish": "en konsert", "finnish": "konsertti", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 383, "swedish": "en film", "finnish": "elokuva", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 384, "swedish": "en teater", "finnish": "teatteri", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 385, "swedish": "en utställning", "finnish": "näyttely", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 386, "swedish": "en föreställning", "finnish": "esitys", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 387, "swedish": "en biljettförsäljning", "finnish": "lipunmyynti", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 388, "swedish": "en fritidsaktivitet", "finnish": "vapaa-ajan toiminta", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 389, "swedish": "en utflykt", "finnish": "retki", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 390, "swedish": "en vandring", "finnish": "vaellus", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 391, "swedish": "en simning", "finnish": "uinti", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 392, "swedish": "en dans", "finnish": "tanssi", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 393, "swedish": "en läsning", "finnish": "lukeminen", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 394, "swedish": "ett fotografi", "finnish": "valokuva", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 395, "swedish": "en förening", "finnish": "yhdistys", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 396, "swedish": "ett evenemang", "finnish": "tapahtuma", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 397, "swedish": "en publik", "finnish": "yleisö", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 398, "swedish": "en deltagare", "finnish": "osallistuja", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 399, "swedish": "en tävling", "finnish": "kilpailu", "level": "B1", "category": "Vapaa-aika" },
-  { "id": 400, "swedish": "en fritidsgård", "finnish": "nuorisotalo", "level": "B1", "category": "Vapaa-aika" },
-
-  { "id": 401, "swedish": "en teknik", "finnish": "tekniikka", "level": "B1", "category": "Teknologia" },
-  { "id": 402, "swedish": "en dator", "finnish": "tietokone", "level": "B1", "category": "Teknologia" },
-  { "id": 403, "swedish": "en skärm", "finnish": "näyttö", "level": "B1", "category": "Teknologia" },
-  { "id": 404, "swedish": "ett tangentbord", "finnish": "näppäimistö", "level": "B1", "category": "Teknologia" },
-  { "id": 405, "swedish": "en mobiltelefon", "finnish": "matkapuhelin", "level": "B1", "category": "Teknologia" },
-  { "id": 406, "swedish": "en app", "finnish": "sovellus", "level": "B1", "category": "Teknologia" },
-  { "id": 407, "swedish": "en webbsida", "finnish": "verkkosivu", "level": "B1", "category": "Teknologia" },
-  { "id": 408, "swedish": "en webbplats", "finnish": "verkkosivusto", "level": "B1", "category": "Teknologia" },
-  { "id": 409, "swedish": "ett nätverk", "finnish": "verkko", "level": "B1", "category": "Teknologia" },
-  { "id": 410, "swedish": "en internetanslutning", "finnish": "internet-yhteys", "level": "B1", "category": "Teknologia" },
-  { "id": 411, "swedish": "ett lösenord", "finnish": "salasana", "level": "B1", "category": "Teknologia" },
-  { "id": 412, "swedish": "en fil", "finnish": "tiedosto", "level": "B1", "category": "Teknologia" },
-  { "id": 413, "swedish": "en mapp", "finnish": "kansio", "level": "B1", "category": "Teknologia" },
-  { "id": 414, "swedish": "en skrivare", "finnish": "tulostin", "level": "B1", "category": "Teknologia" },
-  { "id": 415, "swedish": "en konfiguration", "finnish": "määritys", "level": "B1", "category": "Teknologia" },
-  { "id": 416, "swedish": "en uppdatering", "finnish": "päivitys", "level": "B1", "category": "Teknologia" },
-  { "id": 417, "swedish": "en säkerhetskopia", "finnish": "varmuuskopio", "level": "B1", "category": "Teknologia" },
-  { "id": 418, "swedish": "en sökning", "finnish": "haku", "level": "B1", "category": "Teknologia" },
-  { "id": 419, "swedish": "en inloggning", "finnish": "kirjautuminen", "level": "B1", "category": "Teknologia" },
-  { "id": 420, "swedish": "en användare", "finnish": "käyttäjä", "level": "B1", "category": "Teknologia" },
-  { "id": 421, "swedish": "en databas", "finnish": "tietokanta", "level": "B1", "category": "Teknologia" },
-  { "id": 422, "swedish": "en programvara", "finnish": "ohjelmisto", "level": "B1", "category": "Teknologia" },
-  { "id": 423, "swedish": "en digital tjänst", "finnish": "digitaalinen palvelu", "level": "B1", "category": "Teknologia" },
-  { "id": 424, "swedish": "en nätbutik", "finnish": "verkkokauppa", "level": "B1", "category": "Teknologia" },
-  { "id": 425, "swedish": "en personuppgift", "finnish": "henkilötieto", "level": "B1", "category": "Teknologia" },
-
-  { "id": 426, "swedish": "en känsla", "finnish": "tunne", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 427, "swedish": "en glädje", "finnish": "ilo", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 428, "swedish": "en oro", "finnish": "huoli", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 429, "swedish": "en förhoppning", "finnish": "toive", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 430, "swedish": "en besvikelse", "finnish": "pettymys", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 431, "swedish": "en överraskning", "finnish": "yllätys", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 432, "swedish": "en upplevelse", "finnish": "kokemus", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 433, "swedish": "en tanke", "finnish": "ajatus", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 434, "swedish": "en idé", "finnish": "idea", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 435, "swedish": "en dröm", "finnish": "unelma, uni", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 436, "swedish": "en förväntan", "finnish": "odotus", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 437, "swedish": "en oroande fråga", "finnish": "huolestuttava kysymys", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 438, "swedish": "ett intryck", "finnish": "vaikutelma", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 439, "swedish": "en bedömning", "finnish": "arvio", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 440, "swedish": "en slutsats", "finnish": "johtopäätös", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 441, "swedish": "en orsak", "finnish": "syy", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 442, "swedish": "en följd", "finnish": "seuraus", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 443, "swedish": "en lösning", "finnish": "ratkaisu", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 444, "swedish": "ett samband", "finnish": "yhteys, yhteys kahden asian välillä", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 445, "swedish": "en utveckling", "finnish": "kehitys", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 446, "swedish": "en bakgrund", "finnish": "tausta", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 447, "swedish": "en uppfattning", "finnish": "käsitys, mielipide", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 448, "swedish": "en attityd", "finnish": "asenne", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 449, "swedish": "en förmåga", "finnish": "kyky", "level": "B1", "category": "Ajatukset ja tunteet" },
-  { "id": 450, "swedish": "en begränsning", "finnish": "rajoitus", "level": "B1", "category": "Ajatukset ja tunteet" },
-
-  { "id": 451, "swedish": "att påverka", "finnish": "vaikuttaa", "level": "B1", "category": "Verbit" },
-  { "id": 452, "swedish": "att utveckla", "finnish": "kehittää", "level": "B1", "category": "Verbit" },
-  { "id": 453, "swedish": "att förbättra", "finnish": "parantaa", "level": "B1", "category": "Verbit" },
-  { "id": 454, "swedish": "att förändra", "finnish": "muuttaa", "level": "B1", "category": "Verbit" },
-  { "id": 455, "swedish": "att förklara", "finnish": "selittää", "level": "B1", "category": "Verbit" },
-  { "id": 456, "swedish": "att beskriva", "finnish": "kuvailla", "level": "B1", "category": "Verbit" },
-  { "id": 457, "swedish": "att jämföra", "finnish": "vertailla", "level": "B1", "category": "Verbit" },
-  { "id": 458, "swedish": "att undersöka", "finnish": "tutkia", "level": "B1", "category": "Verbit" },
-  { "id": 459, "swedish": "att underskatta", "finnish": "aliarvioida", "level": "B1", "category": "Verbit" },
-  { "id": 460, "swedish": "att uppskatta", "finnish": "arvioida, arvostaa", "level": "B1", "category": "Verbit" },
-  { "id": 461, "swedish": "att föreslå", "finnish": "ehdottaa", "level": "B1", "category": "Verbit" },
-  { "id": 462, "swedish": "att besluta", "finnish": "päättää", "level": "B1", "category": "Verbit" },
-  { "id": 463, "swedish": "att välja", "finnish": "valita", "level": "B1", "category": "Verbit" },
-  { "id": 464, "swedish": "att genomföra", "finnish": "toteuttaa", "level": "B1", "category": "Verbit" },
-  { "id": 465, "swedish": "att delta", "finnish": "osallistua", "level": "B1", "category": "Verbit" },
-  { "id": 466, "swedish": "att samarbeta", "finnish": "tehdä yhteistyötä", "level": "B1", "category": "Verbit" },
-  { "id": 467, "swedish": "att förbereda", "finnish": "valmistella", "level": "B1", "category": "Verbit" },
-  { "id": 468, "swedish": "att planera", "finnish": "suunnitella", "level": "B1", "category": "Verbit" },
-  { "id": 469, "swedish": "att organisera", "finnish": "järjestää", "level": "B1", "category": "Verbit" },
-  { "id": 470, "swedish": "att lyckas", "finnish": "onnistua", "level": "B1", "category": "Verbit" },
-  { "id": 471, "swedish": "att misslyckas", "finnish": "epäonnistua", "level": "B1", "category": "Verbit" },
-  { "id": 472, "swedish": "att förhindra", "finnish": "estää", "level": "B1", "category": "Verbit" },
-  { "id": 473, "swedish": "att tillåta", "finnish": "sallia", "level": "B1", "category": "Verbit" },
-  { "id": 474, "swedish": "att kräva", "finnish": "vaatia", "level": "B1", "category": "Verbit" },
-  { "id": 475, "swedish": "att erbjuda", "finnish": "tarjota", "level": "B1", "category": "Verbit" },
-
-  { "id": 476, "swedish": "viktig", "finnish": "tärkeä", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 477, "swedish": "nödvändig", "finnish": "välttämätön", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 478, "swedish": "möjlig", "finnish": "mahdollinen", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 479, "swedish": "omöjlig", "finnish": "mahdoton", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 480, "swedish": "tillgänglig", "finnish": "saatavilla, käytettävissä", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 481, "swedish": "ansvarig", "finnish": "vastuullinen", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 482, "swedish": "gemensam", "finnish": "yhteinen", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 483, "swedish": "tydlig", "finnish": "selkeä", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 484, "swedish": "oklar", "finnish": "epäselvä", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 485, "swedish": "noggrann", "finnish": "huolellinen, tarkka", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 486, "swedish": "effektiv", "finnish": "tehokas", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 487, "swedish": "hållbar", "finnish": "kestävä", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 488, "swedish": "rimlig", "finnish": "kohtuullinen, järkevä", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 489, "swedish": "vanlig", "finnish": "tavallinen", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 490, "swedish": "ovanlig", "finnish": "epätavallinen", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 491, "swedish": "tillräcklig", "finnish": "riittävä", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 492, "swedish": "bristande", "finnish": "puutteellinen", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 493, "swedish": "aktuell", "finnish": "ajankohtainen", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 494, "swedish": "framtida", "finnish": "tuleva", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 495, "swedish": "lokal", "finnish": "paikallinen", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 496, "swedish": "offentlig", "finnish": "julkinen", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 497, "swedish": "privat", "finnish": "yksityinen", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 498, "swedish": "ekonomisk", "finnish": "taloudellinen", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 499, "swedish": "praktisk", "finnish": "käytännöllinen", "level": "B1", "category": "Kuvailevat sanat" },
-  { "id": 500, "swedish": "verklig", "finnish": "todellinen", "level": "B1", "category": "Kuvailevat sanat" }
+  {
+    "id": 1,
+    "swedish": "ett arbetsskift",
+    "finnish": "työvuoro",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 2,
+    "swedish": "en arbetsperiod",
+    "finnish": "työskentelyjakso",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 3,
+    "swedish": "en månadsrapport",
+    "finnish": "kuukausiraportti",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 4,
+    "swedish": "en årsredovisning",
+    "finnish": "vuosikertomus",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 5,
+    "swedish": "ett morgonmöte",
+    "finnish": "aamupalaveri",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 6,
+    "swedish": "ett kvällsskift",
+    "finnish": "iltavuoro",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 7,
+    "swedish": "en situation",
+    "finnish": "tilanne",
+    "level": "B1",
+    "category": "Arki"
+  },
+  {
+    "id": 8,
+    "swedish": "en slutrapport",
+    "finnish": "loppuraportti",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 9,
+    "swedish": "en arbetsstation",
+    "finnish": "työpiste",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 10,
+    "swedish": "ett tillvägagångssätt",
+    "finnish": "toimintatapa",
+    "level": "B1",
+    "category": "Työ",
+    "exampleSwedish": "Vi behöver hitta ett gemensamt tillvägagångssätt.",
+    "exampleFinnish": "Meidän täytyy löytää yhteinen toimintatapa."
+  },
+  {
+    "id": 11,
+    "swedish": "ett förfarande",
+    "finnish": "menettely",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 12,
+    "swedish": "en omständighet",
+    "finnish": "olosuhde, seikka",
+    "level": "B1",
+    "category": "Viestintä",
+    "exampleSwedish": "En viktig omständighet saknas i rapporten.",
+    "exampleFinnish": "Raportista puuttuu tärkeä seikka."
+  },
+  {
+    "id": 13,
+    "swedish": "ett tillfälle",
+    "finnish": "tilaisuus",
+    "level": "B1",
+    "category": "Arki"
+  },
+  {
+    "id": 14,
+    "swedish": "en omfattning",
+    "finnish": "laajuus",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 15,
+    "swedish": "en aspekt",
+    "finnish": "näkökulma",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 16,
+    "swedish": "en avvikelse",
+    "finnish": "poikkeama",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 17,
+    "swedish": "en möjlighet",
+    "finnish": "mahdollisuus",
+    "level": "B1",
+    "category": "Arki",
+    "exampleSwedish": "Det finns flera möjligheter att lösa frågan.",
+    "exampleFinnish": "Kysymyksen ratkaisemiseen on useita mahdollisuuksia."
+  },
+  {
+    "id": 18,
+    "swedish": "en utmaning",
+    "finnish": "haaste",
+    "level": "B1",
+    "category": "Työ",
+    "exampleSwedish": "Den största utmaningen är att hinna i tid.",
+    "exampleFinnish": "Suurin haaste on ehtiä ajoissa."
+  },
+  {
+    "id": 19,
+    "swedish": "ett undantag",
+    "finnish": "poikkeus",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 20,
+    "swedish": "ett utfall",
+    "finnish": "lopputulos",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 21,
+    "swedish": "ett krav",
+    "finnish": "vaatimus",
+    "level": "B1",
+    "category": "Työ",
+    "exampleSwedish": "Kunden ställer tydliga krav på leveransen.",
+    "exampleFinnish": "Asiakas asettaa toimitukselle selkeät vaatimukset."
+  },
+  {
+    "id": 22,
+    "swedish": "en målsättning",
+    "finnish": "tavoite",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 23,
+    "swedish": "en förutsättning",
+    "finnish": "edellytys",
+    "level": "B1",
+    "category": "Työ",
+    "exampleSwedish": "Tillräckliga kunskaper är en förutsättning för arbetet.",
+    "exampleFinnish": "Riittävä osaaminen on työn edellytys."
+  },
+  {
+    "id": 24,
+    "swedish": "ett arbetssätt",
+    "finnish": "työskentelytapa",
+    "level": "B1",
+    "category": "Työ",
+    "exampleSwedish": "Vi behöver utveckla ett säkrare arbetssätt.",
+    "exampleFinnish": "Meidän täytyy kehittää turvallisempaa työskentelytapaa."
+  },
+  {
+    "id": 25,
+    "swedish": "en omstrukturering",
+    "finnish": "uudelleenjärjestely",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 26,
+    "swedish": "en yrkesutövare",
+    "finnish": "ammatinharjoittaja",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 27,
+    "swedish": "en samarbetspartner",
+    "finnish": "yhteistyökumppani",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 28,
+    "swedish": "en vårdnadshavare",
+    "finnish": "huoltaja",
+    "level": "B1",
+    "category": "Ihmiset"
+  },
+  {
+    "id": 29,
+    "swedish": "en anhörig",
+    "finnish": "omainen",
+    "level": "B1",
+    "category": "Ihmiset"
+  },
+  {
+    "id": 30,
+    "swedish": "en minderårig",
+    "finnish": "alaikäinen",
+    "level": "B1",
+    "category": "Ihmiset"
+  },
+  {
+    "id": 31,
+    "swedish": "en familjemedlem",
+    "finnish": "perheenjäsen",
+    "level": "B1",
+    "category": "Ihmiset"
+  },
+  {
+    "id": 32,
+    "swedish": "en närstående",
+    "finnish": "läheinen",
+    "level": "B1",
+    "category": "Ihmiset"
+  },
+  {
+    "id": 33,
+    "swedish": "en kontaktperson",
+    "finnish": "yhteyshenkilö",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 34,
+    "swedish": "en leverantör",
+    "finnish": "toimittaja",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 35,
+    "swedish": "en medarbetare",
+    "finnish": "työntekijä, työtoveri",
+    "level": "B1",
+    "category": "Työ",
+    "exampleSwedish": "En medarbetare ansvarar för kundkontakten.",
+    "exampleFinnish": "Yksi työntekijä vastaa asiakasyhteyksistä."
+  },
+  {
+    "id": 36,
+    "swedish": "en uppdragsgivare",
+    "finnish": "toimeksiantaja",
+    "level": "B1",
+    "category": "Työ",
+    "exampleSwedish": "Uppdragsgivaren vill få en tydlig kostnadsbedömning.",
+    "exampleFinnish": "Toimeksiantaja haluaa selkeän kustannusarvion."
+  },
+  {
+    "id": 37,
+    "swedish": "en deltagare",
+    "finnish": "osallistuja",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 38,
+    "swedish": "en sakkunnig",
+    "finnish": "asiantuntija",
+    "level": "B1",
+    "category": "Työ",
+    "exampleSwedish": "Vi bad en sakkunnig att granska avtalet.",
+    "exampleFinnish": "Pyysimme asiantuntijaa tarkistamaan sopimuksen."
+  },
+  {
+    "id": 39,
+    "swedish": "en beslutsfattare",
+    "finnish": "päätöksentekijä",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 40,
+    "swedish": "en yrkesperson",
+    "finnish": "ammattilainen",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 41,
+    "swedish": "en arbetsledare",
+    "finnish": "työnjohtaja",
+    "level": "B1",
+    "category": "Ihmiset"
+  },
+  {
+    "id": 42,
+    "swedish": "en löntagare",
+    "finnish": "palkansaaja",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 43,
+    "swedish": "en utbildare",
+    "finnish": "kouluttaja",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 44,
+    "swedish": "en kursdeltagare",
+    "finnish": "kurssilainen",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 45,
+    "swedish": "en praktikant",
+    "finnish": "harjoittelija",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 46,
+    "swedish": "en vårdgivare",
+    "finnish": "terveydenhuollon tarjoaja",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 47,
+    "swedish": "vårdpersonal",
+    "finnish": "hoitohenkilöstö",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 48,
+    "swedish": "en myndighetsrepresentant",
+    "finnish": "viranomaisen edustaja",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 49,
+    "swedish": "en entreprenör",
+    "finnish": "yrittäjä",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 50,
+    "swedish": "en samordnare",
+    "finnish": "koordinaattori",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 51,
+    "swedish": "en boendemiljö",
+    "finnish": "asuinympäristö",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 52,
+    "swedish": "en bostadsrätt",
+    "finnish": "asunto-osake",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 53,
+    "swedish": "ett hyresavtal",
+    "finnish": "vuokrasopimus",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 54,
+    "swedish": "en bostadsyta",
+    "finnish": "asuinpinta-ala",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 55,
+    "swedish": "en fastighetsägare",
+    "finnish": "kiinteistönomistaja",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 56,
+    "swedish": "en underhållskostnad",
+    "finnish": "ylläpitokustannus",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 57,
+    "swedish": "en renovering",
+    "finnish": "peruskorjaus",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 58,
+    "swedish": "en bostadsmarknad",
+    "finnish": "asuntomarkkinat",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 59,
+    "swedish": "en säkerhetsföreskrift",
+    "finnish": "turvallisuusmääräys",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 60,
+    "swedish": "en energiförbrukning",
+    "finnish": "energiankulutus",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 61,
+    "swedish": "en boendekostnad",
+    "finnish": "asumiskustannus",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 62,
+    "swedish": "en planlösning",
+    "finnish": "pohjaratkaisu",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 63,
+    "swedish": "en hyresgäst",
+    "finnish": "vuokralainen",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 64,
+    "swedish": "en hyresvärd",
+    "finnish": "vuokranantaja",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 65,
+    "swedish": "ett besiktningsprotokoll",
+    "finnish": "tarkastuspöytäkirja",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 66,
+    "swedish": "en byggnadsarbetare",
+    "finnish": "rakennustyöntekijä",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 67,
+    "swedish": "en inflyttning",
+    "finnish": "muutto asuntoon",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 68,
+    "swedish": "en uppvärmning",
+    "finnish": "lämmitys",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 69,
+    "swedish": "ett ventilationssystem",
+    "finnish": "ilmanvaihtojärjestelmä",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 70,
+    "swedish": "en avloppsledning",
+    "finnish": "viemäriputki",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 71,
+    "swedish": "en fastighetsskatt",
+    "finnish": "kiinteistövero",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 72,
+    "swedish": "en elförbrukning",
+    "finnish": "sähkönkulutus",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 73,
+    "swedish": "en bygglovsansökan",
+    "finnish": "rakennuslupahakemus",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 74,
+    "swedish": "en bostadsförmedling",
+    "finnish": "asunnonvälitys",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 75,
+    "swedish": "en driftskostnad",
+    "finnish": "käyttökustannus",
+    "level": "B1",
+    "category": "Asuminen"
+  },
+  {
+    "id": 76,
+    "swedish": "en livsmedelsförsörjning",
+    "finnish": "elintarvikehuolto",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 77,
+    "swedish": "en måltidsplanering",
+    "finnish": "ateriasuunnittelu",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 78,
+    "swedish": "en specialkost",
+    "finnish": "erityisruokavalio",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 79,
+    "swedish": "en lunchservering",
+    "finnish": "lounastarjoilu",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 80,
+    "swedish": "en middagsservering",
+    "finnish": "päivällistarjoilu",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 81,
+    "swedish": "ett fullkornsbröd",
+    "finnish": "täysjyväleipä",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 82,
+    "swedish": "en mejeriprodukt",
+    "finnish": "maitotuote",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 83,
+    "swedish": "en proteinkälla",
+    "finnish": "proteiininlähde",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 84,
+    "swedish": "ett livsmedel",
+    "finnish": "elintarvike",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 85,
+    "swedish": "en näringsdeklaration",
+    "finnish": "ravintoarvomerkintä",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 86,
+    "swedish": "en råvara",
+    "finnish": "raaka-aine",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 87,
+    "swedish": "en portionsstorlek",
+    "finnish": "annoskoko",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 88,
+    "swedish": "en kryddblandning",
+    "finnish": "mausteseos",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 89,
+    "swedish": "en hållbarhetstid",
+    "finnish": "säilyvyysaika",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 90,
+    "swedish": "en ingrediensförteckning",
+    "finnish": "ainesosaluettelo",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 91,
+    "swedish": "en allergenmärkning",
+    "finnish": "allergeenimerkintä",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 92,
+    "swedish": "en kylkedja",
+    "finnish": "kylmäketju",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 93,
+    "swedish": "livsmedelshygien",
+    "finnish": "elintarvikehygienia",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 94,
+    "swedish": "en måltidsservice",
+    "finnish": "ateriapalvelu",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 95,
+    "swedish": "en leveranskedja",
+    "finnish": "toimitusketju",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 96,
+    "swedish": "en livsmedelskontroll",
+    "finnish": "elintarvikevalvonta",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 97,
+    "swedish": "en portionsförpackning",
+    "finnish": "annospakkaus",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 98,
+    "swedish": "ett bäst före-datum",
+    "finnish": "parasta ennen -päiväys",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 99,
+    "swedish": "en produktmärkning",
+    "finnish": "tuotemerkintä",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 100,
+    "swedish": "en serveringsanvisning",
+    "finnish": "tarjoiluohje",
+    "level": "B1",
+    "category": "Ruoka ja palvelut"
+  },
+  {
+    "id": 101,
+    "swedish": "en timme",
+    "finnish": "tunti",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 102,
+    "swedish": "en minut",
+    "finnish": "minuutti",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 103,
+    "swedish": "en sekund",
+    "finnish": "sekunti",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 104,
+    "swedish": "en kalender",
+    "finnish": "kalenteri",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 105,
+    "swedish": "en tidtabell",
+    "finnish": "aikataulu",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 106,
+    "swedish": "fritid",
+    "finnish": "vapaa-aika",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 107,
+    "swedish": "en vardag",
+    "finnish": "arkipäivä",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 108,
+    "swedish": "en helg",
+    "finnish": "viikonloppu",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 109,
+    "swedish": "en semester",
+    "finnish": "loma",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 110,
+    "swedish": "en ledighet",
+    "finnish": "vapaa, vapaapäivä",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 111,
+    "swedish": "en rutin",
+    "finnish": "rutiini",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 112,
+    "swedish": "en uppgift",
+    "finnish": "tehtävä",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 113,
+    "swedish": "en plan",
+    "finnish": "suunnitelma",
+    "level": "B1",
+    "category": "Aika ja arki",
+    "exampleSwedish": "Planen behöver uppdateras före nästa möte.",
+    "exampleFinnish": "Suunnitelma täytyy päivittää ennen seuraavaa kokousta."
+  },
+  {
+    "id": 114,
+    "swedish": "en lista",
+    "finnish": "lista",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 115,
+    "swedish": "en förmiddag",
+    "finnish": "aamupäivä",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 116,
+    "swedish": "en avslutning",
+    "finnish": "päätös, lopetus",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 117,
+    "swedish": "en fortsättning",
+    "finnish": "jatko",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 118,
+    "swedish": "en deadline",
+    "finnish": "määräaika",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 119,
+    "swedish": "en kalendervecka",
+    "finnish": "kalenteriviikko",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 120,
+    "swedish": "en födelsedag",
+    "finnish": "syntymäpäivä",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 121,
+    "swedish": "ett datum",
+    "finnish": "päivämäärä",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 122,
+    "swedish": "en kalenderdag",
+    "finnish": "kalenteripäivä",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 123,
+    "swedish": "ett dröjsmål",
+    "finnish": "viivästys",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 124,
+    "swedish": "en väntan",
+    "finnish": "odotus",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 125,
+    "swedish": "sömn",
+    "finnish": "uni",
+    "level": "B1",
+    "category": "Aika ja arki"
+  },
+  {
+    "id": 126,
+    "swedish": "en kropp",
+    "finnish": "keho",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 127,
+    "swedish": "ett huvud",
+    "finnish": "pää",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 128,
+    "swedish": "ett ansikte",
+    "finnish": "kasvot",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 129,
+    "swedish": "en hand",
+    "finnish": "käsi",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 130,
+    "swedish": "en arm",
+    "finnish": "käsivarsi",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 131,
+    "swedish": "ett ben",
+    "finnish": "jalka, luu",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 132,
+    "swedish": "en fot",
+    "finnish": "jalkaterä",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 133,
+    "swedish": "en rygg",
+    "finnish": "selkä",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 134,
+    "swedish": "en mage",
+    "finnish": "vatsa",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 135,
+    "swedish": "en tand",
+    "finnish": "hammas",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 136,
+    "swedish": "en smärta",
+    "finnish": "kipu",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 137,
+    "swedish": "en sjukdom",
+    "finnish": "sairaus",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 138,
+    "swedish": "en förkylning",
+    "finnish": "flunssa",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 139,
+    "swedish": "en feber",
+    "finnish": "kuume",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 140,
+    "swedish": "en medicin",
+    "finnish": "lääke",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 141,
+    "swedish": "ett recept",
+    "finnish": "resepti",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 142,
+    "swedish": "en vårdcentral",
+    "finnish": "terveysasema",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 143,
+    "swedish": "en undersökning",
+    "finnish": "tutkimus, tarkastus",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 144,
+    "swedish": "en behandling",
+    "finnish": "hoito",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 145,
+    "swedish": "en olycka",
+    "finnish": "onnettomuus",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 146,
+    "swedish": "en skada",
+    "finnish": "vamma, vahinko",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 147,
+    "swedish": "en allergi",
+    "finnish": "allergia",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 148,
+    "swedish": "en motion",
+    "finnish": "liikunta",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 149,
+    "swedish": "en muskel",
+    "finnish": "lihas",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 150,
+    "swedish": "hälsa",
+    "finnish": "terveys",
+    "level": "B1",
+    "category": "Terveys"
+  },
+  {
+    "id": 151,
+    "swedish": "en resa",
+    "finnish": "matka",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 152,
+    "swedish": "en biljett",
+    "finnish": "lippu",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 153,
+    "swedish": "en station",
+    "finnish": "asema",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 154,
+    "swedish": "en hållplats",
+    "finnish": "pysäkki",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 155,
+    "swedish": "en busshållplats",
+    "finnish": "bussipysäkki",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 156,
+    "swedish": "ett tåg",
+    "finnish": "juna",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 157,
+    "swedish": "en buss",
+    "finnish": "bussi",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 158,
+    "swedish": "en bil",
+    "finnish": "auto",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 159,
+    "swedish": "en cykel",
+    "finnish": "polkupyörä",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 160,
+    "swedish": "en väg",
+    "finnish": "tie",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 161,
+    "swedish": "en gata",
+    "finnish": "katu",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 162,
+    "swedish": "en korsning",
+    "finnish": "risteys",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 163,
+    "swedish": "en karta",
+    "finnish": "kartta",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 164,
+    "swedish": "en adress",
+    "finnish": "osoite",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 165,
+    "swedish": "en flygplats",
+    "finnish": "lentokenttä",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 166,
+    "swedish": "ett flygplan",
+    "finnish": "lentokone",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 167,
+    "swedish": "en hamn",
+    "finnish": "satama",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 168,
+    "swedish": "en färja",
+    "finnish": "lautta",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 169,
+    "swedish": "ett bagage",
+    "finnish": "matkatavarat",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 170,
+    "swedish": "en resväska",
+    "finnish": "matkalaukku",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 171,
+    "swedish": "ett pass",
+    "finnish": "passi",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 172,
+    "swedish": "en trafikolycka",
+    "finnish": "liikenneonnettomuus",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 173,
+    "swedish": "en avgång",
+    "finnish": "lähtö",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 174,
+    "swedish": "en ankomst",
+    "finnish": "saapuminen",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 175,
+    "swedish": "en destination",
+    "finnish": "määränpää",
+    "level": "B1",
+    "category": "Matkustaminen"
+  },
+  {
+    "id": 176,
+    "swedish": "en butik",
+    "finnish": "myymälä",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 177,
+    "swedish": "en affär",
+    "finnish": "kauppa, liike",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 178,
+    "swedish": "ett köpcentrum",
+    "finnish": "kauppakeskus",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 179,
+    "swedish": "ett pris",
+    "finnish": "hinta",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 180,
+    "swedish": "en rabatt",
+    "finnish": "alennus",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 181,
+    "swedish": "ett kvitto",
+    "finnish": "kuitti",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 182,
+    "swedish": "en kassa",
+    "finnish": "kassa",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 183,
+    "swedish": "en kundvagn",
+    "finnish": "ostoskori",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 184,
+    "swedish": "en vara",
+    "finnish": "tavara, tuote",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 185,
+    "swedish": "en storlek",
+    "finnish": "koko",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 186,
+    "swedish": "en färg",
+    "finnish": "väri",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 187,
+    "swedish": "en beställning",
+    "finnish": "tilaus",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 188,
+    "swedish": "en leverans",
+    "finnish": "toimitus",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 189,
+    "swedish": "en retur",
+    "finnish": "palautus",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 190,
+    "swedish": "en garanti",
+    "finnish": "takuu",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 191,
+    "swedish": "ett apotek",
+    "finnish": "apteekki",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 192,
+    "swedish": "ett bibliotek",
+    "finnish": "kirjasto",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 193,
+    "swedish": "ett postkontor",
+    "finnish": "postitoimisto",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 194,
+    "swedish": "en frisör",
+    "finnish": "kampaaja",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 195,
+    "swedish": "en restaurang",
+    "finnish": "ravintola",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 196,
+    "swedish": "en meny",
+    "finnish": "ruokalista",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 197,
+    "swedish": "ett inköp",
+    "finnish": "ostos, hankinta",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 198,
+    "swedish": "en service",
+    "finnish": "palvelu",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 199,
+    "swedish": "en kundservice",
+    "finnish": "asiakaspalvelu",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 200,
+    "swedish": "en reklamation",
+    "finnish": "reklamaatio",
+    "level": "B1",
+    "category": "Asiointi"
+  },
+  {
+    "id": 201,
+    "swedish": "en skola",
+    "finnish": "koulu",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 202,
+    "swedish": "en lektion",
+    "finnish": "oppitunti",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 203,
+    "swedish": "en kurs",
+    "finnish": "kurssi",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 204,
+    "swedish": "en kursbok",
+    "finnish": "kurssikirja",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 205,
+    "swedish": "en läxa",
+    "finnish": "läksy",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 206,
+    "swedish": "ett prov",
+    "finnish": "koe",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 207,
+    "swedish": "ett betyg",
+    "finnish": "arvosana",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 208,
+    "swedish": "ett ämne",
+    "finnish": "oppiaine, aihe",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 209,
+    "swedish": "ett språk",
+    "finnish": "kieli",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 210,
+    "swedish": "ett ord",
+    "finnish": "sana",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 211,
+    "swedish": "en mening",
+    "finnish": "lause",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 212,
+    "swedish": "en bokstav",
+    "finnish": "kirjain",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 213,
+    "swedish": "en övning",
+    "finnish": "harjoitus",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 214,
+    "swedish": "en fråga",
+    "finnish": "kysymys",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 215,
+    "swedish": "ett svar",
+    "finnish": "vastaus",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 216,
+    "swedish": "en översättning",
+    "finnish": "käännös",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 217,
+    "swedish": "en kunskap",
+    "finnish": "tieto, osaaminen",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 218,
+    "swedish": "en färdighet",
+    "finnish": "taito",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 219,
+    "swedish": "en examen",
+    "finnish": "tutkinto",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 220,
+    "swedish": "ett universitet",
+    "finnish": "yliopisto",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 221,
+    "swedish": "en högskola",
+    "finnish": "korkeakoulu",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 222,
+    "swedish": "en utbildning",
+    "finnish": "koulutus",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 223,
+    "swedish": "en anteckning",
+    "finnish": "muistiinpano",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 224,
+    "swedish": "ett schema",
+    "finnish": "lukujärjestys, aikataulu",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 225,
+    "swedish": "en rast",
+    "finnish": "välitunti, tauko",
+    "level": "B1",
+    "category": "Opiskelu"
+  },
+  {
+    "id": 226,
+    "swedish": "ett arbete",
+    "finnish": "työ",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 227,
+    "swedish": "en arbetsplats",
+    "finnish": "työpaikka",
+    "level": "B1",
+    "category": "Työ",
+    "exampleSwedish": "Arbetsplatsen ska vara trygg för alla anställda.",
+    "exampleFinnish": "Työpaikan tulee olla turvallinen kaikille työntekijöille."
+  },
+  {
+    "id": 228,
+    "swedish": "ett yrke",
+    "finnish": "ammatti",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 229,
+    "swedish": "en arbetsdag",
+    "finnish": "työpäivä",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 230,
+    "swedish": "en arbetstid",
+    "finnish": "työaika",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 231,
+    "swedish": "en lön",
+    "finnish": "palkka",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 232,
+    "swedish": "en ansökan",
+    "finnish": "hakemus",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 233,
+    "swedish": "en intervju",
+    "finnish": "haastattelu",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 234,
+    "swedish": "ett anställningsavtal",
+    "finnish": "työsopimus",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 235,
+    "swedish": "en arbetsuppgift",
+    "finnish": "työtehtävä",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 236,
+    "swedish": "ett kontor",
+    "finnish": "toimisto",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 237,
+    "swedish": "ett möte",
+    "finnish": "kokous",
+    "level": "B1",
+    "category": "Työ",
+    "exampleSwedish": "Vi går igenom förslaget på mötet i morgon.",
+    "exampleFinnish": "Käymme ehdotuksen läpi huomisen kokouksessa."
+  },
+  {
+    "id": 238,
+    "swedish": "en arbetsgrupp",
+    "finnish": "työryhmä",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 239,
+    "swedish": "en rapport",
+    "finnish": "raportti",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 240,
+    "swedish": "ett dokument",
+    "finnish": "asiakirja",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 241,
+    "swedish": "en arbetsledning",
+    "finnish": "työnjohto",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 242,
+    "swedish": "en kompetens",
+    "finnish": "osaaminen, pätevyys",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 243,
+    "swedish": "ett ansvar",
+    "finnish": "vastuu",
+    "level": "B1",
+    "category": "Työ",
+    "exampleSwedish": "Det är viktigt att ansvaret är tydligt fördelat.",
+    "exampleFinnish": "On tärkeää, että vastuut on jaettu selkeästi."
+  },
+  {
+    "id": 244,
+    "swedish": "en arbetsmiljö",
+    "finnish": "työympäristö",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 245,
+    "swedish": "en arbetskamrat",
+    "finnish": "työkaveri",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 246,
+    "swedish": "en personalchef",
+    "finnish": "henkilöstöpäällikkö",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 247,
+    "swedish": "en arbetssökande",
+    "finnish": "työnhakija",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 248,
+    "swedish": "en uppsägning",
+    "finnish": "irtisanominen",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 249,
+    "swedish": "en arbetsintervju",
+    "finnish": "työhaastattelu",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 250,
+    "swedish": "ett arbetsliv",
+    "finnish": "työelämä",
+    "level": "B1",
+    "category": "Työ"
+  },
+  {
+    "id": 251,
+    "swedish": "en diskussion",
+    "finnish": "keskustelu",
+    "level": "B1",
+    "category": "Viestintä",
+    "exampleSwedish": "Diskussionen ledde till ett konkret förslag.",
+    "exampleFinnish": "Keskustelu johti konkreettiseen ehdotukseen."
+  },
+  {
+    "id": 252,
+    "swedish": "en åsikt",
+    "finnish": "mielipide",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 253,
+    "swedish": "ett förslag",
+    "finnish": "ehdotus",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 254,
+    "swedish": "en överenskommelse",
+    "finnish": "sopimus, yhteisymmärrys",
+    "level": "B1",
+    "category": "Viestintä",
+    "exampleSwedish": "Vi kom överens om en ny tidtabell.",
+    "exampleFinnish": "Sovimme uudesta aikataulusta."
+  },
+  {
+    "id": 255,
+    "swedish": "en förhandling",
+    "finnish": "neuvottelu",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 256,
+    "swedish": "en synpunkt",
+    "finnish": "näkökohta, mielipide",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 257,
+    "swedish": "en kommentar",
+    "finnish": "kommentti",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 258,
+    "swedish": "en återkoppling",
+    "finnish": "palaute",
+    "level": "B1",
+    "category": "Viestintä",
+    "exampleSwedish": "Tack för återkopplingen, vi tar med den i planeringen.",
+    "exampleFinnish": "Kiitos palautteesta, otamme sen huomioon suunnittelussa."
+  },
+  {
+    "id": 259,
+    "swedish": "en kommunikation",
+    "finnish": "viestintä",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 260,
+    "swedish": "en kontakt",
+    "finnish": "yhteys, kontakti",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 261,
+    "swedish": "en förfrågan",
+    "finnish": "tiedustelu",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 262,
+    "swedish": "ett klagomål",
+    "finnish": "valitus, reklamaatio",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 263,
+    "swedish": "ett argument",
+    "finnish": "perustelu, argumentti",
+    "level": "B1",
+    "category": "Viestintä",
+    "exampleSwedish": "Hon framförde flera välgrundade argument.",
+    "exampleFinnish": "Hän esitti useita hyvin perusteltuja näkökulmia."
+  },
+  {
+    "id": 264,
+    "swedish": "en fördel",
+    "finnish": "etu, hyöty",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 265,
+    "swedish": "en nackdel",
+    "finnish": "haitta, huono puoli",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 266,
+    "swedish": "en tolkning",
+    "finnish": "tulkinta",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 267,
+    "swedish": "en beskrivning",
+    "finnish": "kuvaus",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 268,
+    "swedish": "en sammanfattning",
+    "finnish": "yhteenveto",
+    "level": "B1",
+    "category": "Viestintä",
+    "exampleSwedish": "Sammanfattningen beskriver de viktigaste resultaten.",
+    "exampleFinnish": "Yhteenveto kuvaa tärkeimmät tulokset."
+  },
+  {
+    "id": 269,
+    "swedish": "en instruktion",
+    "finnish": "ohje",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 270,
+    "swedish": "en anvisning",
+    "finnish": "ohje, opastus",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 271,
+    "swedish": "ett språkbruk",
+    "finnish": "kielenkäyttö",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 272,
+    "swedish": "ett uttal",
+    "finnish": "ääntäminen",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 273,
+    "swedish": "en ton",
+    "finnish": "sävy, äänensävy",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 274,
+    "swedish": "en formulering",
+    "finnish": "sanamuoto",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 275,
+    "swedish": "ett missförstånd",
+    "finnish": "väärinkäsitys",
+    "level": "B1",
+    "category": "Viestintä"
+  },
+  {
+    "id": 276,
+    "swedish": "en ekonomi",
+    "finnish": "talous",
+    "level": "B1",
+    "category": "Talous",
+    "exampleSwedish": "Företagets ekonomi har förbättrats under året.",
+    "exampleFinnish": "Yrityksen talous on parantunut vuoden aikana."
+  },
+  {
+    "id": 277,
+    "swedish": "en inkomst",
+    "finnish": "tulo",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 278,
+    "swedish": "en utgift",
+    "finnish": "meno, kulu",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 279,
+    "swedish": "en budget",
+    "finnish": "budjetti",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 280,
+    "swedish": "en betalning",
+    "finnish": "maksu",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 281,
+    "swedish": "en räkning",
+    "finnish": "lasku",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 282,
+    "swedish": "en faktura",
+    "finnish": "lasku",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 283,
+    "swedish": "en skuld",
+    "finnish": "velka",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 284,
+    "swedish": "ett lån",
+    "finnish": "laina",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 285,
+    "swedish": "en ränta",
+    "finnish": "korko",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 286,
+    "swedish": "en avgift",
+    "finnish": "maksu, maksuosuus",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 287,
+    "swedish": "en skatt",
+    "finnish": "vero",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 288,
+    "swedish": "en vinst",
+    "finnish": "voitto",
+    "level": "B1",
+    "category": "Talous",
+    "exampleSwedish": "Vi behöver bedöma lönsamheten innan beslutet fattas.",
+    "exampleFinnish": "Kannattavuus täytyy arvioida ennen päätöksen tekemistä."
+  },
+  {
+    "id": 289,
+    "swedish": "en kostnad",
+    "finnish": "kustannus",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 290,
+    "swedish": "en besparing",
+    "finnish": "säästö",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 291,
+    "swedish": "en försäljning",
+    "finnish": "myynti",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 292,
+    "swedish": "en förfallodag",
+    "finnish": "eräpäivä",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 293,
+    "swedish": "en bank",
+    "finnish": "pankki",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 294,
+    "swedish": "ett konto",
+    "finnish": "tili",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 295,
+    "swedish": "ett bankkort",
+    "finnish": "pankkikortti",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 296,
+    "swedish": "en överföring",
+    "finnish": "tilisiirto",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 297,
+    "swedish": "ett kontoutdrag",
+    "finnish": "tiliote",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 298,
+    "swedish": "ett prisförslag",
+    "finnish": "hintatarjous",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 299,
+    "swedish": "en ersättning",
+    "finnish": "korvaus, korvaussumma",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 300,
+    "swedish": "ett bidrag",
+    "finnish": "avustus, tuki",
+    "level": "B1",
+    "category": "Talous"
+  },
+  {
+    "id": 301,
+    "swedish": "ett samhälle",
+    "finnish": "yhteiskunta",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 302,
+    "swedish": "en kommun",
+    "finnish": "kunta",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 303,
+    "swedish": "en myndighet",
+    "finnish": "viranomainen",
+    "level": "B1",
+    "category": "Yhteiskunta",
+    "exampleSwedish": "Myndigheten behandlar ansökan inom tre veckor.",
+    "exampleFinnish": "Viranomainen käsittelee hakemuksen kolmen viikon kuluessa."
+  },
+  {
+    "id": 304,
+    "swedish": "en ansökningsblankett",
+    "finnish": "hakemuslomake",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 305,
+    "swedish": "ett tillstånd",
+    "finnish": "lupa",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 306,
+    "swedish": "en regel",
+    "finnish": "sääntö",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 307,
+    "swedish": "en lag",
+    "finnish": "laki",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 308,
+    "swedish": "en rättighet",
+    "finnish": "oikeus",
+    "level": "B1",
+    "category": "Yhteiskunta",
+    "exampleSwedish": "Alla har samma rättigheter på arbetsplatsen.",
+    "exampleFinnish": "Kaikilla on työpaikalla samat oikeudet."
+  },
+  {
+    "id": 309,
+    "swedish": "en skyldighet",
+    "finnish": "velvollisuus",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 310,
+    "swedish": "en servicepunkt",
+    "finnish": "palvelupiste",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 311,
+    "swedish": "hälso- och sjukvård",
+    "finnish": "terveydenhuolto",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 312,
+    "swedish": "en socialtjänst",
+    "finnish": "sosiaalipalvelu",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 313,
+    "swedish": "en arbetslöshetskassa",
+    "finnish": "työttömyyskassa",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 314,
+    "swedish": "en pension",
+    "finnish": "eläke",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 315,
+    "swedish": "en förmån",
+    "finnish": "etuus",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 316,
+    "swedish": "en omröstning",
+    "finnish": "äänestys",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 317,
+    "swedish": "ett riksdagsval",
+    "finnish": "eduskuntavaalit",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 318,
+    "swedish": "en invånare",
+    "finnish": "asukas",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 319,
+    "swedish": "en medborgare",
+    "finnish": "kansalainen",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 320,
+    "swedish": "en befolkning",
+    "finnish": "väestö",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 321,
+    "swedish": "en trygghet",
+    "finnish": "turvallisuus, turva",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 322,
+    "swedish": "en jämlikhet",
+    "finnish": "tasa-arvo",
+    "level": "B1",
+    "category": "Yhteiskunta",
+    "exampleSwedish": "Jämlikhet kräver att alla får samma möjligheter.",
+    "exampleFinnish": "Yhdenvertaisuus edellyttää, että kaikilla on samat mahdollisuudet."
+  },
+  {
+    "id": 323,
+    "swedish": "en jämställdhet",
+    "finnish": "sukupuolten tasa-arvo",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 324,
+    "swedish": "ett myndighetsbeslut",
+    "finnish": "viranomaispäätös",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 325,
+    "swedish": "en anmälan",
+    "finnish": "ilmoitus",
+    "level": "B1",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 326,
+    "swedish": "natur",
+    "finnish": "luonto",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 327,
+    "swedish": "en miljö",
+    "finnish": "ympäristö",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 328,
+    "swedish": "en skog",
+    "finnish": "metsä",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 329,
+    "swedish": "ett träd",
+    "finnish": "puu",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 330,
+    "swedish": "en blomma",
+    "finnish": "kukka",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 331,
+    "swedish": "gräs",
+    "finnish": "ruoho",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 332,
+    "swedish": "en buske",
+    "finnish": "pensas",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 333,
+    "swedish": "en fågel",
+    "finnish": "lintu",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 334,
+    "swedish": "ett djur",
+    "finnish": "eläin",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 335,
+    "swedish": "en insekt",
+    "finnish": "hyönteinen",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 336,
+    "swedish": "en sjö",
+    "finnish": "järvi",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 337,
+    "swedish": "ett hav",
+    "finnish": "meri",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 338,
+    "swedish": "en strand",
+    "finnish": "ranta",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 339,
+    "swedish": "en flod",
+    "finnish": "joki",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 340,
+    "swedish": "en mark",
+    "finnish": "maa, maaperä",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 341,
+    "swedish": "en jord",
+    "finnish": "maa-aines, multa",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 342,
+    "swedish": "en sten",
+    "finnish": "kivi",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 343,
+    "swedish": "en resurs",
+    "finnish": "luonnonvara, resurssi",
+    "level": "B1",
+    "category": "Luonto",
+    "exampleSwedish": "Företaget vill använda sina resurser mer effektivt.",
+    "exampleFinnish": "Yritys haluaa käyttää resurssejaan tehokkaammin."
+  },
+  {
+    "id": 344,
+    "swedish": "en återvinning",
+    "finnish": "kierrätys",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 345,
+    "swedish": "avfall",
+    "finnish": "jäte",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 346,
+    "swedish": "en förorening",
+    "finnish": "saaste",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 347,
+    "swedish": "en klimatförändring",
+    "finnish": "ilmastonmuutos",
+    "level": "B1",
+    "category": "Luonto",
+    "exampleSwedish": "Klimatförändringen påverkar redan många branscher.",
+    "exampleFinnish": "Ilmastonmuutos vaikuttaa jo moniin toimialoihin."
+  },
+  {
+    "id": 348,
+    "swedish": "en hållbar utveckling",
+    "finnish": "kestävä kehitys",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 349,
+    "swedish": "en energikälla",
+    "finnish": "energialähde",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 350,
+    "swedish": "förnybar energi",
+    "finnish": "uusiutuva energia",
+    "level": "B1",
+    "category": "Luonto"
+  },
+  {
+    "id": 351,
+    "swedish": "en samhällsutmaning",
+    "finnish": "yhteiskunnallinen haaste",
+    "level": "B2",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 352,
+    "swedish": "en intressekonflikt",
+    "finnish": "eturistiriita",
+    "level": "B2",
+    "category": "Yhteiskunta",
+    "exampleSwedish": "Vi behöver hantera intressekonflikten öppet.",
+    "exampleFinnish": "Meidän täytyy käsitellä eturistiriita avoimesti."
+  },
+  {
+    "id": 353,
+    "swedish": "en konsekvensbedömning",
+    "finnish": "vaikutusten arviointi",
+    "level": "B2",
+    "category": "Työ",
+    "exampleSwedish": "Konsekvensbedömningen visar vilka grupper som påverkas.",
+    "exampleFinnish": "Vaikutusten arviointi osoittaa, mihin ryhmiin vaikutukset kohdistuvat."
+  },
+  {
+    "id": 354,
+    "swedish": "en arbetsbelastning",
+    "finnish": "työkuormitus",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 355,
+    "swedish": "en resursfördelning",
+    "finnish": "resurssien jako",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 356,
+    "swedish": "en samarbetsförmåga",
+    "finnish": "yhteistyökyky",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 357,
+    "swedish": "en beslutsprocess",
+    "finnish": "päätöksentekoprosessi",
+    "level": "B2",
+    "category": "Työ",
+    "exampleSwedish": "Beslutsprocessen ska vara transparent.",
+    "exampleFinnish": "Päätöksentekoprosessin tulee olla läpinäkyvä."
+  },
+  {
+    "id": 358,
+    "swedish": "en verksamhetsmodell",
+    "finnish": "toimintamalli",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 359,
+    "swedish": "en förbättringsåtgärd",
+    "finnish": "parannustoimenpide",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 360,
+    "swedish": "en kvalitetsstandard",
+    "finnish": "laatustandardi",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 361,
+    "swedish": "en tillsynsmyndighet",
+    "finnish": "valvontaviranomainen",
+    "level": "B2",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 362,
+    "swedish": "en regeländring",
+    "finnish": "sääntömuutos",
+    "level": "B2",
+    "category": "Yhteiskunta"
+  },
+  {
+    "id": 363,
+    "swedish": "en ansvarsfördelning",
+    "finnish": "vastuunjako",
+    "level": "B2",
+    "category": "Työ",
+    "exampleSwedish": "En tydlig ansvarsfördelning förebygger missförstånd.",
+    "exampleFinnish": "Selkeä vastuunjako ehkäisee väärinkäsityksiä."
+  },
+  {
+    "id": 364,
+    "swedish": "en måluppfyllelse",
+    "finnish": "tavoitteiden saavuttaminen",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 365,
+    "swedish": "en verksamhetsberättelse",
+    "finnish": "toimintakertomus",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 366,
+    "swedish": "en arbetsmetod",
+    "finnish": "työmenetelmä",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 367,
+    "swedish": "en utvecklingsplan",
+    "finnish": "kehittämissuunnitelma",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 368,
+    "swedish": "en helhetsbedömning",
+    "finnish": "kokonaisarvio",
+    "level": "B2",
+    "category": "Työ",
+    "exampleSwedish": "Vi gör en helhetsbedömning innan vi väljer lösning.",
+    "exampleFinnish": "Teemme kokonaisarvion ennen ratkaisun valitsemista."
+  },
+  {
+    "id": 369,
+    "swedish": "en riskbedömning",
+    "finnish": "riskinarviointi",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 370,
+    "swedish": "en konkurrensfördel",
+    "finnish": "kilpailuetu",
+    "level": "B2",
+    "category": "Talous",
+    "exampleSwedish": "God service kan bli en viktig konkurrensfördel.",
+    "exampleFinnish": "Hyvä palvelu voi olla tärkeä kilpailuetu."
+  },
+  {
+    "id": 371,
+    "swedish": "en kundrelation",
+    "finnish": "asiakassuhde",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 372,
+    "swedish": "en marknadsförändring",
+    "finnish": "markkinamuutos",
+    "level": "B2",
+    "category": "Talous"
+  },
+  {
+    "id": 373,
+    "swedish": "en arbetssituation",
+    "finnish": "työtilanne",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 374,
+    "swedish": "en implementering",
+    "finnish": "käyttöönotto, toteutus",
+    "level": "B2",
+    "category": "Teknologia",
+    "exampleSwedish": "Implementeringen kräver utbildning och tydliga instruktioner.",
+    "exampleFinnish": "Käyttöönotto vaatii koulutusta ja selkeitä ohjeita."
+  },
+  {
+    "id": 375,
+    "swedish": "en uppföljning",
+    "finnish": "seuranta",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 376,
+    "swedish": "en intressent",
+    "finnish": "sidosryhmä",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 377,
+    "swedish": "en genomförbarhet",
+    "finnish": "toteuttamiskelpoisuus",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 378,
+    "swedish": "en prioritering",
+    "finnish": "priorisointi",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 379,
+    "swedish": "en arbetsfördelning",
+    "finnish": "työnjako",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 380,
+    "swedish": "en yrkeskompetens",
+    "finnish": "ammatillinen osaaminen",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 381,
+    "swedish": "en verksamhetsutveckling",
+    "finnish": "toiminnan kehittäminen",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 382,
+    "swedish": "en arbetsprocess",
+    "finnish": "työprosessi",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 383,
+    "swedish": "en förankring",
+    "finnish": "juurruttaminen, sitouttaminen",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 384,
+    "swedish": "en arbetsinsats",
+    "finnish": "työpanos",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 385,
+    "swedish": "en förhandlingsteknik",
+    "finnish": "neuvottelutaito",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 386,
+    "swedish": "en rekryteringsprocess",
+    "finnish": "rekrytointiprosessi",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 387,
+    "swedish": "en kompetensutveckling",
+    "finnish": "osaamisen kehittäminen",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 388,
+    "swedish": "en karriärmöjlighet",
+    "finnish": "uramahdollisuus",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 389,
+    "swedish": "en arbetsmarknad",
+    "finnish": "työmarkkinat",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 390,
+    "swedish": "ett kollektivavtal",
+    "finnish": "työehtosopimus",
+    "level": "B2",
+    "category": "Työ",
+    "exampleSwedish": "Kollektivavtalet reglerar arbetstid och lön.",
+    "exampleFinnish": "Työehtosopimus määrittelee työajan ja palkan."
+  },
+  {
+    "id": 391,
+    "swedish": "en branschorganisation",
+    "finnish": "toimialajärjestö",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 392,
+    "swedish": "en omställning",
+    "finnish": "uudelleenjärjestely, muutos",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 393,
+    "swedish": "en nyanställning",
+    "finnish": "uusi työsuhde, uuden työntekijän palkkaaminen",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 394,
+    "swedish": "en arbetsprestation",
+    "finnish": "työsuoritus",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 395,
+    "swedish": "en arbetstagarrepresentant",
+    "finnish": "henkilöstön edustaja",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 396,
+    "swedish": "en löneförhandling",
+    "finnish": "palkkaneuvottelu",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 397,
+    "swedish": "en avtalsförhandling",
+    "finnish": "sopimusneuvottelu",
+    "level": "B2",
+    "category": "Työ",
+    "exampleSwedish": "Avtalsförhandlingen fortsätter nästa vecka.",
+    "exampleFinnish": "Sopimusneuvottelu jatkuu ensi viikolla."
+  },
+  {
+    "id": 398,
+    "swedish": "en arbetsförmåga",
+    "finnish": "työkyky",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 399,
+    "swedish": "en arbetsgivaravgift",
+    "finnish": "työnantajamaksu",
+    "level": "B2",
+    "category": "Talous"
+  },
+  {
+    "id": 400,
+    "swedish": "en upphandlingsprocess",
+    "finnish": "hankintaprosessi",
+    "level": "B2",
+    "category": "Työ"
+  },
+  {
+    "id": 401,
+    "swedish": "en informationssäkerhet",
+    "finnish": "tietoturva",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 402,
+    "swedish": "en dataskyddsförordning",
+    "finnish": "tietosuoja-asetus",
+    "level": "B2",
+    "category": "Teknologia",
+    "exampleSwedish": "Dataskyddsförordningen ställer krav på hantering av personuppgifter.",
+    "exampleFinnish": "Tietosuoja-asetus asettaa vaatimuksia henkilötietojen käsittelylle."
+  },
+  {
+    "id": 403,
+    "swedish": "ett användargränssnitt",
+    "finnish": "käyttöliittymä",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 404,
+    "swedish": "en behörighetsnivå",
+    "finnish": "käyttöoikeustaso",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 405,
+    "swedish": "en åtkomstkontroll",
+    "finnish": "pääsynhallinta",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 406,
+    "swedish": "ett informationsflöde",
+    "finnish": "tiedonkulku",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 407,
+    "swedish": "en dataöverföring",
+    "finnish": "tiedonsiirto",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 408,
+    "swedish": "en systemintegration",
+    "finnish": "järjestelmäintegraatio",
+    "level": "B2",
+    "category": "Teknologia",
+    "exampleSwedish": "Systemintegrationen gör att uppgifterna uppdateras automatiskt.",
+    "exampleFinnish": "Järjestelmäintegraatio päivittää tiedot automaattisesti."
+  },
+  {
+    "id": 409,
+    "swedish": "en programvaruuppdatering",
+    "finnish": "ohjelmistopäivitys",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 410,
+    "swedish": "en driftsstörning",
+    "finnish": "toimintahäiriö",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 411,
+    "swedish": "en kompatibilitet",
+    "finnish": "yhteensopivuus",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 412,
+    "swedish": "en informationshantering",
+    "finnish": "tiedonhallinta",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 413,
+    "swedish": "en digitalisering",
+    "finnish": "digitalisaatio",
+    "level": "B2",
+    "category": "Teknologia",
+    "exampleSwedish": "Digitaliseringen förändrar många arbetsprocesser.",
+    "exampleFinnish": "Digitalisaatio muuttaa monia työprosesseja."
+  },
+  {
+    "id": 414,
+    "swedish": "en automatisering",
+    "finnish": "automatisointi",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 415,
+    "swedish": "en lagringskapacitet",
+    "finnish": "tallennuskapasiteetti",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 416,
+    "swedish": "en informationskälla",
+    "finnish": "tietolähde",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 417,
+    "swedish": "en nätverksanslutning",
+    "finnish": "verkkoyhteys",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 418,
+    "swedish": "en personuppgiftsbehandling",
+    "finnish": "henkilötietojen käsittely",
+    "level": "B2",
+    "category": "Teknologia",
+    "exampleSwedish": "Personuppgiftsbehandling måste följa gällande regler.",
+    "exampleFinnish": "Henkilötietojen käsittelyn täytyy noudattaa voimassa olevia sääntöjä."
+  },
+  {
+    "id": 419,
+    "swedish": "en säkerhetsrisk",
+    "finnish": "tietoturvariski",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 420,
+    "swedish": "en användarbehörighet",
+    "finnish": "käyttäjäoikeus",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 421,
+    "swedish": "en fjärråtkomst",
+    "finnish": "etäkäyttö",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 422,
+    "swedish": "en molntjänst",
+    "finnish": "pilvipalvelu",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 423,
+    "swedish": "en dataförlust",
+    "finnish": "tietojen menetys",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 424,
+    "swedish": "en systemadministratör",
+    "finnish": "järjestelmän ylläpitäjä",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 425,
+    "swedish": "en användardokumentation",
+    "finnish": "käyttäjädokumentaatio",
+    "level": "B2",
+    "category": "Teknologia"
+  },
+  {
+    "id": 426,
+    "swedish": "en känsla",
+    "finnish": "tunne",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 427,
+    "swedish": "en glädje",
+    "finnish": "ilo",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 428,
+    "swedish": "en oro",
+    "finnish": "huoli",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet",
+    "exampleSwedish": "Oro kan göra det svårt att fatta beslut.",
+    "exampleFinnish": "Huoli voi vaikeuttaa päätöksentekoa."
+  },
+  {
+    "id": 429,
+    "swedish": "en förhoppning",
+    "finnish": "toive",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 430,
+    "swedish": "en besvikelse",
+    "finnish": "pettymys",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 431,
+    "swedish": "en överraskning",
+    "finnish": "yllätys",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 432,
+    "swedish": "en upplevelse",
+    "finnish": "kokemus",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 433,
+    "swedish": "en tanke",
+    "finnish": "ajatus",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 434,
+    "swedish": "en idé",
+    "finnish": "idea",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 435,
+    "swedish": "en dröm",
+    "finnish": "unelma, uni",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 436,
+    "swedish": "en förväntan",
+    "finnish": "odotus",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 437,
+    "swedish": "en oroande fråga",
+    "finnish": "huolestuttava kysymys",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 438,
+    "swedish": "ett intryck",
+    "finnish": "vaikutelma",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 439,
+    "swedish": "en bedömning",
+    "finnish": "arvio",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 440,
+    "swedish": "en slutsats",
+    "finnish": "johtopäätös",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet",
+    "exampleSwedish": "Utifrån resultaten drog gruppen en tydlig slutsats.",
+    "exampleFinnish": "Tulosten perusteella ryhmä teki selkeän johtopäätöksen."
+  },
+  {
+    "id": 441,
+    "swedish": "en orsak",
+    "finnish": "syy",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 442,
+    "swedish": "en följd",
+    "finnish": "seuraus",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 443,
+    "swedish": "en lösning",
+    "finnish": "ratkaisu",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 444,
+    "swedish": "ett samband",
+    "finnish": "yhteys, yhteys kahden asian välillä",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 445,
+    "swedish": "en utveckling",
+    "finnish": "kehitys",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 446,
+    "swedish": "en bakgrund",
+    "finnish": "tausta",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 447,
+    "swedish": "en uppfattning",
+    "finnish": "käsitys, mielipide",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 448,
+    "swedish": "en attityd",
+    "finnish": "asenne",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 449,
+    "swedish": "en förmåga",
+    "finnish": "kyky",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 450,
+    "swedish": "en begränsning",
+    "finnish": "rajoitus",
+    "level": "B2",
+    "category": "Ajatukset ja tunteet"
+  },
+  {
+    "id": 451,
+    "swedish": "att påverka",
+    "finnish": "vaikuttaa",
+    "level": "B2",
+    "category": "Verbit",
+    "exampleSwedish": "Beslutet påverkar hela arbetsgruppen.",
+    "exampleFinnish": "Päätös vaikuttaa koko työryhmään."
+  },
+  {
+    "id": 452,
+    "swedish": "att utveckla",
+    "finnish": "kehittää",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 453,
+    "swedish": "att förbättra",
+    "finnish": "parantaa",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 454,
+    "swedish": "att förändra",
+    "finnish": "muuttaa",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 455,
+    "swedish": "att förklara",
+    "finnish": "selittää",
+    "level": "B2",
+    "category": "Verbit",
+    "exampleSwedish": "Kan du förklara hur processen fungerar?",
+    "exampleFinnish": "Voitko selittää, miten prosessi toimii?"
+  },
+  {
+    "id": 456,
+    "swedish": "att beskriva",
+    "finnish": "kuvailla",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 457,
+    "swedish": "att jämföra",
+    "finnish": "vertailla",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 458,
+    "swedish": "att undersöka",
+    "finnish": "tutkia",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 459,
+    "swedish": "att underskatta",
+    "finnish": "aliarvioida",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 460,
+    "swedish": "att uppskatta",
+    "finnish": "arvioida, arvostaa",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 461,
+    "swedish": "att föreslå",
+    "finnish": "ehdottaa",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 462,
+    "swedish": "att besluta",
+    "finnish": "päättää",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 463,
+    "swedish": "att välja",
+    "finnish": "valita",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 464,
+    "swedish": "att genomföra",
+    "finnish": "toteuttaa",
+    "level": "B2",
+    "category": "Verbit",
+    "exampleSwedish": "Vi genomför förändringen steg för steg.",
+    "exampleFinnish": "Toteutamme muutoksen vaihe vaiheelta."
+  },
+  {
+    "id": 465,
+    "swedish": "att delta",
+    "finnish": "osallistua",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 466,
+    "swedish": "att samarbeta",
+    "finnish": "tehdä yhteistyötä",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 467,
+    "swedish": "att förbereda",
+    "finnish": "valmistella",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 468,
+    "swedish": "att planera",
+    "finnish": "suunnitella",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 469,
+    "swedish": "att organisera",
+    "finnish": "järjestää",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 470,
+    "swedish": "att lyckas",
+    "finnish": "onnistua",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 471,
+    "swedish": "att misslyckas",
+    "finnish": "epäonnistua",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 472,
+    "swedish": "att förhindra",
+    "finnish": "estää",
+    "level": "B2",
+    "category": "Verbit",
+    "exampleSwedish": "Rutinen ska förhindra att samma fel upprepas.",
+    "exampleFinnish": "Rutiinin tulee estää saman virheen toistuminen."
+  },
+  {
+    "id": 473,
+    "swedish": "att tillåta",
+    "finnish": "sallia",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 474,
+    "swedish": "att kräva",
+    "finnish": "vaatia",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 475,
+    "swedish": "att erbjuda",
+    "finnish": "tarjota",
+    "level": "B2",
+    "category": "Verbit"
+  },
+  {
+    "id": 476,
+    "swedish": "viktig",
+    "finnish": "tärkeä",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 477,
+    "swedish": "nödvändig",
+    "finnish": "välttämätön",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 478,
+    "swedish": "möjlig",
+    "finnish": "mahdollinen",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 479,
+    "swedish": "omöjlig",
+    "finnish": "mahdoton",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 480,
+    "swedish": "tillgänglig",
+    "finnish": "saatavilla, käytettävissä",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 481,
+    "swedish": "ansvarig",
+    "finnish": "vastuullinen",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 482,
+    "swedish": "gemensam",
+    "finnish": "yhteinen",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 483,
+    "swedish": "tydlig",
+    "finnish": "selkeä",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 484,
+    "swedish": "oklar",
+    "finnish": "epäselvä",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 485,
+    "swedish": "noggrann",
+    "finnish": "huolellinen, tarkka",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 486,
+    "swedish": "effektiv",
+    "finnish": "tehokas",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 487,
+    "swedish": "hållbar",
+    "finnish": "kestävä",
+    "level": "B2",
+    "category": "Kuvailevat sanat",
+    "exampleSwedish": "Vi behöver hitta en hållbar lösning på lång sikt.",
+    "exampleFinnish": "Meidän täytyy löytää kestävä ratkaisu pitkällä aikavälillä."
+  },
+  {
+    "id": 488,
+    "swedish": "rimlig",
+    "finnish": "kohtuullinen, järkevä",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 489,
+    "swedish": "vanlig",
+    "finnish": "tavallinen",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 490,
+    "swedish": "ovanlig",
+    "finnish": "epätavallinen",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 491,
+    "swedish": "tillräcklig",
+    "finnish": "riittävä",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 492,
+    "swedish": "bristande",
+    "finnish": "puutteellinen",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 493,
+    "swedish": "aktuell",
+    "finnish": "ajankohtainen",
+    "level": "B2",
+    "category": "Kuvailevat sanat",
+    "exampleSwedish": "Det är en aktuell fråga för hela branschen.",
+    "exampleFinnish": "Se on ajankohtainen kysymys koko toimialalle."
+  },
+  {
+    "id": 494,
+    "swedish": "framtida",
+    "finnish": "tuleva",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 495,
+    "swedish": "lokal",
+    "finnish": "paikallinen",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 496,
+    "swedish": "offentlig",
+    "finnish": "julkinen",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 497,
+    "swedish": "privat",
+    "finnish": "yksityinen",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 498,
+    "swedish": "ekonomisk",
+    "finnish": "taloudellinen",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 499,
+    "swedish": "praktisk",
+    "finnish": "käytännöllinen",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  },
+  {
+    "id": 500,
+    "swedish": "verklig",
+    "finnish": "todellinen",
+    "level": "B2",
+    "category": "Kuvailevat sanat"
+  }
 ]

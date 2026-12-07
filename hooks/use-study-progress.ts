@@ -3,12 +3,13 @@
 import { useEffect, useState } from "react";
 import type { StudyProgress, TestResult } from "@/types/study-word";
 
-const STORAGE_KEY = "skogssvenska-study-progress-v1";
+const STORAGE_KEY = "skogssvenska-study-progress-v2";
 
 const emptyProgress: StudyProgress = {
   completedPacks: [],
   seenWordsByPack: {},
   difficultWordIds: [],
+  reviewStreaks: {},
   testResults: [],
 };
 
@@ -55,10 +56,25 @@ function parseProgress(value: unknown): StudyProgress | null {
       typeof result.completedAt === "string",
   );
 
+  const reviewStreaks: Record<string, number> = {};
+  if (record.reviewStreaks !== undefined) {
+    if (typeof record.reviewStreaks !== "object" || record.reviewStreaks === null) {
+      return null;
+    }
+
+    for (const [wordId, streak] of Object.entries(record.reviewStreaks)) {
+      if (typeof streak !== "number" || !Number.isInteger(streak) || streak < 0) {
+        return null;
+      }
+      reviewStreaks[wordId] = streak;
+    }
+  }
+
   return {
     completedPacks: record.completedPacks,
     seenWordsByPack,
     difficultWordIds: record.difficultWordIds,
+    reviewStreaks,
     testResults,
   };
 }
@@ -124,12 +140,10 @@ export function useStudyProgress() {
   function saveTest(
     result: TestResult,
     wrongWordIds: number[],
-    correctWordIds: number[],
   ): boolean {
     if (storageError) return false;
 
     const difficultWordIds = new Set(progress.difficultWordIds);
-    for (const id of correctWordIds) difficultWordIds.delete(id);
     for (const id of wrongWordIds) difficultWordIds.add(id);
 
     const completedPacks = new Set(progress.completedPacks);
@@ -145,5 +159,75 @@ export function useStudyProgress() {
     });
   }
 
-  return { progress, storageError, markWordSeen, saveTest };
+  function toggleDifficultWord(wordId: number): boolean {
+    if (storageError) return false;
+
+    const difficultWordIds = new Set(progress.difficultWordIds);
+    const reviewStreaks = { ...progress.reviewStreaks };
+    if (difficultWordIds.has(wordId)) {
+      difficultWordIds.delete(wordId);
+      delete reviewStreaks[String(wordId)];
+    } else {
+      difficultWordIds.add(wordId);
+      reviewStreaks[String(wordId)] = 0;
+    }
+
+    return saveProgress({
+      ...progress,
+      difficultWordIds: [...difficultWordIds],
+      reviewStreaks,
+    });
+  }
+
+  function recordReviewAnswer(
+    wordId: number,
+    remembered: boolean,
+  ): { saved: boolean; streak: number; writingReady: boolean } {
+    if (storageError) return { saved: false, streak: 0, writingReady: false };
+
+    const reviewStreaks = { ...progress.reviewStreaks };
+    const streak = remembered
+      ? Math.min((reviewStreaks[String(wordId)] ?? 0) + 1, 3)
+      : 0;
+    const difficultWordIds = new Set(progress.difficultWordIds);
+    difficultWordIds.add(wordId);
+    reviewStreaks[String(wordId)] = streak;
+
+    const saved = saveProgress({
+      ...progress,
+      difficultWordIds: [...difficultWordIds],
+      reviewStreaks,
+    });
+    return { saved, streak, writingReady: remembered && streak >= 3 };
+  }
+
+  function recordWritingAnswer(wordId: number, correct: boolean): boolean {
+    if (storageError) return false;
+
+    const difficultWordIds = new Set(progress.difficultWordIds);
+    const reviewStreaks = { ...progress.reviewStreaks };
+    if (correct) {
+      difficultWordIds.delete(wordId);
+      delete reviewStreaks[String(wordId)];
+    } else {
+      difficultWordIds.add(wordId);
+      reviewStreaks[String(wordId)] = 0;
+    }
+
+    return saveProgress({
+      ...progress,
+      difficultWordIds: [...difficultWordIds],
+      reviewStreaks,
+    });
+  }
+
+  return {
+    progress,
+    storageError,
+    markWordSeen,
+    saveTest,
+    toggleDifficultWord,
+    recordReviewAnswer,
+    recordWritingAnswer,
+  };
 }

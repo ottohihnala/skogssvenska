@@ -1,6 +1,6 @@
 # SkogsSvenska
 
-SkogsSvenska on Next.js-, TypeScript- ja Tailwind CSS -sovellus ruotsin A2–B1-arki- ja työelämäsanaston opiskeluun. Mukana on 500 itsenäisesti koottua sanaa 20 aihealueesta. Sanat opiskellaan 25 sanan pakkoina: käännä kortit, tee pakan testi ja läpäise se vähintään 80 prosentin tuloksella avataksesi seuraavan pakan.
+SkogsSvenska on Next.js-, TypeScript- ja Tailwind CSS -sovellus ruotsin B1–B2-arki- ja työelämäsanaston opiskeluun. Mukana on 500 itsenäisesti koottua sanaa ja ilmausta 20 aihealueesta: 350 B1-tasolle ja 150 B2-tasolle merkittyä. Tasomerkinnät ovat suuntaa-antavia. Sanat opiskellaan 25 sanan pakkoina: käännä kortit, tee pakan testi ja läpäise se vähintään 80 prosentin tuloksella avataksesi seuraavan pakan.
 
 Sanasto on sovellukseen erikseen koottu eikä se ole poimittu Reflex-kirjasta tai käyttäjän PDF:stä. JSON-tiedosto sisältää ruotsin ilmauksen, suomennoksen, tason ja aiheen. Harjoittelun edistyminen tallentuu selaimen localStorageen eikä synkronoidu laitteiden tai selainten välillä.
 
@@ -32,19 +32,24 @@ Sanat ovat tiedostossa `data/studyWords.json`:
     "id": 1,
     "swedish": "ett exempel",
     "finnish": "esimerkki",
-    "level": "A2",
-    "category": "Arki"
+    "level": "B1",
+    "category": "Työ",
+    "exampleSwedish": "Vi behöver hitta ett gemensamt arbetssätt.",
+    "exampleFinnish": "Meidän täytyy löytää yhteinen työskentelytapa."
   }
 ]
 ```
 
-Pakat ja sananumerot muodostuvat tiedoston järjestyksen perusteella: ensimmäiset 25 sanaa ovat pakka 1, seuraavat 25 pakka 2 jne. Viimeisessä pakassa voi olla alle 25 sanaa.
+Esimerkkilauseet ovat valinnaisia. Kun ne on lisätty, ne näytetään kortin kääntöpuolella ja kertauksen kirjoitustehtävän tukena. Pakat ja sananumerot muodostuvat tiedoston järjestyksen perusteella: ensimmäiset 25 sanaa ovat pakka 1, seuraavat 25 pakka 2 jne. Viimeisessä pakassa voi olla alle 25 sanaa.
 
 ## Eteneminen ja kertaus
 
 - Jokainen sana pitää kääntää ennen kuin pakan testi avautuu.
 - Testissä kysytään pakan jokainen sana. Vastausvaihtoehdot muodostetaan sanastosta.
-- Väärin vastatut sanat lisätään vaikeiden sanojen kertaukseen. Oikein vastattu sana poistuu vaikeiden sanojen listalta.
+- Väärin vastatut sanat lisätään vaikeiden sanojen kertaukseen. Kertauksessa sana poistuu listalta vasta kolmen peräkkäisen oikean muistista annetun vastauksen ja onnistuneen kirjoitustehtävän jälkeen.
+- Sanan voi merkitä tai poistaa vaikeista sanoista suoraan opiskelukortilta.
+- Vaikeiden sanojen kertauksessa vastataan ensin muistista ja näytetään vastaus vasta sen jälkeen. Kolmen peräkkäisen oikean vastauksen jälkeen ruotsin sana kirjoitetaan itse. Substantiivissa myös en/ett-artikkelin ja verbissä att-muodon on oltava mukana. Kirjainkoko ja ylimääräiset välilyönnit sallitaan; å, ä ja ö pitää kirjoittaa oikein.
+- Väärä vastaus tai kirjoitus nollaa onnistumisputken ja palauttaa sanan kertausjonon loppuun.
 - Testitulokset, nähdyt sanat, läpäistyt pakat ja vaikeat sanat tallentuvat selaimen localStorageen.
 - Tallennus on selain- ja laitekohtainen. Selaimen tietojen tyhjentäminen poistaa myös edistymisen.
 
